@@ -63,6 +63,11 @@
   .lb button{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.15);border:0;color:#fff;font-size:30px;width:48px;height:64px;border-radius:10px;cursor:pointer}
   .lb .prev{left:10px}.lb .next{right:10px}
   .lb .x{top:20px;right:14px;transform:none;height:48px}
+  .near{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0 4px}
+  .near .pl{background:#fff;border-radius:14px;padding:14px;box-shadow:0 1px 3px rgba(0,0,0,.06);display:flex;gap:12px;align-items:center}
+  .near .ic{font-size:28px;line-height:1}
+  .near b{display:block;font-size:15px}
+  .near span{color:#6b756f;font-size:13px}
 </style>
 </head>
 <!-- Сдана: добавить class="is-rented" к body -->
@@ -141,7 +146,13 @@
 
   <h2>Местоположение</h2>
   <p style="margin:0 0 6px"><b>📍 Браче Ковач 77 (Braće Kovač 77), Вождовац (Парк Шумице)</b></p>
-  <p style="margin:0">Дом стоит прямо в парке Шумице: зелень вокруг, во дворе - собственное парковочное место. В 300 м - спортивный центр «Шумице» (бассейн, каток, спортзалы), в 1,2 км - торговый центр «Стадион», около 2 км до Храма Святого Саввы. Рядом остановки автобусов (линии 31, 17, 38).</p>
+  <p style="margin:0">Дом стоит прямо в парке Шумице, во дворе - собственное парковочное место. Рядом остановки автобусов (линии 31, 17, 38).</p>
+  <div class="near">
+    <div class="pl"><div class="ic">🌳</div><div><b>Парк Шумице</b><span>дом прямо в парке</span></div></div>
+    <div class="pl"><div class="ic">🏊</div><div><b>СЦ «Шумице»</b><span>бассейн, каток · 300 м · 🚶 5 мин</span></div></div>
+    <div class="pl"><div class="ic">🛍️</div><div><b>ТЦ «Стадион»</b><span>магазины, кафе · 1,2 км · 🚶 18 мин</span></div></div>
+    <div class="pl"><div class="ic">⛪</div><div><b>Храм Святого Саввы</b><span>2 км · 🚶 30 мин</span></div></div>
+  </div>
   <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=20.486544%2C44.785488&z=15&pt=20.486544%2C44.785488%2Cpm2rdm" loading="lazy" allowfullscreen></iframe></div>
 
   <div class="quote" style="margin-top:30px">
