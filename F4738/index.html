@@ -72,6 +72,17 @@
   .stops span{background:#e9f1ec;color:#2f6b4f;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
   .ln{display:inline-block;min-width:26px;text-align:center;border-radius:7px;padding:1px 6px;margin:2px 2px 0 0;font-size:12px;font-weight:700;color:#fff}
   .ln.b{background:#2b6cb0}.ln.t{background:#c53030}.ln.tr{background:#2f855a}
+  /* s4r-polish */
+  body{padding-bottom:96px}
+  .tabs{display:flex;gap:6px;margin:18px 0 4px;overflow-x:auto}
+  .tabs button{flex:1;white-space:nowrap;border:1.5px solid #dcd8d0;background:#fff;border-radius:999px;padding:9px 12px;font:inherit;font-size:14px;font-weight:600;color:#6b756f;cursor:pointer}
+  .tabs button.on{background:#2f6b4f;border-color:#2f6b4f;color:#fff}
+  .tp{display:none}.tp.on{display:block}
+  .near.two{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:600px){.near.two{grid-template-columns:1fr}}
+  .stops span{display:inline-flex;align-items:center;gap:5px}
+  .near .ic{width:34px;text-align:center;flex:none}
+  .acts a,.acts button,.route a{line-height:1.2}
 </style>
 </head>
 <!-- Сдана: добавить class="is-rented" к body -->
@@ -152,13 +163,17 @@
   <p style="margin:0 0 6px"><b>📍 Луке Человича Требиньца 15, Белград на воде (Савски Венац)</b></p>
   <p style="margin:0">Дом стоит в тихой части района Белград на воде, окружён парками с двух сторон: двор здания с одной стороны и парк (где расположен зимний парк развлечений «Зимска байка») с другой. Рядом набережная Савы и торговый центр «Галерия».</p>
   <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=20.452664%2C44.805166&z=15&pt=20.452664%2C44.805166%2Cpm2rdm" loading="lazy" allowfullscreen></iframe></div>
+  <div class="tabwrap">
+  <div class="tabs"><button type="button" data-t="0" class="on">📍 Рядом</button><button type="button" data-t="1">☕ Кафе</button><button type="button" data-t="2">🚌 Транспорт</button></div>
+<div class="tp on">
   <div class="near">
     <div class="pl"><div class="ic">🌊</div><div><b>Набережная Савы</b><span>прогулочный променад у реки · ~650 м · 🚶 9 мин</span></div></div>
     <div class="pl"><div class="ic">🏙️</div><div><b>Башня «Кула Белград»</b><span>самое высокое здание Сербии · 650 м · 🚶 9 мин</span></div></div>
     <div class="pl"><div class="ic">🛍️</div><div><b>ТЦ «Галерия»</b><span>большой торговый центр у набережной · 900 м · 🚶 12 мин</span></div></div>
     <div class="pl"><div class="ic">🌳</div><div><b>Парк у дома</b><span>двор и парк с обеих сторон здания</span></div></div>
   </div>
-  <h3 style="font-size:17px;margin:18px 0 0">☕ Кофейни и кафе рядом</h3>
+</div>
+<div class="tp">
   <div class="near">
     <div class="pl"><div class="ic">☕</div><div><b>Sonder</b><span>кофейня от русскоязычной команды · 400 м · 🚶 5 мин</span></div></div>
     <div class="pl"><div class="ic">🥐</div><div><b>SLOJ bistro & bakery</b><span>бистро-пекарня · 400 м · 🚶 5 мин</span></div></div>
@@ -166,15 +181,18 @@
     <div class="pl"><div class="ic">🍽️</div><div><b>TT Bistro</b><span>бистро в Белград на воде · 710 м · 🚶 10 мин</span></div></div>
     <div class="pl"><div class="ic">🥟</div><div><b>Kaži Važi</b><span>грузинская кухня · 840 м · 🚶 11 мин</span></div></div>
   </div>
-  <h3 style="font-size:17px;margin:18px 0 0">🚌 Транспорт рядом</h3>
+</div>
+<div class="tp">
   <div class="stops"><span>🚏 Палата правде · 90 м · 1 мин</span><span>🚏 Савски парк · 150 м · 2 мин</span><span>🚏 Савски трг · 250 м · 4 мин</span></div>
-  <div class="near">
+  <div class="near two">
     <div class="pl"><div class="ic">✈️</div><div><b>Аэропорт</b><span><i class="ln b">A1</i> прямой автобус до аэропорта Никола Тесла</span></div></div>
     <div class="pl"><div class="ic">🏛️</div><div><b>Центр</b><span><i class="ln b">E2</i> до площади Республики · <i class="ln b">41A</i> до Студенческой площади</span></div></div>
     <div class="pl"><div class="ic">🚋</div><div><b>Трамваи</b><span><i class="ln t">2</i><i class="ln t">7Л</i><i class="ln t">9</i><i class="ln t">11</i><i class="ln t">12</i> · 11-й идёт к Калемегдану</span></div></div>
     <div class="pl"><div class="ic">🚌</div><div><b>Автобусы и троллейбус</b><span><i class="ln b">23</i><i class="ln b">37</i><i class="ln b">44</i><i class="ln b">46</i><i class="ln b">51</i><i class="ln b">52</i><i class="ln b">53</i><i class="ln b">56</i><i class="ln b">58</i><i class="ln b">74</i><i class="ln b">78</i><i class="ln b">83</i><i class="ln tr">40</i></span></div></div>
   </div>
-
+</div>
+  </div>
+<script>document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){var w=b.closest('.tabwrap');w.querySelectorAll('.tabs button,.tp').forEach(function(x){x.classList.remove('on')});b.classList.add('on');w.querySelectorAll('.tp')[+b.dataset.t].classList.add('on')}})</script>
   <div class="quote" style="margin-top:30px">
     <p>Количество мест на просмотр может быть ограничено, для записи обращайтесь к <a href="https://t.me/Manager_Serbia4Rent?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9C%D0%B5%D0%BD%D1%8F%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%20%23F4738%3A%20%D0%91%D0%B5%D0%BB%D0%B3%D1%80%D0%B0%D0%B4%20%D0%BD%D0%B0%20%D0%B2%D0%BE%D0%B4%D0%B5%20%28%D0%A1%D0%B0%D0%B2%D1%81%D0%BA%D0%B8%20%D0%92%D0%B5%D0%BD%D0%B0%D1%86%29%2C%20%D1%87%D0%B5%D1%82%D1%8B%D1%80%D1%91%D1%85%D0%BA%D0%BE%D0%BC%D0%BD%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%2C%2077%20%D0%BC%C2%B2.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80.">@Manager_Serbia4Rent</a>!</p>
     <p>Если хотите не только снять эту квартиру, но и получить статус ИП и оформить ВНЖ, сообщите об этом при записи!</p>
