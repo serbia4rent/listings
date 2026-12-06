@@ -284,6 +284,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
 .bk .chip{border:1.5px solid #dcd8d0;background:#faf8f4;border-radius:999px;padding:9px 14px;font-size:15px;cursor:pointer;user-select:none}
 .bk .chip.sel{background:#2f6b4f;border-color:#2f6b4f;color:#fff}
 .bk input,.bk textarea{width:100%;border:1.5px solid #dcd8d0;border-radius:12px;padding:10px 12px;font:inherit;font-size:15px;margin-top:8px;box-sizing:border-box}
+.bk .ital::placeholder{font-style:italic}
 .bk textarea{min-height:70px;resize:vertical}
 .bk .go{display:block;width:100%;margin-top:18px;background:#2f6b4f;color:#fff;border:0;border-radius:14px;padding:14px;font:inherit;font-size:16px;font-weight:600;cursor:pointer}
 .bk .skip{display:block;text-align:center;margin-top:10px;color:#6b756f;font-size:13px}
@@ -305,8 +306,9 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
   <input id="bkWho" placeholder="Или напишите своё (например: двое взрослых и бабушка)">
   <div class="q">Когда удобно на просмотр</div>
   <div class="chips" data-g="when" data-multi="1">
-   <span class="chip" data-v="будни утром">🌅 Будни утром</span><span class="chip" data-v="будни днём">☀️ Будни днём</span><span class="chip" data-v="будни вечером">🌆 Будни вечером</span><span class="chip" data-v="выходные">🗓 Выходные</span><span class="chip" data-v="в любое время">👌 В любое время</span>
+   <span class="chip" data-v="сегодня в любое время">Сегодня в любое время</span><span class="chip" data-v="сегодня после 18:00">Сегодня после 18:00</span><span class="chip" data-v="завтра в любое время">Завтра в любое время</span><span class="chip" data-v="завтра после 18:00">Завтра после 18:00</span><span class="chip" data-v="own" id="bkOwnChip">✏️ Свой вариант</span>
   </div>
+  <input id="bkWhen" class="ital" placeholder="Конкретный день, временные промежутки и т.д." style="display:none">
   <div class="q">Что-то ещё?</div>
   <textarea id="bkMore" placeholder="Дата заезда, срок, вопросы — по желанию"></textarea>
   <button class="go" type="button" id="bkGo">Отправить менеджеру в Telegram</button>
@@ -320,6 +322,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
   if(g.dataset.multi){ if(c.dataset.solo){g.querySelectorAll('.chip').forEach(function(x){if(x!==c)x.classList.remove('sel')})} else {var s=g.querySelector('[data-solo]');if(s)s.classList.remove('sel')} c.classList.toggle('sel'); }
   else { var was=c.classList.contains('sel'); g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('sel')}); if(!was)c.classList.add('sel'); }
  })});
+ document.getElementById('bkOwnChip').addEventListener('click',function(){var c=this;setTimeout(function(){var on=c.classList.contains('sel');var i=document.getElementById('bkWhen');i.style.display=on?'block':'none';if(on)i.focus()},0)});
  function val(n){return Array.prototype.map.call(bk.querySelectorAll('[data-g="'+n+'"] .sel'),function(x){return x.dataset.v}).join(', ')}
  function go(t){window.location.href='https://t.me/Manager_Serbia4Rent?text='+encodeURIComponent(t)}
  document.querySelectorAll('a[href*="Manager_Serbia4Rent?text="]').forEach(function(a){if(a.id==='askBtn')return;a.addEventListener('click',function(e){e.preventDefault();window.s4rTrack&&s4rTrack('book_open');base=decodeURIComponent(a.href.split('text=')[1]);bk.classList.add('on')})});
@@ -330,7 +333,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
   var L=[head,'Хочу записаться на просмотр.',''];
   var p=val('pets'); if(p)L.push('🐾 Животные: '+p);
   if(who)L.push('👥 Кто будет жить: '+who);
-  var w=val('when'); if(w)L.push('🗓 Удобно на просмотр: '+w);
+  var d=new Date(),t=new Date(d.getTime()+864e5),fm=function(x){return x.getDate()+'.'+(x.getMonth()+1)};var w=val('when').split(', ').filter(function(x){return x&&x!=='own'}).map(function(x){return x.replace('сегодня','сегодня ('+fm(d)+')').replace('завтра','завтра ('+fm(t)+')')});var ow=document.getElementById('bkWhen').value.trim();if(ow)w.push(ow);if(w.length)L.push('🗓 Удобно на просмотр: '+w.join(', '));
   var m=document.getElementById('bkMore').value.trim(); if(m)L.push('💬 Дополнительно: '+m);
   window.s4rTrack&&s4rTrack('book_send');go(L.join('\n').replace(/\n+$/,''));
  };
