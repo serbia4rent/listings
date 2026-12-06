@@ -203,6 +203,41 @@ lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
 document.onkeydown=e=>{if(!lb.classList.contains('on'))return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);if(e.key==='Escape')lb.classList.remove('on')};
 let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(cur+(d<0?1:-1))});
 </script>
+<!-- BOTTOM BUTTONS (Serbia4Rent) -->
+<style>
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 8px}
+.acts a,.acts button{display:flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid #dcd8d0;background:#fff;border-radius:14px;padding:13px 10px;font:inherit;font-size:15px;font-weight:600;color:#1f2a24;text-decoration:none;cursor:pointer}
+.acts a:hover,.acts button:hover{border-color:#2f6b4f;color:#2f6b4f}
+.route{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.route a{flex:1;min-width:140px;text-align:center;background:#e9f1ec;color:#2f6b4f;border-radius:12px;padding:11px;font-weight:600;font-size:14px;text-decoration:none}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#1f2a24;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+<div class="toast" id="toast">Ссылка скопирована</div>
+<script>
+(function(){
+ var id=(document.title.match(/#(\w+)/)||[])[1]||'';
+ var mp=document.querySelector('.map iframe'); var ll=mp&&(mp.src.match(/pt=([\d.]+)%2C([\d.]+)/)||[]);
+ // маршрут под картой
+ if(ll&&ll[1]){var lon=ll[1],lat=ll[2];var r=document.createElement('div');r.className='route';
+  r.innerHTML='<a target="_blank" rel="noopener" href="https://yandex.ru/maps/?rtext=~'+lat+','+lon+'&rtt=auto">🧭 Маршрут в Яндекс Картах</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+lat+','+lon+'">📍 Маршрут в Google Maps</a>';
+  mp.parentNode.insertAdjacentElement('afterend',r);}
+ // кнопки внизу
+ var q=document.querySelectorAll('.quote'); var anchor=q[q.length-1];
+ if(anchor){var a=document.createElement('div');a.className='acts';
+  var ask='https://t.me/Manager_Serbia4Rent?text='+encodeURIComponent('Здравствуйте! Вопрос по квартире #'+id+': ');
+  a.innerHTML='<button type="button" id="shareBtn">📤 Поделиться</button><a id="askBtn" href="'+ask+'">💬 Задать вопрос</a>';
+  anchor.insertAdjacentElement('afterend',a);
+  document.getElementById('shareBtn').onclick=function(){var u=location.href.split('?')[0],t=document.title;
+   if(navigator.share){navigator.share({title:t,url:u}).catch(function(){});}
+   else{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){var x=document.getElementById('toast');x.classList.add('on');setTimeout(function(){x.classList.remove('on')},1800)}).catch(function(){window.open('https://t.me/share/url?url='+encodeURIComponent(u)+'&text='+encodeURIComponent(t))});}
+   window.s4rTrack&&s4rTrack('share');};
+  document.getElementById('askBtn').addEventListener('click',function(){window.s4rTrack&&s4rTrack('ask')});
+ }
+})();
+</script>
+<!-- /BOTTOM BUTTONS -->
+
 <!-- BOOKING FORM (Serbia4Rent) -->
 <style>
 .bk{position:fixed;inset:0;background:rgba(20,25,22,.55);display:none;align-items:flex-end;justify-content:center;z-index:50}
@@ -254,7 +289,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
  })});
  function val(n){return Array.prototype.map.call(bk.querySelectorAll('[data-g="'+n+'"] .sel'),function(x){return x.dataset.v}).join(', ')}
  function go(t){window.location.href='https://t.me/Manager_Serbia4Rent?text='+encodeURIComponent(t)}
- document.querySelectorAll('a[href*="Manager_Serbia4Rent?text="]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();base=decodeURIComponent(a.href.split('text=')[1]);bk.classList.add('on')})});
+ document.querySelectorAll('a[href*="Manager_Serbia4Rent?text="]').forEach(function(a){if(a.id==='askBtn')return;a.addEventListener('click',function(e){e.preventDefault();window.s4rTrack&&s4rTrack('book_open');base=decodeURIComponent(a.href.split('text=')[1]);bk.classList.add('on')})});
  document.getElementById('bkSkip').onclick=function(e){e.preventDefault();go(base)};
  document.getElementById('bkGo').onclick=function(){
   var head=base.replace(/\s*Хочу записаться на просмотр\.?\s*$/,'');
@@ -264,7 +299,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
   if(who)L.push('👥 Кто будет жить: '+who);
   var w=val('when'); if(w)L.push('🗓 Удобно на просмотр: '+w);
   var m=document.getElementById('bkMore').value.trim(); if(m)L.push('💬 Дополнительно: '+m);
-  go(L.join('\n').replace(/\n+$/,''));
+  window.s4rTrack&&s4rTrack('book_send');go(L.join('\n').replace(/\n+$/,''));
  };
 })();
 </script>
