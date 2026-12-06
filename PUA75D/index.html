@@ -167,5 +167,72 @@ lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
 document.onkeydown=e=>{if(!lb.classList.contains('on'))return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);if(e.key==='Escape')lb.classList.remove('on')};
 let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(cur+(d<0?1:-1))});
 </script>
+<!-- BOOKING FORM (Serbia4Rent) -->
+<style>
+.bk{position:fixed;inset:0;background:rgba(20,25,22,.55);display:none;align-items:flex-end;justify-content:center;z-index:50}
+.bk.on{display:flex}
+.bk .sh{background:#fff;width:100%;max-width:520px;border-radius:20px 20px 0 0;padding:20px 18px 22px;max-height:92vh;overflow:auto;font-family:inherit}
+@media(min-width:600px){.bk{align-items:center}.bk .sh{border-radius:20px}}
+.bk h3{margin:0 0 4px;font-size:20px}
+.bk .hint{color:#6b756f;font-size:13px;margin:0 0 12px}
+.bk .q{font-weight:600;margin:16px 0 8px;font-size:15px}
+.bk .chips{display:flex;flex-wrap:wrap;gap:8px}
+.bk .chip{border:1.5px solid #dcd8d0;background:#faf8f4;border-radius:999px;padding:9px 14px;font-size:15px;cursor:pointer;user-select:none}
+.bk .chip.sel{background:#2f6b4f;border-color:#2f6b4f;color:#fff}
+.bk input,.bk textarea{width:100%;border:1.5px solid #dcd8d0;border-radius:12px;padding:10px 12px;font:inherit;font-size:15px;margin-top:8px;box-sizing:border-box}
+.bk textarea{min-height:70px;resize:vertical}
+.bk .go{display:block;width:100%;margin-top:18px;background:#2f6b4f;color:#fff;border:0;border-radius:14px;padding:14px;font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.bk .skip{display:block;text-align:center;margin-top:10px;color:#6b756f;font-size:13px}
+.bk .x{float:right;background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:#6b756f}
+</style>
+<div class="bk" id="bk" onclick="if(event.target===this)this.classList.remove('on')">
+ <div class="sh">
+  <button class="x" type="button" onclick="bk.classList.remove('on')">×</button>
+  <h3>Запись на просмотр</h3>
+  <p class="hint">Отметьте варианты — менеджер получит заявку в Telegram</p>
+  <div class="q">Животные</div>
+  <div class="chips" data-g="pets" data-multi="1">
+   <span class="chip" data-v="собака">🐶 Собака</span><span class="chip" data-v="кошка">🐱 Кошка</span><span class="chip" data-v="другое животное">🐾 Другое</span><span class="chip" data-v="нет" data-solo="1">✖️ Нет</span>
+  </div>
+  <div class="q">Кто будет жить</div>
+  <div class="chips" data-g="who">
+   <span class="chip" data-v="один/одна">🙋 Один / одна</span><span class="chip" data-v="пара">👫 Пара</span><span class="chip" data-v="семья с детьми">👨‍👩‍👧 Семья с детьми</span><span class="chip" data-v="с друзьями/соседями">👥 С друзьями</span>
+  </div>
+  <input id="bkWho" placeholder="Или напишите своё (например: двое взрослых и бабушка)">
+  <div class="q">Когда удобно на просмотр</div>
+  <div class="chips" data-g="when" data-multi="1">
+   <span class="chip" data-v="будни утром">🌅 Будни утром</span><span class="chip" data-v="будни днём">☀️ Будни днём</span><span class="chip" data-v="будни вечером">🌆 Будни вечером</span><span class="chip" data-v="выходные">🗓 Выходные</span><span class="chip" data-v="в любое время">👌 В любое время</span>
+  </div>
+  <div class="q">Что-то ещё?</div>
+  <textarea id="bkMore" placeholder="Дата заезда, срок, вопросы — по желанию"></textarea>
+  <button class="go" type="button" id="bkGo">Отправить менеджеру в Telegram</button>
+  <a class="skip" id="bkSkip" href="#">Написать без анкеты</a>
+ </div>
+</div>
+<script>
+(function(){
+ var base='',bk=document.getElementById('bk');
+ bk.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var c=e.target.closest('.chip');if(!c)return;
+  if(g.dataset.multi){ if(c.dataset.solo){g.querySelectorAll('.chip').forEach(function(x){if(x!==c)x.classList.remove('sel')})} else {var s=g.querySelector('[data-solo]');if(s)s.classList.remove('sel')} c.classList.toggle('sel'); }
+  else { var was=c.classList.contains('sel'); g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('sel')}); if(!was)c.classList.add('sel'); }
+ })});
+ function val(n){return Array.prototype.map.call(bk.querySelectorAll('[data-g="'+n+'"] .sel'),function(x){return x.dataset.v}).join(', ')}
+ function go(t){window.location.href='https://t.me/Manager_Serbia4Rent?text='+encodeURIComponent(t)}
+ document.querySelectorAll('a[href*="Manager_Serbia4Rent?text="]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();base=decodeURIComponent(a.href.split('text=')[1]);bk.classList.add('on')})});
+ document.getElementById('bkSkip').onclick=function(e){e.preventDefault();go(base)};
+ document.getElementById('bkGo').onclick=function(){
+  var head=base.replace(/\s*Хочу записаться на просмотр\.?\s*$/,'');
+  var who=[val('who'),document.getElementById('bkWho').value.trim()].filter(Boolean).join('; ');
+  var L=[head,'Хочу записаться на просмотр.',''];
+  var p=val('pets'); if(p)L.push('🐾 Животные: '+p);
+  if(who)L.push('👥 Кто будет жить: '+who);
+  var w=val('when'); if(w)L.push('🗓 Удобно на просмотр: '+w);
+  var m=document.getElementById('bkMore').value.trim(); if(m)L.push('💬 Дополнительно: '+m);
+  go(L.join('\n').replace(/\n+$/,''));
+ };
+})();
+</script>
+<!-- /BOOKING FORM -->
+
 </body>
 </html>
