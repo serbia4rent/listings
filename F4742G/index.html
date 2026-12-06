@@ -291,6 +291,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
  fetch('../listings.json?v='+Date.now()).then(function(r){return r.json()}).then(function(L){
   var cur=L.filter(function(x){return x.id===me})[0]||{type:me[0],pets:/P/.test(me.slice(1))};
   var others=L.filter(function(x){return x.id!==me}); if(!others.length) return;
+  function km(d){return d<1?Math.round(d*10)*100+' м':(Math.round(d*10)/10+'').replace('.',',')+' км'}
   function dist(x){return (cur.lat&&x.lat)?Math.hypot((x.lat-cur.lat)*111,(x.lon-cur.lon)*79):50}
   others.forEach(function(x){var dt=Math.abs(ORD.indexOf(x.type)-ORD.indexOf(cur.type));
    x._same=x.type===cur.type; x._s=(x._same?0:dt===1?30:60)+(cur.pets&&!x.pets?15:0)+dist(x)*2;});
@@ -298,7 +299,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
   var top=others.slice(0,4), anySame=top.some(function(x){return x._same});
   var sec=document.createElement('div'); sec.className='sim';
   sec.innerHTML='<h2>'+(anySame?'🏠 Похожие и другие актуальные квартиры':'🏠 Другие актуальные квартиры')+'</h2><p class="hint">Сейчас свободны, можно записаться на просмотр</p><div class="simg">'+
-   top.map(function(x){return '<a href="'+x.url+'" data-id="'+x.id+'"><div class="ph" style="background-image:url(\''+x.img+'\')">'+(x._same?'<span class="tag">похожая</span>':'')+'<span class="id">#'+x.id+'</span></div><div class="tx"><b>'+x.title.replace(/</g,'&lt;')+'</b><span>'+[RW[x.type],x.area?x.area+' м²':''].filter(Boolean).join(' · ')+'</span></div></a>'}).join('')+'</div>';
+   top.map(function(x){return '<a href="'+x.url+'" data-id="'+x.id+'"><div class="ph" style="background-image:url(\''+x.img+'\')">'+(x._same?'<span class="tag">похожая</span>':'')+'<span class="id">#'+x.id+'</span></div><div class="tx"><b>📍 '+(x.place||x.title).replace(/</g,'&lt;')+'</b><span>'+[RW[x.type],x.area?x.area+' м²':'',(cur.lat&&x.lat)?km(dist(x))+' отсюда':''].filter(Boolean).join(' · ')+'</span></div></a>'}).join('')+'</div>';
   var q=document.querySelectorAll('.quote'), anchor=document.querySelector('.acts')||q[q.length-1];
   if(anchor) anchor.insertAdjacentElement('afterend',sec);
   sec.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){window.s4rTrack&&s4rTrack('similar_'+a.dataset.id)})});
