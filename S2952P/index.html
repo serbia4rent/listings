@@ -237,6 +237,45 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
 </script>
 <!-- /BOTTOM BUTTONS -->
 
+<!-- SIMILAR LISTINGS (Serbia4Rent) -->
+<style>
+.sim{margin:30px 0 6px}
+.sim h2{margin:0 0 4px}
+.sim .hint{color:#6b756f;font-size:13px;margin:0 0 12px}
+.simg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:700px){.simg{grid-template-columns:repeat(4,1fr)}}
+.simg a{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:#1f2a24;box-shadow:0 1px 3px rgba(0,0,0,.08);transition:transform .15s}
+.simg a:hover{transform:translateY(-2px)}
+.simg .ph{position:relative;height:120px;background:#e9f1ec center/cover no-repeat}
+.simg .tag{position:absolute;left:8px;top:8px;background:#2f6b4f;color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px}
+.simg .id{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.92);font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px}
+.simg .tx{padding:9px 10px 11px}
+.simg .tx b{display:block;font-size:13px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.simg .tx span{display:block;color:#6b756f;font-size:12px;margin-top:3px}
+</style>
+<script>
+(function(){
+ var me=(document.title.match(/#(\w+)/)||[])[1]; if(!me) return;
+ var ORD='SOEDTFH', RW={S:'студия',O:'однокомнатная',E:'полуторная',D:'двухкомнатная',T:'2,5–3 комнаты',F:'3,5+ комнаты',H:'дом'};
+ fetch('../listings.json?v='+Date.now()).then(function(r){return r.json()}).then(function(L){
+  var cur=L.filter(function(x){return x.id===me})[0]||{type:me[0],pets:/P/.test(me.slice(1))};
+  var others=L.filter(function(x){return x.id!==me}); if(!others.length) return;
+  function dist(x){return (cur.lat&&x.lat)?Math.hypot((x.lat-cur.lat)*111,(x.lon-cur.lon)*79):50}
+  others.forEach(function(x){var dt=Math.abs(ORD.indexOf(x.type)-ORD.indexOf(cur.type));
+   x._same=x.type===cur.type; x._s=(x._same?0:dt===1?30:60)+(cur.pets&&!x.pets?15:0)+dist(x)*2;});
+  others.sort(function(a,b){return a._s-b._s});
+  var top=others.slice(0,4), anySame=top.some(function(x){return x._same});
+  var sec=document.createElement('div'); sec.className='sim';
+  sec.innerHTML='<h2>'+(anySame?'🏠 Похожие и другие актуальные квартиры':'🏠 Другие актуальные квартиры')+'</h2><p class="hint">Сейчас свободны, можно записаться на просмотр</p><div class="simg">'+
+   top.map(function(x){return '<a href="'+x.url+'" data-id="'+x.id+'"><div class="ph" style="background-image:url(\''+x.img+'\')">'+(x._same?'<span class="tag">похожая</span>':'')+'<span class="id">#'+x.id+'</span></div><div class="tx"><b>'+x.title.replace(/</g,'&lt;')+'</b><span>'+[RW[x.type],x.area?x.area+' м²':''].filter(Boolean).join(' · ')+'</span></div></a>'}).join('')+'</div>';
+  var q=document.querySelectorAll('.quote'), anchor=document.querySelector('.acts')||q[q.length-1];
+  if(anchor) anchor.insertAdjacentElement('afterend',sec);
+  sec.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){window.s4rTrack&&s4rTrack('similar_'+a.dataset.id)})});
+ }).catch(function(){});
+})();
+</script>
+<!-- /SIMILAR LISTINGS -->
+
 <!-- BOOKING FORM (Serbia4Rent) -->
 <style>
 .bk{position:fixed;inset:0;background:rgba(20,25,22,.55);display:none;align-items:flex-end;justify-content:center;z-index:50}
