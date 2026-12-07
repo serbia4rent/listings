@@ -75,7 +75,7 @@
 "id": "S4745P",
 "url": "../S4745P/",
 "title": "🐾 Звездара. Pet-friendly. Рядом с ТЦ «Авив Парк»",
-"img": "https://serbia4rent.github.io/listings/S4745/img/02.jpg",
+"img": "../S4745P/img/02.jpg",
 "type": "S",
 "pets": true,
 "lat": 44.786190259736,
