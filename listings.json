@@ -604,6 +604,44 @@
 "src": "data.json"
 },
 {
+"id": "E4766G",
+"url": "../E4766G/",
+"title": "🏛️ Старый город (Дорчол). Паркинг",
+"img": "../E4766G/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.821328,
+"lon": 20.47106,
+"area": "43",
+"place": "Старый город (Дорчол)",
+"area_n": 43,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": false,
+"floor": "2 / 6",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Паркинг"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2019,
+"photos": [
+"E4766G/img/thumb/02.jpg",
+"E4766G/img/thumb/05.jpg",
+"E4766G/img/thumb/07.jpg",
+"E4766G/img/thumb/09.jpg"
+],
+"added": null,
+"emoji": "🏛️",
+"src": "data.json"
+},
+{
 "id": "F4738",
 "url": "../F4738/",
 "title": "🏢 Белград на воде (Савски Венац). Pet-friendly. Паркинг. Рядом с набережной. Новостройка",
@@ -1071,7 +1109,7 @@
 "T4765/img/thumb/05.jpg",
 "T4765/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-08",
 "emoji": "⛪",
 "src": "data.json"
 }
