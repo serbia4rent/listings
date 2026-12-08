@@ -56,10 +56,12 @@
     }
     return { t: 'Заезд: ' + x.move_in, now: false };
   }
+  // «Новинка» только у 5 самых свежих объектов (и не старше 3 дней), чтобы метка не стояла на всём каталоге.
+  var NEWEST = {};
   function isNew(x) {
     if (!x.added) return false;
     var d = (Date.parse(TODAY) - Date.parse(x.added)) / 864e5;
-    return d >= 0 && d < 3;
+    return d >= 0 && d < 3 && !!NEWEST[x.id];
   }
   function idNum(x) { return parseInt(String(x.id).replace(/\D/g, ''), 10) || 0; }
   function areaTxt(x) { return x.area_n != null ? String(x.area_n).replace('.', ',') + ' м²' : (x.area ? x.area + ' м²' : ''); }
@@ -659,8 +661,8 @@
     map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
     Lf.control.zoom({ position: 'topright', zoomInTitle: 'Приблизить', zoomOutTitle: 'Отдалить' }).addTo(map);
     // Подложка: стандартные тайлы OpenStreetMap, приглушённые CSS-фильтром (.tiles) под бежевую гамму.
-    // CARTO Positron из ТЗ с 2026 года отдаёт без ключа заглушку «API KEY REQUIRED»;
-    // если появится ключ CARTO, достаточно поменять TILES ниже и убрать фильтр в catalog.css.
+    // Пробовали: CARTO Positron без ключа отдаёт заглушку «API KEY REQUIRED»; Esri Light Gray без подписей слишком пустая (улиц не видно).
+    // Русские подписи улиц даст только провайдер с ключом (например MapTiler, language=ru): тогда поменять TILES и убрать фильтр .tiles.
     var TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
     Lf.tileLayer(TILES, {
       maxZoom: 19, className: 'tiles', crossOrigin: false,
@@ -978,6 +980,10 @@
 
   fetch('listings.json?v=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(start)
+    .then(function (data) {
+      (data || []).slice().sort(function (p, q) { return (q.added || '').localeCompare(p.added || '') || idNum(q) - idNum(p); })
+        .slice(0, 5).forEach(function (x) { NEWEST[x.id] = 1; });
+      start(data);
+    })
     .catch(function (e) { if (window.console) console.error('listings.json', e); showError(); });
 })();
