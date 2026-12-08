@@ -642,6 +642,44 @@
 "src": "data.json"
 },
 {
+"id": "E4769G",
+"url": "../E4769G/",
+"title": "🏙️ Врачар (Црвени крст). Паркинг.",
+"img": "../E4769G/img/03.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.795467,
+"lon": 20.483691,
+"area": "47",
+"place": "Врачар (Црвени крст)",
+"area_n": 47,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "6 / 6",
+"district": "Врачар",
+"micro": "Црвени крст",
+"features": [
+"Паркинг"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4769G/img/thumb/03.jpg",
+"E4769G/img/thumb/02.jpg",
+"E4769G/img/thumb/04.jpg",
+"E4769G/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
 "id": "F4738",
 "url": "../F4738/",
 "title": "🏢 Белград на воде (Савски Венац). Pet-friendly. Паркинг. Рядом с набережной. Новостройка",
