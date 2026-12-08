@@ -553,7 +553,7 @@
     $('#moreBtn').classList.toggle('on', hiddenN > 0);
     $('#moreBtn').setAttribute('aria-label', 'Все фильтры' + (ac ? ', активно: ' + ac : ''));
     $('#reset').hidden = !(ac || S.inView);
-    $('#found').innerHTML = '<span class="fw">' + (S.inView ? 'В области карты ' : 'Найдено ') + '</span><b>' + nFound + '</b> ' + plural(nFound, 'квартира', 'квартиры', 'квартир');
+    $('#found').innerHTML = '<span class="fw">' + (S.inView ? 'В области карты ' : (nFound % 10 === 1 && nFound % 100 !== 11 ? 'Найдена ' : 'Найдено ')) + '</span><b>' + nFound + '</b> ' + plural(nFound, 'квартира', 'квартиры', 'квартир');
     $('#sort').value = S.sort;
   }
 
