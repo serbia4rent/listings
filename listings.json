@@ -661,9 +661,9 @@
 "district": "Старый город",
 "micro": "Дорчол",
 "features": [],
-"move_in": "с 1 января 2027",
+"move_in": null,
 "move_now": false,
-"move_date": "2027-01-01",
+"move_date": null,
 "min_term": "1 год",
 "new_build": false,
 "year": 2013,
@@ -673,7 +673,7 @@
 "E4767/img/thumb/06.jpg",
 "E4767/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-09",
 "emoji": "🏛️",
 "src": "data.json"
 },
