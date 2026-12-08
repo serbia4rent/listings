@@ -859,45 +859,6 @@
 "src": "data.json"
 },
 {
-"id": "S2952P",
-"url": "../S2952P/",
-"title": "🐾 Вождовац (Авала, Икея). Pet-friendly",
-"img": "../S2952P/img/02.jpg",
-"type": "S",
-"pets": true,
-"lat": 44.7208405,
-"lon": 20.5003674,
-"area": "23",
-"place": "Вождовац (Авала, Икея)",
-"price": null,
-"area_n": 23,
-"rooms": "S",
-"rooms_label": "студия",
-"parking": false,
-"lift": null,
-"floor": null,
-"district": "Вождовац",
-"micro": "Авала, Икея",
-"features": [
-"Pet-friendly"
-],
-"move_in": "Сразу",
-"move_now": true,
-"move_date": null,
-"min_term": "1 год",
-"new_build": false,
-"year": null,
-"photos": [
-"S2952P/img/thumb/02.jpg",
-"S2952P/img/thumb/01.jpg",
-"S2952P/img/thumb/03.jpg",
-"S2952P/img/thumb/04.jpg"
-],
-"added": "2026-12-06",
-"emoji": "🐾",
-"src": "html"
-},
-{
 "id": "S4745P",
 "url": "../S4745P/",
 "title": "🐾 Звездара. Pet-friendly. Рядом с ТЦ «Авив Парк»",
