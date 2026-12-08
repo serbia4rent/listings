@@ -282,7 +282,14 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
  var me=(document.title.match(/#(\w+)/)||[])[1]; if(!me) return;
  var ORD='SOEDTFH', RW={S:'студия',O:'однокомнатная',E:'полуторная',D:'двухкомнатная',T:'2,5–3 комнаты',F:'3,5+ комнаты',H:'дом'};
  fetch('../listings.json?v='+Date.now()).then(function(r){return r.json()}).then(function(L){
-  var cur=L.filter(function(x){return x.id===me})[0]||{type:me[0],pets:/P/.test(me.slice(1))};
+  var cur=L.filter(function(x){return x.id===me})[0];
+  if(!cur){ // квартира сдана: её данные лежат в rented.json
+   return fetch('../rented.json?v='+Date.now()).then(function(r){return r.json()}).catch(function(){return []}).then(function(G){
+    show(L,(G||[]).filter(function(x){return x.id===me})[0]||{type:me[0],pets:/P/.test(me.slice(1))});});
+  }
+  show(L,cur);
+ }).catch(function(){});
+ function show(L,cur){
   var others=L.filter(function(x){return x.id!==me}); if(!others.length) return;
   function km(d){return d<1?Math.round(d*10)*100+' м':(Math.round(d*10)/10+'').replace('.',',')+' км'}
   function dist(x){return (cur.lat&&x.lat)?Math.hypot((x.lat-cur.lat)*111,(x.lon-cur.lon)*79):50}
@@ -297,7 +304,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
   if(anchor) anchor.insertAdjacentElement('afterend',sec);
   sec.querySelector('a.all').addEventListener('click',function(){window.s4rTrack&&s4rTrack('to_catalog_bottom')});
   sec.querySelectorAll('.simg a').forEach(function(a){a.addEventListener('click',function(){window.s4rTrack&&s4rTrack('similar_'+a.dataset.id)})});
- }).catch(function(){});
+ }
 })();
 </script>
 <!-- /SIMILAR LISTINGS -->
@@ -376,6 +383,59 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
 <script>window.s4rTrack=function(ev){try{var id=(document.title.match(/#(\w+)/)||[])[1]||'page';window.goatcounter&&goatcounter.count&&goatcounter.count({path:id+'/'+ev,title:id+': '+ev,event:true})}catch(e){}}</script>
 <script data-goatcounter="https://serbia4rent.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <!-- /COUNTER -->
+
+<!-- EXTRAS (Serbia4Rent): цена из каталога + вид «квартира сдана» -->
+<style>
+.hero .price{position:absolute;right:16px;bottom:16px;background:#2f6b4f;color:#fff;padding:8px 14px;border-radius:12px;font:800 18px "Manrope",Arial,sans-serif;white-space:nowrap}
+.hero .price small{font-weight:600;font-size:13px;opacity:.85}
+body.is-rented .hero .price{display:none}
+.gone{display:none}
+body.is-rented .gone{display:block;background:#fff;border-radius:18px;padding:22px 20px;margin:0 0 18px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.08);border:1.5px solid #e6e2da}
+.gone .em{font-size:44px;line-height:1}
+.gone h2{font:800 24px/1.2 "Manrope",Arial,sans-serif;margin:10px 0 6px}
+.gone p{margin:0 auto 16px;max-width:460px;color:#6b756f}
+.gone .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.gone .btns a{display:inline-block;border-radius:12px;padding:12px 18px;font:700 15px "Manrope",Arial,sans-serif;text-decoration:none}
+.gone .b1{background:#2f6b4f;color:#fff}
+.gone .b2{background:#e9f1ec;color:#2f6b4f}
+body.is-rented .wrap>*:not(.topbar):not(.gone):not(.sim){filter:grayscale(1);opacity:.5}
+body.is-rented .wrap>.quote,body.is-rented .wrap>.acts,body.is-rented .wrap>.route{pointer-events:none}
+body.is-rented .sim{margin:0 0 26px}
+.cta-free{display:none}
+body.is-rented .cta-free{display:block;position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(250,248,244,.96);backdrop-filter:blur(6px);border-top:1px solid #e6e2da;z-index:5}
+.cta-free a{display:block;max-width:560px;margin:0 auto;text-align:center;background:#2f6b4f;color:#fff;text-decoration:none;font:700 17px "Manrope",Arial,sans-serif;padding:14px;border-radius:12px}
+</style>
+<div class="cta-free"><a href="../" onclick="window.s4rTrack&&s4rTrack('rented_to_catalog')">Смотреть свободные квартиры</a></div>
+<script>
+(function(){
+ var id=(document.title.match(/#(\w+)/)||[])[1]; if(!id) return;
+ var wrap=document.querySelector('.wrap'); if(!wrap) return;
+ var rented=document.body.classList.contains('is-rented');
+ if(rented){
+  var g=document.createElement('div'); g.className='gone';
+  g.innerHTML='<div class="em">😔</div><h2>Эта квартира уже сдана</h2><p>Но у нас есть похожие свободные варианты. Посмотрите их ниже или откройте весь каталог.</p><div class="btns"><a class="b1" href="#similar">Показать похожие</a><a class="b2" href="../">Все квартиры</a></div>';
+  var tb=wrap.querySelector('.topbar');
+  if(tb) tb.insertAdjacentElement('afterend',g); else wrap.insertBefore(g,wrap.firstChild);
+  g.querySelector('.b1').addEventListener('click',function(e){var s=document.querySelector('.sim'); if(s){e.preventDefault(); s.scrollIntoView({behavior:'smooth',block:'start'});} else {this.setAttribute('href','../');}});
+  // блок «Похожие» появляется асинхронно: переносим его сразу под сообщение
+  var n=0, t=setInterval(function(){
+   var s=document.querySelector('.sim');
+   if(s){clearInterval(t); s.id='similar'; g.insertAdjacentElement('afterend',s); var h=s.querySelector('h2'); if(h) h.textContent='🏠 Похожие свободные квартиры';}
+   else if(++n>40) clearInterval(t);
+  },150);
+  window.s4rTrack&&setTimeout(function(){s4rTrack('rented_view')},1500);
+  return;
+ }
+ fetch('../listings.json?v='+Date.now()).then(function(r){return r.json()}).then(function(L){
+  var x=L.filter(function(y){return y.id===id})[0]; if(!x||!x.price) return;
+  var hero=document.querySelector('.hero'); if(!hero) return;
+  var p=document.createElement('div'); p.className='price';
+  p.innerHTML=String(x.price).replace(/\B(?=(\d{3})+$)/g,' ')+' € <small>/ мес</small>';
+  hero.appendChild(p);
+ }).catch(function(){});
+})();
+</script>
+<!-- /EXTRAS -->
 
 </body>
 </html>
