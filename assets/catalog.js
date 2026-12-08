@@ -7,6 +7,7 @@
   var MGR = 'https://t.me/Manager_Serbia4Rent';
   var FAV_KEY = 's4r_fav';
   var STEP = 5;
+  var PSTEP = 50;
   var LEAFLET = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/';
   var CLUSTER = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/';
   var ROOMS = [['S', 'Студия'], ['O', '1'], ['E', '1,5'], ['D', '2'], ['T', '2,5–3'], ['F', '3,5+'], ['H', 'Дом']];
@@ -68,10 +69,15 @@
   function features(x) {
     return (x.features || []).filter(function (f) { return !/^(pet-friendly|паркинг)$/i.test(f); }).slice(0, 2);
   }
+  // «1 250 €»: неразрывный пробел в тысячах и перед знаком евро
+  function money(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + '\u00a0€'; }
+  function hasPrice(x) { return typeof x.price === 'number' && x.price > 0; }
+  function priceTxt(x) { return hasPrice(x) ? money(x.price) : ''; }
+  function rangeLbl(r, lo, hi, f) { return r[0] <= lo ? 'до ' + f(r[1]) : r[1] >= hi ? 'от ' + f(r[0]) : f(r[0]).replace(/\u00a0€$/, '') + '–' + f(r[1]); }
   function placeTxt(x) { return (x.district || x.place || '') + (x.micro ? ' (' + x.micro + ')' : ''); }
 
   /* ---------- состояние ---------- */
-  var L = [], BY = {}, AMIN = 0, AMAX = 0;
+  var L = [], BY = {}, AMIN = 0, AMAX = 0, PMIN = 0, PMAX = 0;
   var S = freshState();
   var fav = loadFav();
   var mapApi = null;         // появляется после загрузки Leaflet
@@ -79,7 +85,7 @@
   var lastEmptyKey = '';
 
   function freshState() {
-    return { d: [], r: [], a: null, pets: false, park: false, lift: false, now: false, sel: false, sort: 'new', shared: null, inView: false };
+    return { d: [], r: [], p: null, a: null, pets: false, park: false, lift: false, now: false, sel: false, sort: 'new', shared: null, inView: false };
   }
   function loadFav() {
     try { var v = JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); return Array.isArray(v) ? v.filter(function (s) { return typeof s === 'string'; }) : []; }
@@ -99,7 +105,8 @@
       if (k === 'd') st.d = v.split(',').map(function (s) { return s.trim(); }).filter(Boolean);
       else if (k === 'r') st.r = v.split(',').filter(function (s) { return /^[SOEDTFH]$/.test(s); });
       else if (k === 'a') { var m = v.match(/^(\d+)-(\d+)$/); if (m) st.a = [+m[1], +m[2]]; }
-      else if (k === 'sort' && /^(new|area_asc|area_desc)$/.test(v)) st.sort = v;
+      else if (k === 'p') { var mp = v.match(/^(\d+)-(\d+)$/); if (mp) st.p = [+mp[1], +mp[2]]; }
+      else if (k === 'sort' && /^(new|price_asc|price_desc|area_asc|area_desc)$/.test(v)) st.sort = v;
       else if (k === 'fav') st.shared = v.split(',').map(function (s) { return s.trim().replace(/^#/, ''); }).filter(function (s) { return /^[A-Za-z0-9]{2,12}$/.test(s); });
       else if (TG[k] && v === '1') st[k] = true;
     });
@@ -112,6 +119,7 @@
     if (S.shared) p.push('fav=' + S.shared.join(','));
     if (S.d.length) p.push('d=' + S.d.map(enc).join(','));
     if (S.r.length) p.push('r=' + S.r.join(','));
+    if (S.p) p.push('p=' + S.p[0] + '-' + S.p[1]);
     if (S.a) p.push('a=' + S.a[0] + '-' + S.a[1]);
     TOGGLES.forEach(function (t) { if (S[t.k]) p.push(t.k + '=1'); });
     if (S.sort !== 'new') p.push('sort=' + S.sort);
@@ -125,6 +133,12 @@
       if (lo > hi) { var t = lo; lo = hi; hi = t; }
       S.a = (lo <= AMIN && hi >= AMAX) ? null : [lo, hi];
     }
+    // цена так же; объекты без цены видны, только пока фильтр цены выключен
+    if (S.p) {
+      var plo = Math.max(PMIN, Math.min(S.p[0], PMAX)), phi = Math.min(PMAX, Math.max(S.p[1], PMIN));
+      if (plo > phi) { var pt = plo; plo = phi; phi = pt; }
+      S.p = (plo <= PMIN && phi >= PMAX) ? null : [plo, phi];
+    }
     if (S.sel && !fav.length) S.sel = false;
   }
 
@@ -133,6 +147,7 @@
     if (S.shared && S.shared.indexOf(x.id) < 0) return false;
     if (skip !== 'd' && S.d.length && S.d.indexOf(x.district) < 0) return false;
     if (skip !== 'r' && S.r.length && S.r.indexOf(x.rooms) < 0) return false;
+    if (skip !== 'p' && S.p && (!hasPrice(x) || x.price < S.p[0] || x.price > S.p[1])) return false;
     if (skip !== 'a' && S.a && (x.area_n == null || x.area_n < S.a[0] || x.area_n > S.a[1])) return false;
     for (var i = 0; i < TOGGLES.length; i++) {
       var t = TOGGLES[i];
@@ -143,13 +158,17 @@
   }
   function sorted(list) {
     var a = list.slice();
-    if (S.sort === 'area_asc') a.sort(function (p, q) { return (p.area_n || 0) - (q.area_n || 0) || idNum(q) - idNum(p); });
+    // без цены всегда в конце
+    var pr = function (x, d) { return hasPrice(x) ? x.price * d : Infinity; };
+    if (S.sort === 'price_asc') a.sort(function (p, q) { return pr(p, 1) - pr(q, 1) || idNum(q) - idNum(p); });
+    else if (S.sort === 'price_desc') a.sort(function (p, q) { return pr(p, -1) - pr(q, -1) || idNum(q) - idNum(p); });
+    else if (S.sort === 'area_asc') a.sort(function (p, q) { return (p.area_n || 0) - (q.area_n || 0) || idNum(q) - idNum(p); });
     else if (S.sort === 'area_desc') a.sort(function (p, q) { return (q.area_n || 0) - (p.area_n || 0) || idNum(q) - idNum(p); });
     else a.sort(function (p, q) { return (q.added || '').localeCompare(p.added || '') || idNum(q) - idNum(p); });
     return a;
   }
   function activeCount() {
-    var n = (S.d.length ? 1 : 0) + (S.r.length ? 1 : 0) + (S.a ? 1 : 0);
+    var n = (S.d.length ? 1 : 0) + (S.r.length ? 1 : 0) + (S.p ? 1 : 0) + (S.a ? 1 : 0);
     TOGGLES.forEach(function (t) { if (S[t.k]) n++; });
     return n;
   }
@@ -198,6 +217,7 @@
         '<button type="button" class="favb" aria-pressed="false" aria-label="Добавить #' + esc(x.id) + ' в подборку">' + HEART + '</button>' +
       '</div>' +
       '<a class="info" href="' + href + '">' +
+        (hasPrice(x) ? '<span class="price">' + esc(money(x.price)) + '<small> / мес</small></span>' : '') +
         '<span class="place">📍 ' + esc(x.district || x.place) + (x.micro ? ' <span class="mi">(' + esc(x.micro) + ')</span>' : '') + '</span>' +
         (meta ? '<span class="meta">' + meta + '</span>' : '') +
         (f.length ? '<span class="feat">' + f.map(esc).join(' · ') + '</span>' : '') +
@@ -370,26 +390,30 @@
     });
     return box;
   }
-  function rangeArea() {
+  function rangeArea() { return rangeBox('a', AMIN, AMAX, STEP, 'Площадь', 'м²', function (n) { return n + ' м²'; }); }
+  function rangePrice() { return rangeBox('p', PMIN, PMAX, PSTEP, 'Цена', '€ в месяц', money); }
+  // двойной ползунок: key — поле состояния (S.a / S.p), fmt — подпись значения
+  function rangeBox(key, MIN, MAX, step, name, unit, fmt) {
     var w = el('div', 'range');
     w.innerHTML = '<div class="range-val"></div><div class="dual"><span class="rail"></span><span class="fill"></span>' +
-      '<input type="range" aria-label="Площадь от, м²"><input type="range" aria-label="Площадь до, м²"></div>' +
-      '<div class="range-scale"><span>' + AMIN + ' м²</span><span>' + AMAX + ' м²</span></div>';
+      '<input type="range" aria-label="' + name + ' от, ' + unit + '"><input type="range" aria-label="' + name + ' до, ' + unit + '"></div>' +
+      '<div class="range-scale"><span>' + esc(fmt(MIN)) + '</span><span>' + esc(fmt(MAX)) + '</span></div>';
     var ins = $$('input', w), fill = $('.fill', w), val = $('.range-val', w);
-    ins.forEach(function (i) { i.min = AMIN; i.max = AMAX; i.step = STEP; });
-    function cur() { return S.a || [AMIN, AMAX]; }
+    ins.forEach(function (i) { i.min = MIN; i.max = MAX; i.step = step; });
+    function cur() { return S[key] || [MIN, MAX]; }
+    function span2(lo, hi) { return fmt(lo).replace(/\u00a0€$/, '').replace(/ м²$/, '') + '–' + fmt(hi); }   // «400–1 500 €», «25–60 м²»
     function paint(lo, hi) {
-      var span = Math.max(1, AMAX - AMIN);
-      fill.style.left = ((lo - AMIN) / span * 100) + '%';
-      fill.style.right = ((AMAX - hi) / span * 100) + '%';
-      val.innerHTML = (lo <= AMIN && hi >= AMAX) ? 'Любая <small>' + AMIN + '–' + AMAX + ' м²</small>' : lo + '–' + hi + ' м²';
+      var span = Math.max(1, MAX - MIN);
+      fill.style.left = ((lo - MIN) / span * 100) + '%';
+      fill.style.right = ((MAX - hi) / span * 100) + '%';
+      val.innerHTML = (lo <= MIN && hi >= MAX) ? 'Любая <small>' + esc(span2(MIN, MAX)) + '</small>' : esc(span2(lo, hi));
     }
-    var commit = debounce(function () { track('filter_a'); }, 600);
+    var commit = debounce(function () { track('filter_' + key); }, 600);
     ins.forEach(function (inp, k) {
       inp.addEventListener('input', function () {
         var lo = +ins[0].value, hi = +ins[1].value;
         if (lo > hi) { if (k === 0) { lo = hi; ins[0].value = lo; } else { hi = lo; ins[1].value = hi; } }
-        S.a = [lo, hi]; normalize(); paint(lo, hi); render({ fromRange: true }); commit();
+        S[key] = [lo, hi]; normalize(); paint(lo, hi); render({ fromRange: true }); commit();
       });
     });
     updaters.push(function () {
@@ -422,7 +446,7 @@
   }
   function sortChips() {
     var box = el('div', 'chips sortchips');
-    [['new', 'Сначала новые'], ['area_asc', 'Площадь ↑'], ['area_desc', 'Площадь ↓']].forEach(function (o) {
+    [['new', 'Сначала новые'], ['price_asc', 'Сначала дешевле'], ['price_desc', 'Сначала дороже'], ['area_asc', 'Площадь ↑'], ['area_desc', 'Площадь ↓']].forEach(function (o) {
       var b = el('button', 'chip'); b.type = 'button'; b.textContent = o[1];
       b.addEventListener('click', function () { S.sort = o[0]; $('#sort').value = o[0]; track('filter_sort'); render(); });
       box.appendChild(b);
@@ -445,11 +469,12 @@
     updaters = [];
     pop.innerHTML = '';
     if (key === 'd') pop.appendChild(section('Район', chipsDistricts()));
+    if (key === 'p') pop.appendChild(section('Цена в месяц', rangePrice()));
     if (key === 'r') pop.appendChild(section('Комнаты', chipsRooms()));
     if (key === 'a') pop.appendChild(section('Площадь', rangeArea()));
     var foot = el('div', 'pop-foot');
     foot.innerHTML = '<button type="button" class="linkbtn">Очистить</button><button type="button" class="btn btn-accent">Готово</button>';
-    foot.firstChild.addEventListener('click', function () { if (key === 'a') setS('a', null); else setS(key, []); });
+    foot.firstChild.addEventListener('click', function () { if (key === 'a' || key === 'p') setS(key, null); else setS(key, []); });
     foot.lastChild.addEventListener('click', function () { closePop(); });
     pop.appendChild(foot);
     pop.hidden = false;
@@ -478,6 +503,7 @@
     updaters = [];
     var body = $('#sheetBody'); body.innerHTML = '';
     body.appendChild(section('Район', chipsDistricts(), 'shD'));
+    body.appendChild(section('Цена в месяц', rangePrice(), 'shP'));
     body.appendChild(section('Комнаты', chipsRooms(), 'shR'));
     body.appendChild(section('Площадь', rangeArea(), 'shA'));
     var t = section('Дополнительно', toggleRows(['pets', 'park', 'lift', 'now', 'sel']));
@@ -487,7 +513,7 @@
     $('#sheet').hidden = false; sheetOpen = true;
     document.body.classList.add('lock');
     runUpdaters(); updateSheetBtn();
-    if (focusSec) { var s = $('#' + focusSec, body); if (s) body.scrollTop = s.offsetTop - 8; }
+    if (focusSec) { var s = $('#' + focusSec, body); if (s) body.scrollTop += s.getBoundingClientRect().top - body.getBoundingClientRect().top - 8; }
     setTimeout(function () { var f = $('#sheet .sheet-box'); f && f.focus({ preventScroll: true }); }, 30);
   }
   function closeSheet() {
@@ -504,7 +530,7 @@
 
   /* кнопки в строке фильтров */
   function renderBar(nFound) {
-    var dB = $('[data-open="d"]'), rB = $('[data-open="r"]'), aB = $('[data-open="a"]');
+    var dB = $('[data-open="d"]'), rB = $('[data-open="r"]'), aB = $('[data-open="a"]'), pB = $('[data-open="p"]');
     $('.fbtn-t', dB).textContent = !S.d.length ? 'Район' : S.d.length === 1 ? S.d[0] : 'Район · ' + S.d.length;
     dB.classList.toggle('on', S.d.length > 0);
     var rl = S.r.map(function (k) { for (var i = 0; i < ROOMS.length; i++) if (ROOMS[i][0] === k) return ROOMS[i][1]; return k; });
@@ -512,6 +538,8 @@
     rB.classList.toggle('on', S.r.length > 0);
     $('.fbtn-t', aB).textContent = S.a ? S.a[0] + '–' + S.a[1] + ' м²' : 'Площадь';
     aB.classList.toggle('on', !!S.a);
+    $('.fbtn-t', pB).textContent = S.p ? rangeLbl(S.p, PMIN, PMAX, money) : 'Цена';
+    pB.classList.toggle('on', !!S.p);
     $$('.fbtn.tg').forEach(function (b) {
       var k = b.dataset.tg;
       b.setAttribute('aria-pressed', !!S[k]);
@@ -520,7 +548,7 @@
     });
     var ac = activeCount();
     // на телефоне в строке видны не все фильтры: на кнопке общее число, на широком экране только спрятанные
-    var hiddenN = isPhone() ? ac : ['lift', 'now'].filter(function (k) { return S[k]; }).length;
+    var hiddenN = isPhone() ? ac : ['park', 'lift', 'now'].filter(function (k) { var b = $('.fbtn[data-tg="' + k + '"]'); return S[k] && !(b && b.offsetParent); }).length;
     var fc = $('#fcount'); fc.hidden = !hiddenN; fc.textContent = hiddenN;
     $('#moreBtn').classList.toggle('on', hiddenN > 0);
     $('#moreBtn').setAttribute('aria-label', 'Все фильтры' + (ac ? ', активно: ' + ac : ''));
@@ -534,6 +562,7 @@
     var p = [];
     if (S.d.length) p.push(S.d.join(' или '));
     if (S.r.length) p.push(S.r.map(function (k) { return ROOMS_ASK[k]; }).join(' или '));
+    if (S.p) p.push(rangeLbl(S.p, PMIN, PMAX, function (n) { return money(n).replace(/\u00a0/g, ' '); }));
     if (S.a) p.push(S.a[0] <= AMIN ? 'до ' + S.a[1] + ' м²' : S.a[1] >= AMAX ? 'от ' + S.a[0] + ' м²' : S.a[0] + '–' + S.a[1] + ' м²');
     ['pets', 'park', 'lift', 'now'].forEach(function (k) { if (S[k]) p.push(TG[k].ask); });
     return 'Здравствуйте! Ищу квартиру' + (p.length ? ': ' + p.join(', ') : '') + '.';
@@ -545,7 +574,7 @@
     box.hidden = false;
     box.innerHTML = '<div class="em" aria-hidden="true">🔍</div>' +
       '<h3>' + (inView && !activeCount() ? 'В этой части карты квартир нет' : 'По таким параметрам сейчас ничего нет') + '</h3>' +
-      '<p>' + (inView ? 'Сдвиньте или отдалите карту, либо выключите поиск в видимой области.' : 'Попробуйте убрать часть фильтров или расширить площадь.') + '</p>' +
+      '<p>' + (inView ? 'Сдвиньте или отдалите карту, либо выключите поиск в видимой области.' : 'Попробуйте убрать часть фильтров, расширить бюджет или площадь.') + '</p>' +
       '<div class="acts"><button type="button" class="btn btn-accent" id="emReset">Сбросить фильтры</button></div>' +
       '<div class="ask"><p>Напишите менеджеру, что ищете, и мы сообщим, когда появится подходящий вариант.</p>' +
       '<a class="btn btn-line" id="emAsk" href="' + esc(MGR + '?text=' + encodeURIComponent(askText())) + '">💬 Написать менеджеру</a></div>';
@@ -606,7 +635,7 @@
       var ph = (x.photos && x.photos[0]) || (x.img || '').replace(/^\.\.\//, '');
       return '<a class="rc" href="' + esc(x.id) + '/" data-id="' + esc(x.id) + '">' +
         '<span class="rph" style="background-image:url(\'' + esc(ph) + '\')"><span class="rid">#' + esc(x.id) + '</span></span>' +
-        '<span class="rtx"><b>' + esc(placeTxt(x)) + (fav.indexOf(x.id) >= 0 ? '<span class="rfav" aria-label="в подборке">♥</span>' : '') + '</b>' +
+        '<span class="rtx">' + (hasPrice(x) ? '<span class="rpr">' + esc(money(x.price)) + '<small> / мес</small></span>' : '') + '<b>' + esc(placeTxt(x)) + (fav.indexOf(x.id) >= 0 ? '<span class="rfav" aria-label="в подборке">♥</span>' : '') + '</b>' +
         '<span>' + esc([x.rooms_label, areaTxt(x)].filter(Boolean).join(' · ')) + '</span></span></a>';
     }).join('');
     $$('.rc', rb).forEach(function (a) { a.addEventListener('click', function () { track('card_' + a.dataset.id); }); });
@@ -682,7 +711,7 @@
 
     var markers = {}, selected = null, shown = [];
     function pinHtml(x, on) {
-      return '<div class="pin' + (on ? ' on' : '') + (fav.indexOf(x.id) >= 0 ? ' fav' : '') + '">' + esc(areaTxt(x) || '#' + x.id) + '</div>';
+      return '<div class="pin' + (on ? ' on' : '') + (fav.indexOf(x.id) >= 0 ? ' fav' : '') + '">' + esc(priceTxt(x) || areaTxt(x) || '#' + x.id) + '</div>';
     }
     function marker(x) {
       if (markers[x.id]) return markers[x.id];
@@ -706,7 +735,7 @@
       var ph = (x.photos && x.photos[0]) || (x.img || '').replace(/^\.\.\//, '');
       return '<a class="mini" href="' + esc(x.id) + '/">' +
         '<span class="mph" style="background-image:url(\'' + esc(ph) + '\')"><span class="badge">#' + esc(x.id) + '</span></span>' +
-        '<span class="mtx"><b>📍 ' + esc(placeTxt(x)) + '</b><span>' + esc([x.rooms_label, areaTxt(x), x.floor ? x.floor + ' этаж' : ''].filter(Boolean).join(' · ')) + '</span>' +
+        '<span class="mtx">' + (hasPrice(x) ? '<span class="mpr">' + esc(money(x.price)) + '<small> / мес</small></span>' : '') + '<b>📍 ' + esc(placeTxt(x)) + '</b><span>' + esc([x.rooms_label, areaTxt(x), x.floor ? x.floor + ' этаж' : ''].filter(Boolean).join(' · ')) + '</span>' +
         '<em>Открыть объявление →</em></span></a>';
     }
     function select(id, o) {
@@ -878,7 +907,7 @@
       b.addEventListener('click', function (e) {
         e.stopPropagation();
         var k = b.dataset.open;
-        if (isPhone() || (!isDesk() && k === 'a')) openSheet({ d: 'shD', r: 'shR', a: 'shA' }[k]);
+        if (isPhone() || (!isDesk() && (k === 'a' || k === 'p'))) openSheet({ d: 'shD', r: 'shR', p: 'shP', a: 'shA' }[k]);
         else openPop(k, b);
       });
     });
@@ -965,6 +994,10 @@
     var areas = L.map(function (x) { return x.area_n; }).filter(function (v) { return typeof v === 'number'; });
     AMIN = areas.length ? Math.floor(Math.min.apply(null, areas) / STEP) * STEP : 0;
     AMAX = areas.length ? Math.ceil(Math.max.apply(null, areas) / STEP) * STEP : 100;
+    var prices = L.filter(hasPrice).map(function (x) { return x.price; });
+    PMIN = prices.length ? Math.floor(Math.min.apply(null, prices) / PSTEP) * PSTEP : 0;
+    PMAX = prices.length ? Math.ceil(Math.max.apply(null, prices) / PSTEP) * PSTEP : 0;
+    if (PMAX <= PMIN) PMAX = PMIN + PSTEP;
     // сданные квартиры тихо убираем из локальной подборки
     var before = fav.length;
     fav = fav.filter(function (id) { return BY[id]; });

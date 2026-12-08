@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Квартиры в аренду в Белграде · Serbia4Rent</title>
-<meta name="description" content="Сейчас свободно 32 квартиры в Белграде: фото, районы, карта. Просмотр по предварительной записи, сделка с фиксированной комиссией.">
+<meta name="description" content="Сейчас свободно 31 квартира в Белграде: фото, районы, карта. Просмотр по предварительной записи, сделка с фиксированной комиссией.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Serbia4Rent">
 <meta property="og:title" content="Квартиры в аренду в Белграде · Serbia4Rent">
-<meta property="og:description" content="Сейчас свободно 32 квартиры в Белграде: фото, районы, карта. Просмотр по предварительной записи, сделка с фиксированной комиссией.">
+<meta property="og:description" content="Сейчас свободно 31 квартира в Белграде: фото, районы, карта. Просмотр по предварительной записи, сделка с фиксированной комиссией.">
 <meta property="og:image" content="https://serbia4rent.github.io/listings/assets/og-catalog.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Golos+Text:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
-<link rel="stylesheet" href="assets/catalog.css?v=16">
+<link rel="stylesheet" href="assets/catalog.css?v=17">
 <script>window.s4rTrack=function(ev){try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:'catalog/'+ev,title:'catalog: '+ev,event:true})}catch(e){}}</script>
 </head>
 <body>
@@ -40,7 +40,7 @@
 <section class="intro">
   <p class="eyebrow"><i aria-hidden="true">⭐</i>Самый популярный сервис подбора квартир на&nbsp;русском языке</p>
   <h1>Квартиры в аренду в&nbsp;Белграде</h1>
-  <p class="sub">Сейчас свободно <b id="total"><!--N-->32 квартиры<!--/N--></b>. Просмотр по&nbsp;предварительной записи&nbsp;⚡</p>
+  <p class="sub">Сейчас свободно <b id="total"><!--N-->31 квартира<!--/N--></b>. Просмотр по&nbsp;предварительной записи&nbsp;⚡</p>
   <ul class="perks" aria-label="Почему с нами удобно">
     <li><i aria-hidden="true">💬</i><div><b>Сервис на русском</b><span>Объявления, общение и поддержка на вашем языке</span></div></li>
     <li><i aria-hidden="true">✅</i><div><b>Проверенные варианты</b><span>Белый картон оформят, сдаёт собственник, русских принимают: мы уже проверили</span></div></li>
@@ -55,10 +55,11 @@
   <div class="fbar-in">
     <div class="frow" id="frow" role="toolbar" aria-label="Фильтры">
       <button type="button" class="fbtn dd" data-open="d" aria-haspopup="true" aria-expanded="false"><span class="fbtn-t">Район</span><i class="caret" aria-hidden="true"></i></button>
+      <button type="button" class="fbtn dd" data-open="p" aria-haspopup="true" aria-expanded="false"><span class="fbtn-t">Цена</span><i class="caret" aria-hidden="true"></i></button>
       <button type="button" class="fbtn dd" data-open="r" aria-haspopup="true" aria-expanded="false"><span class="fbtn-t">Комнаты</span><i class="caret" aria-hidden="true"></i></button>
       <button type="button" class="fbtn dd hide-m" data-open="a" aria-haspopup="true" aria-expanded="false"><span class="fbtn-t">Площадь</span><i class="caret" aria-hidden="true"></i></button>
       <button type="button" class="fbtn tg" data-tg="pets" aria-pressed="false"><span aria-hidden="true">🐾</span> С питомцами</button>
-      <button type="button" class="fbtn tg hide-m" data-tg="park" aria-pressed="false"><span aria-hidden="true">🚗</span> Паркинг</button>
+      <button type="button" class="fbtn tg hide-m hide-n" data-tg="park" aria-pressed="false"><span aria-hidden="true">🚗</span> Паркинг</button>
       <button type="button" class="fbtn tg fav-tg" data-tg="sel" aria-pressed="false" hidden><span aria-hidden="true">♥</span> Подборка ×</button>
       <button type="button" class="fbtn more" id="moreBtn" aria-haspopup="dialog"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h9M16 5h1M3 10h3M10 10h7M3 15h7M14 15h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="14" cy="5" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="10" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="15" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="more-t">Ещё</span><span class="n" id="fcount" hidden></span></button>
     </div>
@@ -68,6 +69,8 @@
       <label class="sort"><span class="vh">Сортировка</span>
         <select id="sort">
           <option value="new">Сначала новые</option>
+          <option value="price_asc">Сначала дешевле</option>
+          <option value="price_desc">Сначала дороже</option>
           <option value="area_asc">Площадь ↑</option>
           <option value="area_desc">Площадь ↓</option>
         </select>
@@ -168,7 +171,7 @@
 
 <noscript><p class="nojs">Для каталога нужен JavaScript. Напишите менеджеру: <a href="https://t.me/Manager_Serbia4Rent">@Manager_Serbia4Rent</a></p></noscript>
 
-<script src="assets/catalog.js?v=16" defer></script>
+<script src="assets/catalog.js?v=17" defer></script>
 <!-- COUNTER (GoatCounter) -->
 <script data-goatcounter="https://serbia4rent.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

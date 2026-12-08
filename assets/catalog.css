@@ -184,6 +184,8 @@ h1{font:800 36px/1.12 var(--fh);letter-spacing:-.4px;margin:0 0 8px}
 .dots i.on{background:#fff;transform:scale(1.25)}
 .card .info{display:block;padding:13px 15px 15px;text-decoration:none;color:inherit}
 .card .info:focus-visible{outline-offset:-3px;border-radius:0 0 var(--r-card) var(--r-card)}
+.price{display:block;font:800 21px/1.2 var(--fh);letter-spacing:-.2px;margin:0 0 3px;white-space:nowrap}
+.price small{font:600 14px var(--ft);color:var(--muted);letter-spacing:0}
 .place{display:block;font:700 16px/1.3 var(--fh);margin:0 0 4px}
 .place .mi{font-weight:600;color:var(--muted)}
 .meta{display:block;font-size:14.5px;color:var(--ink)}
@@ -246,6 +248,8 @@ h1{font:800 36px/1.12 var(--fh);letter-spacing:-.4px;margin:0 0 8px}
 .mini .mph{position:relative;aspect-ratio:16/10;background:var(--soft) center/cover no-repeat}
 .mini .mph .badge{left:10px;bottom:10px;font-size:12.5px;padding:3px 8px}
 .mini .mtx{padding:10px 13px 12px}
+.mini .mpr{display:block;font:800 17px/1.2 var(--fh);color:var(--ink);margin:0 0 2px}
+.mini .mpr small{font:600 12.5px var(--ft);color:var(--muted)}
 .mini b{display:block;font:700 14.5px/1.3 var(--fh)}
 .mini span{display:block;font-size:13px;color:var(--muted);margin-top:2px}
 .mini em{display:inline-block;font-style:normal;font-weight:600;font-size:13px;color:var(--accent);margin-top:7px}
@@ -339,6 +343,14 @@ body.map-open .toast{top:calc(64px + env(safe-area-inset-top));bottom:auto}
 }
 /* планшет */
 
+/* узкий десктоп: с кнопкой «Цена» «Паркинг» уходит в «Ещё», иначе строка фильтров переносится */
+@media(min-width:1000px) and (max-width:1399px){
+  .hide-n{display:none!important}
+}
+/* планшет: строка фильтров во всю ширину, сортировка ниже (иначе кнопки встают столбиком) */
+@media(min-width:640px) and (max-width:999px){
+  .frow{flex-basis:100%}
+}
 /* узкий десктоп и планшет: фильтры в 2 строки не ломаются */
 @media(max-width:1199px){
   .fbar-in{flex-wrap:wrap;row-gap:8px}
@@ -429,6 +441,9 @@ body.map-open .toast{top:calc(64px + env(safe-area-inset-top));bottom:auto}
   .rc .rtx>span{font-size:13px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .rc .rid{position:absolute;left:6px;bottom:6px;background:rgba(255,255,255,.95);font:800 11px var(--fh);color:var(--accent);padding:2px 6px;border-radius:6px}
   .rc .rfav{color:var(--heart);margin-left:4px}
+  .rc .rtx>.rpr{font:800 16px/1.15 var(--fh);color:var(--ink);margin:0 0 2px;white-space:nowrap}
+  .rc .rpr small{font:600 12px var(--ft);color:var(--muted)}
+  .rc .rpr ~ b{-webkit-line-clamp:1;white-space:nowrap;text-overflow:ellipsis;display:block}
   body.map-open .fab{bottom:calc(18px + env(safe-area-inset-bottom));z-index:65}
   body.map-open .favbar{display:none}
   .leaflet-top.leaflet-right{top:calc(env(safe-area-inset-top))}
