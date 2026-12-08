@@ -90,15 +90,15 @@
 <div class="wrap">
 <!-- TOPBAR -->
 <style>
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 14px}
-.topbar .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1f2a24}
-.topbar .brand img{width:40px;height:40px;border-radius:10px;display:block}
-.topbar .brand b{display:block;font-size:15px;letter-spacing:.5px}
-.topbar .brand span{display:block;font-size:12px;color:#6b756f}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 14px}
+.topbar .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1f2a24;min-width:0}
+.topbar .brand img{width:40px;height:40px;border-radius:10px;display:block;flex:none}
+.topbar .brand b{display:block;font-size:15px;letter-spacing:.3px}
+.topbar .brand span{display:block;font-size:13px;font-weight:600;color:#2f6b4f;white-space:nowrap}
 .topbar .ch{background:#1b2a5c;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;white-space:nowrap}
 </style>
 <div class="topbar">
-  <a class="brand" href="https://t.me/serbia4rent"><img src="../assets/logo.png" alt="Serbia — аренда квартир"><div><b>@serbia4rent</b><span>аренда квартир</span></div></a>
+  <a class="brand" href="../" onclick="window.s4rTrack&&s4rTrack('to_catalog_top')"><img src="../assets/logo.png" alt="Serbia4Rent"><div><b>Serbia4Rent</b><span>← Все квартиры</span></div></a>
   <a class="ch" href="https://t.me/serbia4rent">📢 Наш канал</a>
 </div>
 <!-- /TOPBAR -->
@@ -286,6 +286,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
 .simg .tx{padding:9px 10px 11px}
 .simg .tx b{display:block;font-size:13px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .simg .tx span{display:block;color:#6b756f;font-size:12px;margin-top:3px}
+.sim .all{display:block;margin-top:12px;text-align:center;background:#e9f1ec;color:#2f6b4f;border-radius:12px;padding:12px;font-weight:600;font-size:15px;text-decoration:none}
 </style>
 <script>
 (function(){
@@ -302,10 +303,11 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
   var top=others.slice(0,4), anySame=top.some(function(x){return x._same});
   var sec=document.createElement('div'); sec.className='sim';
   sec.innerHTML='<h2>'+(anySame?'🏠 Похожие и другие актуальные квартиры':'🏠 Другие актуальные квартиры')+'</h2><p class="hint">Сейчас свободны, можно записаться на просмотр</p><div class="simg">'+
-   top.map(function(x){return '<a href="'+x.url+'" data-id="'+x.id+'"><div class="ph" style="background-image:url(\''+x.img+'\')">'+(x._same?'<span class="tag">похожая</span>':'')+'<span class="id">#'+x.id+'</span></div><div class="tx"><b>📍 '+(x.place||x.title).replace(/</g,'&lt;')+'</b><span>'+[RW[x.type],x.area?x.area+' м²':'',(cur.lat&&x.lat)?km(dist(x))+' отсюда':''].filter(Boolean).join(' · ')+'</span></div></a>'}).join('')+'</div>';
+   top.map(function(x){return '<a href="'+x.url+'" data-id="'+x.id+'"><div class="ph" style="background-image:url(\''+x.img+'\')">'+(x._same?'<span class="tag">похожая</span>':'')+'<span class="id">#'+x.id+'</span></div><div class="tx"><b>📍 '+(x.place||x.title).replace(/</g,'&lt;')+'</b><span>'+[RW[x.type],x.area?x.area+' м²':'',(cur.lat&&x.lat)?km(dist(x))+' отсюда':''].filter(Boolean).join(' · ')+'</span></div></a>'}).join('')+'</div><a class="all" href="../">Смотреть все квартиры ('+L.length+') →</a>';
   var q=document.querySelectorAll('.quote'), anchor=document.querySelector('.acts')||q[q.length-1];
   if(anchor) anchor.insertAdjacentElement('afterend',sec);
-  sec.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){window.s4rTrack&&s4rTrack('similar_'+a.dataset.id)})});
+  sec.querySelector('a.all').addEventListener('click',function(){window.s4rTrack&&s4rTrack('to_catalog_bottom')});
+  sec.querySelectorAll('.simg a').forEach(function(a){a.addEventListener('click',function(){window.s4rTrack&&s4rTrack('similar_'+a.dataset.id)})});
  }).catch(function(){});
 })();
 </script>
