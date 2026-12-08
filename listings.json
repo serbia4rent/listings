@@ -637,7 +637,7 @@
 "E4766G/img/thumb/07.jpg",
 "E4766G/img/thumb/09.jpg"
 ],
-"added": null,
+"added": "2026-12-08",
 "emoji": "🏛️",
 "src": "data.json"
 },
@@ -721,6 +721,46 @@
 "added": "2026-12-06",
 "emoji": "🌳",
 "src": "html"
+},
+{
+"id": "F4768G",
+"url": "../F4768G/",
+"title": "🏡 Чукарица (Баново брдо). Паркинг. Два балкона. 3 спальни",
+"img": "../F4768G/img/01.jpg",
+"type": "F",
+"pets": false,
+"lat": 44.775238,
+"lon": 20.420719,
+"area": "120",
+"place": "Чукарица (Баново брдо)",
+"area_n": 120,
+"rooms": "F",
+"rooms_label": "3,5+ комнаты",
+"parking": true,
+"lift": null,
+"floor": "2",
+"district": "Чукарица",
+"micro": "Баново брдо",
+"features": [
+"Паркинг",
+"Два балкона",
+"3 спальни"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2006,
+"photos": [
+"F4768G/img/thumb/01.jpg",
+"F4768G/img/thumb/03.jpg",
+"F4768G/img/thumb/05.jpg",
+"F4768G/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🏡",
+"src": "data.json"
 },
 {
 "id": "S2952P",
