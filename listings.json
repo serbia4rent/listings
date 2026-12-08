@@ -9,7 +9,33 @@
 "lat": 44.821321,
 "lon": 20.455925,
 "area": "52",
-"place": "Старый город (Дорчол)"
+"place": "Старый город (Дорчол)",
+"area_n": 52,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": null,
+"floor": "1 / 5",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Pet-friendly"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4749P/img/thumb/02.jpg",
+"D4749P/img/thumb/04.jpg",
+"D4749P/img/thumb/05.jpg",
+"D4749P/img/thumb/06.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🏛️",
+"src": "data.json"
 },
 {
 "id": "D4752",
@@ -21,7 +47,31 @@
 "lat": 44.817217,
 "lon": 20.474492,
 "area": "52",
-"place": "Старый город (Ботанический сад)"
+"place": "Старый город (Ботанический сад)",
+"area_n": 52,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": true,
+"floor": "1 / 4",
+"district": "Старый город",
+"micro": "Ботанический сад",
+"features": [],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4752/img/thumb/02.jpg",
+"D4752/img/thumb/05.jpg",
+"D4752/img/thumb/08.jpg",
+"D4752/img/thumb/09.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🌳",
+"src": "data.json"
 },
 {
 "id": "D4755",
@@ -33,7 +83,34 @@
 "lat": 44.827293,
 "lon": 20.457172,
 "area": "48",
-"place": "Старый город (Дорчол)"
+"place": "Старый город (Дорчол)",
+"area_n": 48,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": null,
+"floor": "2 / 3",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Рядом с набережной Дуная",
+"Полное оснащение"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4755/img/thumb/03.jpg",
+"D4755/img/thumb/05.jpg",
+"D4755/img/thumb/07.jpg",
+"D4755/img/thumb/09.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏛️",
+"src": "data.json"
 },
 {
 "id": "E4741",
@@ -45,7 +122,31 @@
 "lat": 44.8040549,
 "lon": 20.3735203,
 "area": "44",
-"place": "Новый Белград (Блок 62)"
+"place": "Новый Белград (Блок 62)",
+"area_n": 44,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "15 / 18",
+"district": "Новый Белград",
+"micro": "Блок 62",
+"features": [],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4741/img/thumb/03.jpg",
+"E4741/img/thumb/07.jpg",
+"E4741/img/thumb/11.jpg",
+"E4741/img/thumb/13.jpg"
+],
+"added": "2026-12-06",
+"emoji": "🏙️",
+"src": "data.json"
 },
 {
 "id": "E4744",
@@ -57,7 +158,31 @@
 "lat": 44.77544459,
 "lon": 20.47495553,
 "area": "39",
-"place": "Вождовац (Воеводы Степе)"
+"place": "Вождовац (Воеводы Степе)",
+"area_n": 39,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "6",
+"district": "Вождовац",
+"micro": "Воеводы Степе",
+"features": [],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4744/img/thumb/02.jpg",
+"E4744/img/thumb/04.jpg",
+"E4744/img/thumb/06.jpg",
+"E4744/img/thumb/07.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🏠",
+"src": "data.json"
 },
 {
 "id": "E4746G",
@@ -69,7 +194,34 @@
 "lat": 44.812507755079,
 "lon": 20.539798220531,
 "area": "47",
-"place": "Палилула (Вишничка баня, ЖК Sunny Ville)"
+"place": "Палилула (Вишничка баня, ЖК Sunny Ville)",
+"area_n": 47,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "7 / 7",
+"district": "Палилула",
+"micro": "Вишничка баня, ЖК Sunny Ville",
+"features": [
+"Паркинг",
+"Новостройка"
+],
+"move_in": "доступна",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2024,
+"photos": [
+"E4746G/img/thumb/03.jpg",
+"E4746G/img/thumb/04.jpg",
+"E4746G/img/thumb/05.jpg",
+"E4746G/img/thumb/06.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🌇",
+"src": "data.json"
 },
 {
 "id": "E4747",
@@ -81,7 +233,33 @@
 "lat": 44.77624893,
 "lon": 20.47673035,
 "area": "40",
-"place": "Вождовац (Воеводы Степе)"
+"place": "Вождовац (Воеводы Степе)",
+"area_n": 40,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": null,
+"floor": "3 / 3",
+"district": "Вождовац",
+"micro": "Воеводы Степе",
+"features": [
+"Рядом с Вождовацкой церковью"
+],
+"move_in": "5 января",
+"move_now": false,
+"move_date": "2027-01-05",
+"min_term": "1 год",
+"new_build": false,
+"year": 1965,
+"photos": [
+"E4747/img/thumb/02.jpg",
+"E4747/img/thumb/04.jpg",
+"E4747/img/thumb/06.jpg",
+"E4747/img/thumb/08.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🏠",
+"src": "data.json"
 },
 {
 "id": "E4749G",
@@ -93,7 +271,33 @@
 "lat": 44.79839,
 "lon": 20.488955,
 "area": "40",
-"place": "Звездара (Црвени крст)"
+"place": "Звездара (Црвени крст)",
+"area_n": 40,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "4 / 6",
+"district": "Звездара",
+"micro": "Црвени крст",
+"features": [
+"Паркинг"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2010,
+"photos": [
+"E4749G/img/thumb/02.jpg",
+"E4749G/img/thumb/04.jpg",
+"E4749G/img/thumb/05.jpg",
+"E4749G/img/thumb/06.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🌆",
+"src": "data.json"
 },
 {
 "id": "E4753",
@@ -105,7 +309,33 @@
 "lat": 44.81113,
 "lon": 20.48237,
 "area": "42",
-"place": "Палилула (Хаджипоповац)"
+"place": "Палилула (Хаджипоповац)",
+"area_n": 42,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "1 / 6",
+"district": "Палилула",
+"micro": "Хаджипоповац",
+"features": [
+"Рядом с парком Ташмайдан"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2019,
+"photos": [
+"E4753/img/thumb/02.jpg",
+"E4753/img/thumb/04.jpg",
+"E4753/img/thumb/06.jpg",
+"E4753/img/thumb/07.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🌳",
+"src": "data.json"
 },
 {
 "id": "E4754",
@@ -117,7 +347,34 @@
 "lat": 44.846551,
 "lon": 20.40162,
 "area": "50",
-"place": "Земун (Гардош)"
+"place": "Земун (Гардош)",
+"area_n": 50,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "3 / 4",
+"district": "Земун",
+"micro": "Гардош",
+"features": [
+"Новостройка",
+"Полное оснащение"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2026,
+"photos": [
+"E4754/img/thumb/02.jpg",
+"E4754/img/thumb/04.jpg",
+"E4754/img/thumb/06.jpg",
+"E4754/img/thumb/07.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏙️",
+"src": "data.json"
 },
 {
 "id": "E4757",
@@ -129,7 +386,31 @@
 "lat": 44.804478,
 "lon": 20.468352,
 "area": "36",
-"place": "Врачар (Ташмайдан, Славия)"
+"place": "Врачар (Ташмайдан, Славия)",
+"area_n": 36,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": false,
+"floor": "2 / 3",
+"district": "Врачар",
+"micro": "Ташмайдан, Славия",
+"features": [],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 1904,
+"photos": [
+"E4757/img/thumb/01.jpg",
+"E4757/img/thumb/03.jpg",
+"E4757/img/thumb/05.jpg",
+"E4757/img/thumb/07.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏛️",
+"src": "data.json"
 },
 {
 "id": "E4758",
@@ -141,7 +422,31 @@
 "lat": 44.826884,
 "lon": 20.457244,
 "area": "50",
-"place": "Старый город (Дорчол)"
+"place": "Старый город (Дорчол)",
+"area_n": 50,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "3 / 6",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [],
+"move_in": "с 01.01.2027",
+"move_now": false,
+"move_date": "2027-01-01",
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4758/img/thumb/03.jpg",
+"E4758/img/thumb/05.jpg",
+"E4758/img/thumb/09.jpg",
+"E4758/img/thumb/10.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏛️",
+"src": "data.json"
 },
 {
 "id": "E4759",
@@ -153,7 +458,31 @@
 "lat": 44.855659,
 "lon": 20.384228,
 "area": "51",
-"place": "Земун (ЖК Земунске капие)"
+"place": "Земун (ЖК Земунске капие)",
+"area_n": 51,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "5 / 8",
+"district": "Земун",
+"micro": "ЖК Земунске капие",
+"features": [],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2018,
+"photos": [
+"E4759/img/thumb/01.jpg",
+"E4759/img/thumb/03.jpg",
+"E4759/img/thumb/05.jpg",
+"E4759/img/thumb/06.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏠",
+"src": "data.json"
 },
 {
 "id": "E4760G",
@@ -165,7 +494,34 @@
 "lat": 44.804811,
 "lon": 20.408627,
 "area": "60",
-"place": "Новый Белград (ЖК Бельвиль)"
+"place": "Новый Белград (ЖК Бельвиль)",
+"area_n": 60,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": null,
+"floor": "9 / 11",
+"district": "Новый Белград",
+"micro": "ЖК Бельвиль",
+"features": [
+"Паркинг",
+"Рядом с ТЦ «Дельта Сити»"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4760G/img/thumb/05.jpg",
+"E4760G/img/thumb/02.jpg",
+"E4760G/img/thumb/04.jpg",
+"E4760G/img/thumb/07.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏙️",
+"src": "data.json"
 },
 {
 "id": "E4762G",
@@ -177,7 +533,35 @@
 "lat": 44.786774,
 "lon": 20.478462,
 "area": "54",
-"place": "Вождовац (Душановац)"
+"place": "Вождовац (Душановац)",
+"area_n": 54,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "4 / 4",
+"district": "Вождовац",
+"micro": "Душановац",
+"features": [
+"Паркинг",
+"Рядом с парком Шумице",
+"Новостройка"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2026,
+"photos": [
+"E4762G/img/thumb/02.jpg",
+"E4762G/img/thumb/03.jpg",
+"E4762G/img/thumb/04.jpg",
+"E4762G/img/thumb/06.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🌳",
+"src": "data.json"
 },
 {
 "id": "E4764",
@@ -189,7 +573,35 @@
 "lat": 44.827702,
 "lon": 20.452609,
 "area": "58",
-"place": "Старый город (Дорчол, ЖК К-Дистрикт)"
+"place": "Старый город (Дорчол, ЖК К-Дистрикт)",
+"area_n": 58,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "3 / 7",
+"district": "Старый город",
+"micro": "Дорчол, ЖК К-Дистрикт",
+"features": [
+"Рядом с Калемегданом",
+"Новостройка",
+"Полное оснащение"
+],
+"move_in": "15 января 2027",
+"move_now": false,
+"move_date": "2027-01-15",
+"min_term": "1 год",
+"new_build": true,
+"year": 2023,
+"photos": [
+"E4764/img/thumb/02.jpg",
+"E4764/img/thumb/05.jpg",
+"E4764/img/thumb/07.jpg",
+"E4764/img/thumb/08.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏰",
+"src": "data.json"
 },
 {
 "id": "F4738",
@@ -201,7 +613,36 @@
 "lat": 44.805166,
 "lon": 20.452664,
 "area": "77",
-"place": "Белград на воде (Савски Венац)"
+"place": "Белград на воде (Савски Венац)",
+"area_n": 77,
+"rooms": "F",
+"rooms_label": "3,5+ комнаты",
+"parking": true,
+"lift": true,
+"floor": "7 / 9",
+"district": "Савски Венац",
+"micro": "Белград на воде",
+"features": [
+"Pet-friendly",
+"Паркинг",
+"Рядом с набережной",
+"Новостройка"
+],
+"move_in": "С 1 февраля 2027",
+"move_now": false,
+"move_date": "2027-02-01",
+"min_term": "1 год",
+"new_build": true,
+"year": 2025,
+"photos": [
+"F4738/img/thumb/02.jpg",
+"F4738/img/thumb/03.jpg",
+"F4738/img/thumb/04.jpg",
+"F4738/img/thumb/05.jpg"
+],
+"added": "2026-12-05",
+"emoji": "🏢",
+"src": "html"
 },
 {
 "id": "F4742G",
@@ -213,7 +654,35 @@
 "lat": 44.789877,
 "lon": 20.490861,
 "area": "94",
-"place": "Вождовац (Шумице)"
+"place": "Вождовац (Шумице)",
+"area_n": 94,
+"rooms": "F",
+"rooms_label": "3,5+ комнаты",
+"parking": true,
+"lift": true,
+"floor": "6",
+"district": "Вождовац",
+"micro": "Шумице",
+"features": [
+"Паркинг",
+"Рядом с парком",
+"Новостройка"
+],
+"move_in": "Сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": null,
+"photos": [
+"F4742G/img/thumb/02.jpg",
+"F4742G/img/thumb/04.jpg",
+"F4742G/img/thumb/05.jpg",
+"F4742G/img/thumb/06.jpg"
+],
+"added": "2026-12-06",
+"emoji": "🌳",
+"src": "html"
 },
 {
 "id": "S2952P",
@@ -225,7 +694,33 @@
 "lat": 44.7208405,
 "lon": 20.5003674,
 "area": "23",
-"place": "Вождовац (Авала, Икея)"
+"place": "Вождовац (Авала, Икея)",
+"area_n": 23,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": null,
+"floor": null,
+"district": "Вождовац",
+"micro": "Авала, Икея",
+"features": [
+"Pet-friendly"
+],
+"move_in": "Сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S2952P/img/thumb/02.jpg",
+"S2952P/img/thumb/01.jpg",
+"S2952P/img/thumb/03.jpg",
+"S2952P/img/thumb/04.jpg"
+],
+"added": "2026-12-06",
+"emoji": "🐾",
+"src": "html"
 },
 {
 "id": "S4745P",
@@ -237,7 +732,34 @@
 "lat": 44.786190259736,
 "lon": 20.510529912622,
 "area": "30",
-"place": "Звездара"
+"place": "Звездара",
+"area_n": 30,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": false,
+"floor": "1",
+"district": "Звездара",
+"micro": null,
+"features": [
+"Pet-friendly",
+"Рядом с ТЦ «Авив Парк»"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S4745P/img/thumb/02.jpg",
+"S4745P/img/thumb/04.jpg",
+"S4745P/img/thumb/05.jpg",
+"S4745P/img/thumb/03.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🐾",
+"src": "data.json"
 },
 {
 "id": "S4751",
@@ -249,7 +771,33 @@
 "lat": 44.804837,
 "lon": 20.462167,
 "area": "27",
-"place": "Савски Венац (Славия)"
+"place": "Савски Венац (Славия)",
+"area_n": 27,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": false,
+"floor": "1 / 8",
+"district": "Савски Венац",
+"micro": "Славия",
+"features": [
+"Рядом с парком Манеж"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "6 месяцев",
+"new_build": false,
+"year": null,
+"photos": [
+"S4751/img/thumb/02.jpg",
+"S4751/img/thumb/03.jpg",
+"S4751/img/thumb/04.jpg",
+"S4751/img/thumb/05.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🌳",
+"src": "data.json"
 },
 {
 "id": "S4756P",
@@ -261,7 +809,34 @@
 "lat": 44.810202,
 "lon": 20.457163,
 "area": "26",
-"place": "Савски венац (Савамала)"
+"place": "Савски венац (Савамала)",
+"area_n": 26,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": true,
+"floor": "1 / 8",
+"district": "Савски Венац",
+"micro": "Савамала",
+"features": [
+"Pet-friendly",
+"Рядом с набережной"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S4756P/img/thumb/04.jpg",
+"S4756P/img/thumb/03.jpg",
+"S4756P/img/thumb/06.jpg",
+"S4756P/img/thumb/08.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏙️",
+"src": "data.json"
 },
 {
 "id": "T4743P",
@@ -273,7 +848,35 @@
 "lat": 44.82893211,
 "lon": 20.46260975,
 "area": "55",
-"place": "Старый город (Дорчол)"
+"place": "Старый город (Дорчол)",
+"area_n": 55,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "6 / 7",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Pet-friendly",
+"Рядом с набережной Дуная",
+"Две спальни"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"T4743P/img/thumb/03.jpg",
+"T4743P/img/thumb/05.jpg",
+"T4743P/img/thumb/07.jpg",
+"T4743P/img/thumb/08.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🌊",
+"src": "data.json"
 },
 {
 "id": "T4748",
@@ -285,7 +888,33 @@
 "lat": 44.8085956,
 "lon": 20.4201578,
 "area": "80",
-"place": "Новый Белград (Блок 22)"
+"place": "Новый Белград (Блок 22)",
+"area_n": 80,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "6 / 7",
+"district": "Новый Белград",
+"micro": "Блок 22",
+"features": [
+"Две спальни"
+],
+"move_in": "20.12.2026",
+"move_now": false,
+"move_date": "2026-12-20",
+"min_term": "1 год",
+"new_build": false,
+"year": 2008,
+"photos": [
+"T4748/img/thumb/02.jpg",
+"T4748/img/thumb/04.jpg",
+"T4748/img/thumb/06.jpg",
+"T4748/img/thumb/08.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🏙️",
+"src": "data.json"
 },
 {
 "id": "T4750PG",
@@ -297,7 +926,35 @@
 "lat": 44.829594,
 "lon": 20.458574,
 "area": "80",
-"place": "Старый город (Дорчол)"
+"place": "Старый город (Дорчол)",
+"area_n": 80,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": true,
+"lift": true,
+"floor": "6 / 7",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Pet-friendly",
+"Паркинг",
+"Рядом с набережной Дуная"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"T4750PG/img/thumb/03.jpg",
+"T4750PG/img/thumb/04.jpg",
+"T4750PG/img/thumb/05.jpg",
+"T4750PG/img/thumb/06.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🏛️",
+"src": "data.json"
 },
 {
 "id": "T4761",
@@ -309,7 +966,34 @@
 "lat": 44.82618,
 "lon": 20.464565,
 "area": "64",
-"place": "Старый город (Дорчол)"
+"place": "Старый город (Дорчол)",
+"area_n": 64,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "7 / 10",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Рядом с набережной Дуная",
+"Две спальни"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 1970,
+"photos": [
+"T4761/img/thumb/01.jpg",
+"T4761/img/thumb/04.jpg",
+"T4761/img/thumb/06.jpg",
+"T4761/img/thumb/09.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🌊",
+"src": "data.json"
 },
 {
 "id": "T4763P",
@@ -321,6 +1005,34 @@
 "lat": 44.821839,
 "lon": 20.457707,
 "area": "60",
-"place": "Старый город (Дорчол)"
+"place": "Старый город (Дорчол)",
+"area_n": 60,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": false,
+"floor": "6 / 6",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Pet-friendly",
+"Рядом с Калемегданом",
+"Кабинет"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "6 месяцев",
+"new_build": false,
+"year": null,
+"photos": [
+"T4763P/img/thumb/02.jpg",
+"T4763P/img/thumb/04.jpg",
+"T4763P/img/thumb/05.jpg",
+"T4763P/img/thumb/06.jpg"
+],
+"added": "2026-12-08",
+"emoji": "🏰",
+"src": "data.json"
 }
 ]

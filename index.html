@@ -1,1 +1,171 @@
-<!doctype html><meta charset="utf-8"><title>Listings</title>
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Квартиры в аренду в Белграде · Serbia4Rent</title>
+<meta name="description" content="Сейчас свободно 27 квартир в Белграде: фото, районы, карта. Просмотр по предварительной записи, сделка с фиксированной комиссией.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Serbia4Rent">
+<meta property="og:title" content="Квартиры в аренду в Белграде · Serbia4Rent">
+<meta property="og:description" content="Сейчас свободно 27 квартир в Белграде: фото, районы, карта. Просмотр по предварительной записи, сделка с фиксированной комиссией.">
+<meta property="og:image" content="https://serbia4rent.github.io/listings/assets/og-catalog.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://serbia4rent.github.io/listings/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf8f4">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Golos+Text:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="assets/catalog.css?v=9">
+<script>window.s4rTrack=function(ev){try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:'catalog/'+ev,title:'catalog: '+ev,event:true})}catch(e){}}</script>
+</head>
+<body>
+<a class="skip" href="#list">К списку квартир</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="./" aria-label="Serbia4Rent, все квартиры">
+      <img src="assets/logo.png" width="40" height="40" alt="">
+      <span><b>Serbia4Rent</b><small>аренда квартир в Белграде</small></span>
+    </a>
+    <nav class="top-acts" aria-label="Связаться">
+      <a class="btn btn-navy" href="https://t.me/serbia4rent" data-ev="channel">📢 Наш канал</a>
+      <a class="btn btn-accent hide-m" href="https://t.me/Manager_Serbia4Rent" data-ev="cta_manager">💬 Написать менеджеру</a>
+    </nav>
+  </div>
+</header>
+
+<section class="intro">
+  <h1>Квартиры в аренду в&nbsp;Белграде</h1>
+  <p class="sub">Сейчас свободно <b id="total"><!--N-->27 квартир<!--/N--></b>. Просмотр по&nbsp;предварительной записи&nbsp;⚡</p>
+  <ul class="trust" aria-label="Почему с нами удобно">
+    <li><i aria-hidden="true">🤝</i>Фиксированная комиссия</li>
+    <li><i aria-hidden="true">🔑</i>Показ и сделка под ключ</li>
+    <li><i aria-hidden="true">📄</i>Поможем с ВНЖ и ИП</li>
+  </ul>
+</section>
+
+<div class="fbar" id="fbar">
+  <div class="fbar-in">
+    <div class="frow" id="frow" role="toolbar" aria-label="Фильтры">
+      <button type="button" class="fbtn dd" data-open="d" aria-haspopup="true" aria-expanded="false"><span class="fbtn-t">Район</span><i class="caret" aria-hidden="true"></i></button>
+      <button type="button" class="fbtn dd" data-open="r" aria-haspopup="true" aria-expanded="false"><span class="fbtn-t">Комнаты</span><i class="caret" aria-hidden="true"></i></button>
+      <button type="button" class="fbtn dd hide-m" data-open="a" aria-haspopup="true" aria-expanded="false"><span class="fbtn-t">Площадь</span><i class="caret" aria-hidden="true"></i></button>
+      <button type="button" class="fbtn tg" data-tg="pets" aria-pressed="false"><span aria-hidden="true">🐾</span> С питомцами</button>
+      <button type="button" class="fbtn tg hide-m" data-tg="park" aria-pressed="false"><span aria-hidden="true">🚗</span> Паркинг</button>
+      <button type="button" class="fbtn tg fav-tg" data-tg="sel" aria-pressed="false" hidden><span aria-hidden="true">♥</span> Подборка ×</button>
+      <button type="button" class="fbtn more" id="moreBtn" aria-haspopup="dialog"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h9M16 5h1M3 10h3M10 10h7M3 15h7M14 15h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="14" cy="5" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="10" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="15" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="more-t">Ещё</span><span class="n" id="fcount" hidden></span></button>
+    </div>
+    <div class="fmeta">
+      <span class="found" id="found" aria-live="polite">&nbsp;</span>
+      <button type="button" class="reset" id="reset" hidden>Сбросить</button>
+      <label class="sort"><span class="vh">Сортировка</span>
+        <select id="sort">
+          <option value="new">Сначала новые</option>
+          <option value="area_asc">Площадь ↑</option>
+          <option value="area_desc">Площадь ↓</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <div class="pop" id="pop" hidden></div>
+</div>
+
+<div class="shared" id="shared" hidden></div>
+
+<main class="layout" id="layout">
+  <section class="list-col" aria-label="Квартиры">
+    <div class="grid" id="list" tabindex="-1">
+      <div class="card sk" aria-hidden="true"><div class="ph"></div><div class="info"><i></i><i></i><i></i></div></div>
+      <div class="card sk" aria-hidden="true"><div class="ph"></div><div class="info"><i></i><i></i><i></i></div></div>
+      <div class="card sk" aria-hidden="true"><div class="ph"></div><div class="info"><i></i><i></i><i></i></div></div>
+      <div class="card sk" aria-hidden="true"><div class="ph"></div><div class="info"><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="empty" id="empty" hidden></div>
+  </section>
+  <aside class="map-col" id="mapCol" aria-label="Карта">
+    <div class="map-wrap" id="mapWrap">
+      <div class="map-top">
+        <label class="area-tg"><input type="checkbox" id="inView"><span class="sw" aria-hidden="true"></span><span>Искать в видимой области</span></label>
+      </div>
+      <div id="map" class="map"><div class="map-ph"><span class="spin" aria-hidden="true"></span>Загружаем карту…</div></div>
+      <div class="ribbon" id="ribbon" aria-label="Квартиры на карте"></div>
+    </div>
+  </aside>
+</main>
+
+<section class="how" aria-labelledby="howH">
+  <h2 id="howH">Как это работает</h2>
+  <ol class="steps">
+    <li><span class="num">1</span><b>Выбираете квартиру</b><span>Смотрите фото, район и условия в объявлении, отмечайте понравившиеся сердечком.</span></li>
+    <li><span class="num">2</span><b>Записываетесь на просмотр</b><span>Пишете менеджеру в Telegram. Просмотр организуется по предварительной записи.</span></li>
+    <li><span class="num">3</span><b>Подписываем договор, заезжаете</b><span>Показ и сделку проводим под ключ, комиссия фиксированная.</span></li>
+  </ol>
+
+  <div class="other">
+    <div>
+      <h2>Нашли вариант на другом сайте?</h2>
+      <p>Если увидели интересный вариант на стороннем ресурсе, но коммуникация не сложилась или комиссия несоразмерно велика, пришлите его нам. Мы организуем показ и проведём сделку с фиксированной комиссией.</p>
+    </div>
+    <a class="btn btn-accent btn-lg" href="https://t.me/Manager_Serbia4Rent" data-ev="cta_manager">Прислать вариант</a>
+  </div>
+
+  <h2>Вопросы и ответы</h2>
+  <div class="faq">
+    <details><summary>Какой депозит?</summary><p>Как правило, депозит в размере одной месячной арендной платы. Точные условия указаны в каждом объявлении в разделе «Условия».</p></details>
+    <details><summary>Какой минимальный срок аренды?</summary><p>Обычно 1 год, у некоторых квартир 6 месяцев. Срок указан в объявлении в разделе «Условия».</p></details>
+    <details><summary>Можно ли с животными?</summary><p>Смотрите метку 🐾 Pet-friendly на карточке квартиры или включите фильтр «С питомцами».</p></details>
+    <details><summary>Поможете с ВНЖ и ИП?</summary><p>Да. Если хотите не только снять квартиру, но и получить статус ИП и оформить ВНЖ, сообщите об этом менеджеру при записи на просмотр.</p></details>
+    <details><summary>Как записаться на просмотр?</summary><p>Просмотр организуется по предварительной записи. Количество мест может быть ограничено, для записи обращайтесь к <a href="https://t.me/Manager_Serbia4Rent" data-ev="cta_manager">@Manager_Serbia4Rent</a>.</p></details>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="https://t.me/serbia4rent"><img src="assets/logo.png" width="36" height="36" alt=""><span><b>Serbia4Rent</b><small>аренда квартир в Белграде</small></span></a>
+    <div class="foot-links">
+      <a href="https://t.me/serbia4rent" data-ev="channel">📢 Канал @serbia4rent</a>
+      <a href="https://t.me/Manager_Serbia4Rent" data-ev="cta_manager">💬 Менеджер @Manager_Serbia4Rent</a>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="fab" id="fab" aria-controls="mapCol" hidden><span class="fab-i" aria-hidden="true">🗺</span><span class="fab-t">Карта</span></button>
+
+<div class="favbar" id="favbar" hidden>
+  <div class="favbar-in">
+    <button type="button" class="favbar-n" id="favShow" title="Показать подборку"><span class="heart" aria-hidden="true">♥</span><span id="favTxt"></span></button>
+    <div class="favbar-acts">
+      <button type="button" class="btn btn-line btn-icon" id="favShare" aria-label="Поделиться подборкой" title="Поделиться подборкой"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5a3.5 3.5 0 0 0 5 0l2.6-2.6a3.5 3.5 0 0 0-5-5l-1 1M11.5 8.5a3.5 3.5 0 0 0-5 0l-2.6 2.6a3.5 3.5 0 0 0 5 5l1-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="lbl">Поделиться</span></button>
+      <a class="btn btn-accent" id="favSend" href="https://t.me/Manager_Serbia4Rent">Отправить менеджеру</a>
+    </div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-bg" data-close></div>
+  <div class="sheet-box" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="sheetH">
+    <div class="sheet-head">
+      <span class="grab" aria-hidden="true"></span>
+      <h3 id="sheetH">Фильтры</h3>
+      <button type="button" class="x" data-close aria-label="Закрыть">×</button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+    <div class="sheet-foot">
+      <button type="button" class="btn btn-line" id="sheetReset">Сбросить</button>
+      <button type="button" class="btn btn-accent" id="sheetGo" data-close>Показать</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p class="nojs">Для каталога нужен JavaScript. Напишите менеджеру: <a href="https://t.me/Manager_Serbia4Rent">@Manager_Serbia4Rent</a></p></noscript>
+
+<script src="assets/catalog.js?v=9" defer></script>
+<!-- COUNTER (GoatCounter) -->
+<script data-goatcounter="https://serbia4rent.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
