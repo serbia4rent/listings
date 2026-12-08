@@ -1034,5 +1034,45 @@
 "added": "2026-12-08",
 "emoji": "🏰",
 "src": "data.json"
+},
+{
+"id": "T4765",
+"url": "../T4765/",
+"title": "⛪ Врачар (Храм св. Савы). Новостройка. Два рабочих места",
+"img": "../T4765/img/01.jpg",
+"type": "T",
+"pets": false,
+"lat": 44.795908,
+"lon": 20.47142,
+"area": "75",
+"place": "Врачар (Храм св",
+"area_n": 75,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "5 / 5",
+"district": "Врачар (Храм св",
+"micro": null,
+"features": [
+"Савы)",
+"Новостройка",
+"Два рабочих места"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2020,
+"photos": [
+"T4765/img/thumb/01.jpg",
+"T4765/img/thumb/04.jpg",
+"T4765/img/thumb/05.jpg",
+"T4765/img/thumb/07.jpg"
+],
+"added": null,
+"emoji": "⛪",
+"src": "data.json"
 }
 ]
