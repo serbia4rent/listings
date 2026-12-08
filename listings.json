@@ -699,9 +699,9 @@
 "features": [
 "Паркинг"
 ],
-"move_in": null,
+"move_in": "с 1 января 2027",
 "move_now": false,
-"move_date": null,
+"move_date": "2027-01-01",
 "min_term": "1 год",
 "new_build": false,
 "year": null,
