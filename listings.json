@@ -814,6 +814,45 @@
 "src": "data.json"
 },
 {
+"id": "E4773",
+"url": "../E4773/",
+"title": "🏢 Звездара (Авив парк, ЖК «Альфа сити»). Новостройка",
+"img": "../E4773/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.788002,
+"lon": 20.515293,
+"area": "43",
+"place": "Звездара (Авив парк, ЖК «Альфа сити»)",
+"price": 620,
+"area_n": 43,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "3 / 6",
+"district": "Звездара",
+"micro": "Авив парк, ЖК «Альфа сити»",
+"features": [
+"Новостройка"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": null,
+"photos": [
+"E4773/img/thumb/02.jpg",
+"E4773/img/thumb/04.jpg",
+"E4773/img/thumb/05.jpg",
+"E4773/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🏢",
+"src": "data.json"
+},
+{
 "id": "F4738",
 "url": "../F4738/",
 "title": "🏢 Белград на воде (Савски Венац). Pet-friendly. Паркинг. Рядом с набережной. Новостройка",
