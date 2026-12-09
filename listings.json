@@ -735,6 +735,46 @@
 "src": "data.json"
 },
 {
+"id": "E4770P",
+"url": "../E4770P/",
+"title": "🐾 Звездара (Црвени Крст, Лион). Pet-friendly. Полное оснащение",
+"img": "../E4770P/img/01.jpg",
+"type": "E",
+"pets": true,
+"lat": 44.796279,
+"lon": 20.492835,
+"area": "40",
+"place": "Звездара (Црвени Крст, Лион)",
+"price": 700,
+"area_n": 40,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "1 / 4",
+"district": "Звездара",
+"micro": "Црвени Крст, Лион",
+"features": [
+"Pet-friendly",
+"Полное оснащение"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2009,
+"photos": [
+"E4770P/img/thumb/01.jpg",
+"E4770P/img/thumb/06.jpg",
+"E4770P/img/thumb/08.jpg",
+"E4770P/img/thumb/10.jpg"
+],
+"added": null,
+"emoji": "🐾",
+"src": "data.json"
+},
+{
 "id": "F4738",
 "url": "../F4738/",
 "title": "🏢 Белград на воде (Савски Венац). Pet-friendly. Паркинг. Рядом с набережной. Новостройка",
