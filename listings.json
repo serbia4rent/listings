@@ -977,6 +977,47 @@
 "src": "data.json"
 },
 {
+"id": "F4774P",
+"url": "../F4774P/",
+"title": "🏡 Чукарица (Чукаричка падина). Pet-friendly. Полное оснащение. 3 спальни",
+"img": "../F4774P/img/02.jpg",
+"type": "F",
+"pets": true,
+"lat": 44.78009,
+"lon": 20.40795,
+"area": "94",
+"place": "Чукарица (Чукаричка падина)",
+"price": null,
+"area_n": 94,
+"rooms": "F",
+"rooms_label": "3,5+ комнаты",
+"parking": false,
+"lift": true,
+"floor": "4 / 8",
+"district": "Чукарица",
+"micro": "Чукаричка падина",
+"features": [
+"Pet-friendly",
+"Полное оснащение",
+"3 спальни"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "6 месяцев",
+"new_build": false,
+"year": 1999,
+"photos": [
+"F4774P/img/thumb/02.jpg",
+"F4774P/img/thumb/03.jpg",
+"F4774P/img/thumb/04.jpg",
+"F4774P/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🏡",
+"src": "data.json"
+},
+{
 "id": "S4745P",
 "url": "../S4745P/",
 "title": "🐾 Звездара. Pet-friendly. Рядом с ТЦ «Авив Парк»",
