@@ -1,5 +1,45 @@
 [
 {
+"id": "C4771I",
+"url": "../C4771I/",
+"title": "🏢 Чукарица (Чукаричка Падина). Pet-friendly. Два отдельных входа",
+"img": "../C4771I/img/03.jpg",
+"type": "C",
+"pets": true,
+"lat": 44.778034,
+"lon": 20.406543,
+"area": "61",
+"place": "Чукарица (Чукаричка Падина)",
+"price": null,
+"area_n": 61,
+"rooms": null,
+"rooms_label": null,
+"parking": false,
+"lift": null,
+"floor": "1 / 5",
+"district": "Чукарица",
+"micro": "Чукаричка Падина",
+"features": [
+"Pet-friendly",
+"Два отдельных входа"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"C4771I/img/thumb/03.jpg",
+"C4771I/img/thumb/02.jpg",
+"C4771I/img/thumb/04.jpg",
+"C4771I/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏢",
+"src": "data.json"
+},
+{
 "id": "D4749P",
 "url": "../D4749P/",
 "title": "🏛️ Старый город (Дорчол). Pet-friendly",
@@ -770,7 +810,7 @@
 "E4770P/img/thumb/08.jpg",
 "E4770P/img/thumb/10.jpg"
 ],
-"added": null,
+"added": "2026-12-09",
 "emoji": "🐾",
 "src": "data.json"
 },
