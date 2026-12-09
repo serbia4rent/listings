@@ -2,10 +2,10 @@
 {
 "id": "C4771I",
 "url": "../C4771I/",
-"title": "🏢 Чукарица (Чукаричка Падина). Pet-friendly. Два отдельных входа",
+"title": "🏢 Чукарица (Чукаричка Падина). Два отдельных входа",
 "img": "../C4771I/img/03.jpg",
 "type": "C",
-"pets": true,
+"pets": false,
 "lat": 44.778034,
 "lon": 20.406543,
 "area": "61",
@@ -20,7 +20,6 @@
 "district": "Чукарица",
 "micro": "Чукаричка Падина",
 "features": [
-"Pet-friendly",
 "Два отдельных входа"
 ],
 "move_in": "сразу",
@@ -1092,7 +1091,7 @@
 "S4772P/img/thumb/04.jpg",
 "S4772P/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-09",
 "emoji": "🏙️",
 "src": "data.json"
 },
