@@ -777,7 +777,7 @@
 "id": "E4770P",
 "url": "../E4770P/",
 "title": "🐾 Звездара (Црвени Крст, Лион). Pet-friendly. Полное оснащение",
-"img": "../E4770P/img/11.jpg",
+"img": "../E4770P/img/13.jpg",
 "type": "E",
 "pets": true,
 "lat": 44.796279,
@@ -804,7 +804,7 @@
 "new_build": false,
 "year": 2009,
 "photos": [
-"E4770P/img/thumb/11.jpg",
+"E4770P/img/thumb/13.jpg",
 "E4770P/img/thumb/06.jpg",
 "E4770P/img/thumb/08.jpg",
 "E4770P/img/thumb/10.jpg"
@@ -848,7 +848,7 @@
 "E4773/img/thumb/05.jpg",
 "E4773/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-09",
 "emoji": "🏢",
 "src": "data.json"
 },
