@@ -35,7 +35,7 @@
 "C4771I/img/thumb/04.jpg",
 "C4771I/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-09",
 "emoji": "🏢",
 "src": "data.json"
 },
@@ -1054,6 +1054,45 @@
 "S4756P/img/thumb/08.jpg"
 ],
 "added": "2026-12-08",
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "S4772P",
+"url": "../S4772P/",
+"title": "🏙️ Савски венац (Савамала). Pet-friendly",
+"img": "../S4772P/img/02.jpg",
+"type": "S",
+"pets": true,
+"lat": 44.811782,
+"lon": 20.456166,
+"area": "31",
+"place": "Савски венац (Савамала)",
+"price": 630,
+"area_n": 31,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": true,
+"floor": "4 / 5",
+"district": "Савски Венац",
+"micro": "Савамала",
+"features": [
+"Pet-friendly"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 1930,
+"photos": [
+"S4772P/img/thumb/02.jpg",
+"S4772P/img/thumb/03.jpg",
+"S4772P/img/thumb/04.jpg",
+"S4772P/img/thumb/05.jpg"
+],
+"added": null,
 "emoji": "🏙️",
 "src": "data.json"
 },
