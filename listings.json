@@ -1182,8 +1182,8 @@
 "img": "../T4570P/img/02.jpg",
 "type": "T",
 "pets": true,
-"lat": 44.8178574,
-"lon": 20.5228142,
+"lat": 44.818246,
+"lon": 20.522731,
 "area": "55",
 "place": "Палилула (Вишничка баня)",
 "price": 600,
@@ -1211,7 +1211,7 @@
 "T4570P/img/thumb/04.jpg",
 "T4570P/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-09",
 "emoji": "🏡",
 "src": "data.json"
 },
