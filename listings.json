@@ -777,6 +777,46 @@
 "src": "data.json"
 },
 {
+"id": "E4776PG",
+"url": "../E4776PG/",
+"title": "🏡 Земун (Горни град). Pet-friendly. Паркинг",
+"img": "../E4776PG/img/02.jpg",
+"type": "E",
+"pets": true,
+"lat": 44.857936,
+"lon": 20.384622,
+"area": "40",
+"place": "Земун (Горни град)",
+"price": 600,
+"area_n": 40,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": null,
+"floor": null,
+"district": "Земун",
+"micro": "Горни град",
+"features": [
+"Pet-friendly",
+"Паркинг"
+],
+"move_in": "01.01.2027",
+"move_now": false,
+"move_date": "2027-01-01",
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4776PG/img/thumb/02.jpg",
+"E4776PG/img/thumb/04.jpg",
+"E4776PG/img/thumb/05.jpg",
+"E4776PG/img/thumb/07.jpg"
+],
+"added": null,
+"emoji": "🏡",
+"src": "data.json"
+},
+{
 "id": "F4738",
 "url": "../F4738/",
 "title": "🏢 Белград на воде (Савски Венац). Pet-friendly. Паркинг. Рядом с набережной. Новостройка",
@@ -1418,7 +1458,7 @@
 "T4775G/img/thumb/06.jpg",
 "T4775G/img/thumb/03.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🌳",
 "src": "data.json"
 }
