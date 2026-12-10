@@ -851,7 +851,7 @@
 "E4778/img/thumb/04.jpg",
 "E4778/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🏠",
 "src": "data.json"
 },
@@ -1018,6 +1018,47 @@
 ],
 "added": "2026-12-09",
 "emoji": "🏡",
+"src": "data.json"
+},
+{
+"id": "F4779PG",
+"url": "../F4779PG/",
+"title": "🌳 Палилула (Професорска колония). Pet-friendly. Парковочное место. Рядом с Ботаническим садом",
+"img": "../F4779PG/img/01.jpg",
+"type": "F",
+"pets": true,
+"lat": 44.814525,
+"lon": 20.479648,
+"area": "127",
+"place": "Палилула (Професорска колония)",
+"price": null,
+"area_n": 127,
+"rooms": "F",
+"rooms_label": "3,5+ комнаты",
+"parking": true,
+"lift": true,
+"floor": "4 / 4",
+"district": "Палилула",
+"micro": "Професорска колония",
+"features": [
+"Pet-friendly",
+"Парковочное место",
+"Рядом с Ботаническим садом"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "6 месяцев",
+"new_build": false,
+"year": null,
+"photos": [
+"F4779PG/img/thumb/01.jpg",
+"F4779PG/img/thumb/03.jpg",
+"F4779PG/img/thumb/05.jpg",
+"F4779PG/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🌳",
 "src": "data.json"
 },
 {
