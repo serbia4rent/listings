@@ -1381,5 +1381,45 @@
 "added": "2026-12-08",
 "emoji": "⛪",
 "src": "data.json"
+},
+{
+"id": "T4775G",
+"url": "../T4775G/",
+"title": "🌳 Савски венац (Сеньяк). Паркинг. Две спальни",
+"img": "../T4775G/img/01.jpg",
+"type": "T",
+"pets": false,
+"lat": 44.792205,
+"lon": 20.441649,
+"area": "80",
+"place": "Савски венац (Сеньяк)",
+"price": 1000,
+"area_n": 80,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": true,
+"lift": null,
+"floor": null,
+"district": "Савски Венац",
+"micro": "Сеньяк",
+"features": [
+"Паркинг",
+"Две спальни"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"T4775G/img/thumb/01.jpg",
+"T4775G/img/thumb/05.jpg",
+"T4775G/img/thumb/06.jpg",
+"T4775G/img/thumb/03.jpg"
+],
+"added": null,
+"emoji": "🌳",
+"src": "data.json"
 }
 ]
