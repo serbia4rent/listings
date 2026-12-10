@@ -1140,6 +1140,45 @@
 "src": "data.json"
 },
 {
+"id": "S4777P",
+"url": "../S4777P/",
+"title": "🐾 Врачар (Каленич). Pet-friendly",
+"img": "../S4777P/img/01.jpg",
+"type": "S",
+"pets": true,
+"lat": 44.800232,
+"lon": 20.47945,
+"area": "27",
+"place": "Врачар (Каленич)",
+"price": 650,
+"area_n": 27,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": true,
+"floor": "5 / 6",
+"district": "Врачар",
+"micro": "Каленич",
+"features": [
+"Pet-friendly"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S4777P/img/thumb/01.jpg",
+"S4777P/img/thumb/03.jpg",
+"S4777P/img/thumb/04.jpg",
+"S4777P/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🐾",
+"src": "data.json"
+},
+{
 "id": "T4570P",
 "url": "../T4570P/",
 "title": "🏡 Палилула (Вишничка баня). Pet-friendly. Рабочее место",
