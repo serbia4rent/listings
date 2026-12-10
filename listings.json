@@ -934,6 +934,45 @@
 "src": "data.json"
 },
 {
+"id": "E4786",
+"url": "../E4786/",
+"title": "🏢 Врачар (Црвени Крст). Новостройка",
+"img": "../E4786/img/01.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.796682,
+"lon": 20.48785,
+"area": "50",
+"place": "Врачар (Црвени Крст)",
+"price": 1100,
+"area_n": 50,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "3 / 5",
+"district": "Врачар",
+"micro": "Црвени Крст",
+"features": [
+"Новостройка"
+],
+"move_in": "с 1 января 2027",
+"move_now": false,
+"move_date": "2027-01-01",
+"min_term": "1 год",
+"new_build": true,
+"year": 2023,
+"photos": [
+"E4786/img/thumb/01.jpg",
+"E4786/img/thumb/02.jpg",
+"E4786/img/thumb/04.jpg",
+"E4786/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏢",
+"src": "data.json"
+},
+{
 "id": "E744",
 "url": "../E744/",
 "title": "🏙️ Звездара (Булбулдер, Вуков споменик)",
