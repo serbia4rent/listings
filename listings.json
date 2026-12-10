@@ -228,7 +228,7 @@
 "D4782/img/thumb/09.jpg",
 "D4782/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🏡",
 "src": "data.json"
 },
@@ -1733,6 +1733,47 @@
 "T4780/img/thumb/04.jpg"
 ],
 "added": "2026-12-10",
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "T4783PG",
+"url": "../T4783PG/",
+"title": "🏙️ Новый Белград (Блок 64, ЖК Аэропорт гарден). Pet-friendly. Паркинг. Новостройка",
+"img": "../T4783PG/img/02.jpg",
+"type": "T",
+"pets": true,
+"lat": 44.811245,
+"lon": 20.39606,
+"area": "71",
+"place": "Новый Белград (Блок 64, ЖК Аэропорт гарден)",
+"price": null,
+"area_n": 71,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": true,
+"lift": true,
+"floor": "9 / 10",
+"district": "Новый Белград",
+"micro": "Блок 64, ЖК Аэропорт гарден",
+"features": [
+"Pet-friendly",
+"Паркинг",
+"Новостройка"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2025,
+"photos": [
+"T4783PG/img/thumb/02.jpg",
+"T4783PG/img/thumb/04.jpg",
+"T4783PG/img/thumb/05.jpg",
+"T4783PG/img/thumb/07.jpg"
+],
+"added": null,
 "emoji": "🏙️",
 "src": "data.json"
 }
