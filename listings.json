@@ -189,8 +189,47 @@
 "D4781/img/thumb/05.jpg",
 "D4781/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🌳",
+"src": "data.json"
+},
+{
+"id": "D4782",
+"url": "../D4782/",
+"title": "🏡 Земун (Гардош). Рабочее место",
+"img": "../D4782/img/04.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.847394,
+"lon": 20.408475,
+"area": "60",
+"place": "Земун (Гардош)",
+"price": 500,
+"area_n": 60,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": false,
+"floor": "1 / 2",
+"district": "Земун",
+"micro": "Гардош",
+"features": [
+"Рабочее место"
+],
+"move_in": "с 18 декабря",
+"move_now": false,
+"move_date": "2026-12-18",
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4782/img/thumb/04.jpg",
+"D4782/img/thumb/06.jpg",
+"D4782/img/thumb/09.jpg",
+"D4782/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏡",
 "src": "data.json"
 },
 {
