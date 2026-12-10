@@ -1773,8 +1773,49 @@
 "T4783PG/img/thumb/05.jpg",
 "T4783PG/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "T4784P",
+"url": "../T4784P/",
+"title": "🐾 Врачар (Црвени крст). Pet-friendly. Кабинет. Две спальни",
+"img": "../T4784P/img/02.jpg",
+"type": "T",
+"pets": true,
+"lat": 44.799234,
+"lon": 20.481472,
+"area": "70",
+"place": "Врачар (Црвени крст)",
+"price": null,
+"area_n": 70,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "5 / 16",
+"district": "Врачар",
+"micro": "Црвени крст",
+"features": [
+"Pet-friendly",
+"Кабинет",
+"Две спальни"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"T4784P/img/thumb/02.jpg",
+"T4784P/img/thumb/04.jpg",
+"T4784P/img/thumb/05.jpg",
+"T4784P/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🐾",
 "src": "data.json"
 }
 ]
