@@ -1057,7 +1057,7 @@
 "F4779PG/img/thumb/05.jpg",
 "F4779PG/img/thumb/08.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🌳",
 "src": "data.json"
 },
@@ -1579,6 +1579,46 @@
 ],
 "added": "2026-12-10",
 "emoji": "🌳",
+"src": "data.json"
+},
+{
+"id": "T4780",
+"url": "../T4780/",
+"title": "🏙️ Врачар (Южный бульвар). Новостройка. Кабинет",
+"img": "../T4780/img/07.jpg",
+"type": "T",
+"pets": false,
+"lat": 44.793662,
+"lon": 20.479526,
+"area": "60",
+"place": "Врачар (Южный бульвар)",
+"price": null,
+"area_n": 60,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "6 / 6",
+"district": "Врачар",
+"micro": "Южный бульвар",
+"features": [
+"Новостройка",
+"Кабинет"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": null,
+"photos": [
+"T4780/img/thumb/07.jpg",
+"T4780/img/thumb/01.jpg",
+"T4780/img/thumb/02.jpg",
+"T4780/img/thumb/04.jpg"
+],
+"added": null,
+"emoji": "🏙️",
 "src": "data.json"
 }
 ]
