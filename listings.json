@@ -1470,7 +1470,7 @@
 "rooms_label": "2,5–3 комнаты",
 "parking": true,
 "lift": true,
-"floor": "3 / 10",
+"floor": "2 / 10",
 "district": "Савски Венац",
 "micro": "Лондон",
 "features": [
@@ -1490,7 +1490,7 @@
 "T1348G/img/thumb/05.jpg",
 "T1348G/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🏙️",
 "src": "data.json"
 },
