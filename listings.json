@@ -856,6 +856,43 @@
 "src": "data.json"
 },
 {
+"id": "E744",
+"url": "../E744/",
+"title": "🏙️ Звездара (Булбулдер, Вуков споменик)",
+"img": "../E744/img/03.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.803839,
+"lon": 20.487715,
+"area": "40",
+"place": "Звездара (Булбулдер, Вуков споменик)",
+"price": 500,
+"area_n": 40,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "3 / 7",
+"district": "Звездара",
+"micro": "Булбулдер, Вуков споменик",
+"features": [],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2012,
+"photos": [
+"E744/img/thumb/03.jpg",
+"E744/img/thumb/04.jpg",
+"E744/img/thumb/06.jpg",
+"E744/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
 "id": "F4738",
 "url": "../F4738/",
 "title": "🏢 Белград на воде (Савски Венац). Pet-friendly. Паркинг. Рядом с набережной. Новостройка",
@@ -1617,7 +1654,7 @@
 "T4780/img/thumb/02.jpg",
 "T4780/img/thumb/04.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🏙️",
 "src": "data.json"
 }
