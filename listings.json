@@ -968,7 +968,7 @@
 "E4786/img/thumb/04.jpg",
 "E4786/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🏢",
 "src": "data.json"
 },
@@ -1450,6 +1450,47 @@
 "S4785P/img/thumb/07.jpg"
 ],
 "added": "2026-12-10",
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "T1348G",
+"url": "../T1348G/",
+"title": "🏙️ Савски Венац (Лондон). Паркинг. Рабочее место. Полное оснащение.",
+"img": "../T1348G/img/02.jpg",
+"type": "T",
+"pets": false,
+"lat": 44.8092389,
+"lon": 20.4630209,
+"area": "65",
+"place": "Савски Венац (Лондон)",
+"price": 1400,
+"area_n": 65,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": true,
+"lift": true,
+"floor": "3 / 10",
+"district": "Савски Венац",
+"micro": "Лондон",
+"features": [
+"Паркинг",
+"Рабочее место",
+"Полное оснащение"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"T1348G/img/thumb/02.jpg",
+"T1348G/img/thumb/04.jpg",
+"T1348G/img/thumb/05.jpg",
+"T1348G/img/thumb/06.jpg"
+],
+"added": null,
 "emoji": "🏙️",
 "src": "data.json"
 },
