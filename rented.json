@@ -37,6 +37,45 @@
 "src": "data.json"
 },
 {
+"id": "E4749G",
+"url": "../E4749G/",
+"title": "🌆 Звездара (Црвени крст). Паркинг",
+"img": "../E4749G/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.79839,
+"lon": 20.488955,
+"area": "40",
+"place": "Звездара (Црвени крст)",
+"price": 700,
+"area_n": 40,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "4 / 6",
+"district": "Звездара",
+"micro": "Црвени крст",
+"features": [
+"Паркинг"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2010,
+"photos": [
+"E4749G/img/thumb/02.jpg",
+"E4749G/img/thumb/04.jpg",
+"E4749G/img/thumb/05.jpg",
+"E4749G/img/thumb/06.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🌆",
+"src": "data.json"
+},
+{
 "id": "S2952P",
 "url": "../S2952P/",
 "title": "🐾 Вождовац (Авала, Икея). Pet-friendly",
