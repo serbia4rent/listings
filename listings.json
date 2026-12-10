@@ -1374,6 +1374,47 @@
 "src": "data.json"
 },
 {
+"id": "S4785P",
+"url": "../S4785P/",
+"title": "🏙️ Старый город (пл. Республики). Pet-friendly. Рядом с Теразие",
+"img": "../S4785P/img/03.jpg",
+"type": "S",
+"pets": true,
+"lat": 44.814595,
+"lon": 20.463038,
+"area": "38",
+"place": "Старый город (пл. Республики)",
+"price": null,
+"area_n": 38,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": true,
+"floor": "7 / 9",
+"district": "Старый город",
+"micro": "пл. Республики",
+"features": [
+"Республики)",
+"Pet-friendly",
+"Рядом с Теразие"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S4785P/img/thumb/03.jpg",
+"S4785P/img/thumb/04.jpg",
+"S4785P/img/thumb/06.jpg",
+"S4785P/img/thumb/07.jpg"
+],
+"added": null,
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
 "id": "T4570P",
 "url": "../T4570P/",
 "title": "🏡 Палилула (Вишничка баня). Pet-friendly. Рабочее место",
@@ -1814,7 +1855,7 @@
 "T4784P/img/thumb/05.jpg",
 "T4784P/img/thumb/08.jpg"
 ],
-"added": null,
+"added": "2026-12-10",
 "emoji": "🐾",
 "src": "data.json"
 }
