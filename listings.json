@@ -1257,6 +1257,47 @@
 "src": "data.json"
 },
 {
+"id": "H4791G",
+"url": "../H4791G/",
+"title": "🏡 Вождовац (Баница). Парковочное место. Большой двор. Три спальни.",
+"img": "../H4791G/img/03.jpg",
+"type": "H",
+"pets": false,
+"lat": 44.755155,
+"lon": 20.475789,
+"area": "100",
+"place": "Вождовац (Баница)",
+"price": 900,
+"area_n": 100,
+"rooms": "H",
+"rooms_label": "дом",
+"parking": true,
+"lift": null,
+"floor": null,
+"district": "Вождовац",
+"micro": "Баница",
+"features": [
+"Парковочное место",
+"Большой двор",
+"Три спальни"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"H4791G/img/thumb/03.jpg",
+"H4791G/img/thumb/04.jpg",
+"H4791G/img/thumb/06.jpg",
+"H4791G/img/thumb/09.jpg"
+],
+"added": null,
+"emoji": "🏡",
+"src": "data.json"
+},
+{
 "id": "S4745P",
 "url": "../S4745P/",
 "title": "🐾 Звездара. Pet-friendly. Рядом с ТЦ «Авив Парк»",
