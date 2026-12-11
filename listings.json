@@ -1216,6 +1216,47 @@
 "src": "data.json"
 },
 {
+"id": "F4788",
+"url": "../F4788/",
+"title": "🏙 Савски венац (Зелени венац). С ремонтом. Кабинет. Две спальни.",
+"img": "../F4788/img/02.jpg",
+"type": "F",
+"pets": false,
+"lat": 44.814218,
+"lon": 20.452492,
+"area": "97",
+"place": "Савски венац (Зелени венац)",
+"price": 1300,
+"area_n": 97,
+"rooms": "F",
+"rooms_label": "3,5+ комнаты",
+"parking": false,
+"lift": null,
+"floor": "последний",
+"district": "Савски Венац",
+"micro": "Зелени венац",
+"features": [
+"С ремонтом",
+"Кабинет",
+"Две спальни"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"F4788/img/thumb/02.jpg",
+"F4788/img/thumb/04.jpg",
+"F4788/img/thumb/06.jpg",
+"F4788/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🏙",
+"src": "data.json"
+},
+{
 "id": "S4745P",
 "url": "../S4745P/",
 "title": "🐾 Звездара. Pet-friendly. Рядом с ТЦ «Авив Парк»",
@@ -1976,7 +2017,7 @@
 "T4787P/img/thumb/03.jpg",
 "T4787P/img/thumb/04.jpg"
 ],
-"added": null,
+"added": "2026-12-11",
 "emoji": "🌳",
 "src": "data.json"
 }
