@@ -973,6 +973,46 @@
 "src": "data.json"
 },
 {
+"id": "E4789G",
+"url": "../E4789G/",
+"title": "🌿 Звездара (Зелено брдо). Парковочное место. Гардеробная",
+"img": "../E4789G/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.791216,
+"lon": 20.518117,
+"area": "39",
+"place": "Звездара (Зелено брдо)",
+"price": null,
+"area_n": 39,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "2 / 5",
+"district": "Звездара",
+"micro": "Зелено брдо",
+"features": [
+"Парковочное место",
+"Гардеробная"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2013,
+"photos": [
+"E4789G/img/thumb/02.jpg",
+"E4789G/img/thumb/03.jpg",
+"E4789G/img/thumb/05.jpg",
+"E4789G/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🌿",
+"src": "data.json"
+},
+{
 "id": "E744",
 "url": "../E744/",
 "title": "🏙️ Звездара (Булбулдер, Вуков споменик)",
@@ -1252,7 +1292,7 @@
 "F4788/img/thumb/06.jpg",
 "F4788/img/thumb/08.jpg"
 ],
-"added": null,
+"added": "2026-12-11",
 "emoji": "🏙",
 "src": "data.json"
 },
