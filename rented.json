@@ -1,5 +1,44 @@
 [
 {
+"id": "D4781",
+"url": "../D4781/",
+"title": "🌳 Звездара (Джерам). Рядом с парком",
+"img": "../D4781/img/01.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.803276,
+"lon": 20.487086,
+"area": "38",
+"place": "Звездара (Джерам)",
+"price": 550,
+"area_n": 38,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": true,
+"floor": "2 / 4",
+"district": "Звездара",
+"micro": "Джерам",
+"features": [
+"Рядом с парком"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4781/img/thumb/01.jpg",
+"D4781/img/thumb/03.jpg",
+"D4781/img/thumb/05.jpg",
+"D4781/img/thumb/07.jpg"
+],
+"added": "2026-12-10",
+"emoji": "🌳",
+"src": "data.json"
+},
+{
 "id": "E4744",
 "url": "../E4744/",
 "title": "🏠 Вождовац (Воеводы Степе)",
