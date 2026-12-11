@@ -1938,5 +1938,46 @@
 "added": "2026-12-10",
 "emoji": "🐾",
 "src": "data.json"
+},
+{
+"id": "T4787P",
+"url": "../T4787P/",
+"title": "🌳 Врачар (Ташмайдан). Pet-friendly. Рядом с парком Ташмайдан. Две спальни",
+"img": "../T4787P/img/01.jpg",
+"type": "T",
+"pets": true,
+"lat": 44.806404,
+"lon": 20.469353,
+"area": "73",
+"place": "Врачар (Ташмайдан)",
+"price": null,
+"area_n": 73,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": null,
+"floor": "2",
+"district": "Врачар",
+"micro": "Ташмайдан",
+"features": [
+"Pet-friendly",
+"Рядом с парком Ташмайдан",
+"Две спальни"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"T4787P/img/thumb/01.jpg",
+"T4787P/img/thumb/02.jpg",
+"T4787P/img/thumb/03.jpg",
+"T4787P/img/thumb/04.jpg"
+],
+"added": null,
+"emoji": "🌳",
+"src": "data.json"
 }
 ]
