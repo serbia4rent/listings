@@ -1280,9 +1280,9 @@
 "Кабинет",
 "Две спальни"
 ],
-"move_in": null,
+"move_in": "с 15 декабря",
 "move_now": false,
-"move_date": null,
+"move_date": "2026-12-15",
 "min_term": "1 год",
 "new_build": false,
 "year": null,
