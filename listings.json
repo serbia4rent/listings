@@ -2060,5 +2060,45 @@
 "added": "2026-12-11",
 "emoji": "🌳",
 "src": "data.json"
+},
+{
+"id": "T4790P",
+"url": "../T4790P/",
+"title": "🏙️ Врачар (Вуков споменик, Каленич). Можно с питомцами. Рабочее место",
+"img": "../T4790P/img/01.jpg",
+"type": "T",
+"pets": true,
+"lat": 44.803651,
+"lon": 20.479522,
+"area": "48",
+"place": "Врачар (Вуков споменик, Каленич)",
+"price": 870,
+"area_n": 48,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "8 / 8",
+"district": "Врачар",
+"micro": "Вуков споменик, Каленич",
+"features": [
+"Можно с питомцами",
+"Рабочее место"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"T4790P/img/thumb/01.jpg",
+"T4790P/img/thumb/02.jpg",
+"T4790P/img/thumb/03.jpg",
+"T4790P/img/thumb/04.jpg"
+],
+"added": null,
+"emoji": "🏙️",
+"src": "data.json"
 }
 ]
