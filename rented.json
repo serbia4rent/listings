@@ -152,5 +152,45 @@
 "added": "2026-12-06",
 "emoji": "🐾",
 "src": "html"
+},
+{
+"id": "S4745P",
+"url": "../S4745P/",
+"title": "🐾 Звездара. Pet-friendly. Рядом с ТЦ «Авив Парк»",
+"img": "../S4745P/img/02.jpg",
+"type": "S",
+"pets": true,
+"lat": 44.786190259736,
+"lon": 20.510529912622,
+"area": "30",
+"place": "Звездара",
+"price": 400,
+"area_n": 30,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": false,
+"floor": "1",
+"district": "Звездара",
+"micro": null,
+"features": [
+"Pet-friendly",
+"Рядом с ТЦ «Авив Парк»"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S4745P/img/thumb/02.jpg",
+"S4745P/img/thumb/04.jpg",
+"S4745P/img/thumb/05.jpg",
+"S4745P/img/thumb/03.jpg"
+],
+"added": "2026-12-07",
+"emoji": "🐾",
+"src": "data.json"
 }
 ]
