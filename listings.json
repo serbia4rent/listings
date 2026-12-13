@@ -973,6 +973,46 @@
 "src": "data.json"
 },
 {
+"id": "E714",
+"url": "../E714/",
+"title": "🏰 Старый город (Дорчол). Рядом с Калемегданом. Кабинет",
+"img": "../E714/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.82487,
+"lon": 20.455861,
+"area": "58",
+"place": "Старый город (Дорчол)",
+"price": null,
+"area_n": 58,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "2 / 5",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Рядом с Калемегданом",
+"Кабинет"
+],
+"move_in": "с 20 декабря",
+"move_now": false,
+"move_date": "2026-12-20",
+"min_term": "6 месяцев",
+"new_build": false,
+"year": null,
+"photos": [
+"E714/img/thumb/02.jpg",
+"E714/img/thumb/04.jpg",
+"E714/img/thumb/10.jpg",
+"E714/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🏰",
+"src": "data.json"
+},
+{
 "id": "E744",
 "url": "../E744/",
 "title": "🏙️ Звездара (Булбулдер, Вуков споменик)",
