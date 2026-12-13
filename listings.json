@@ -1146,9 +1146,9 @@
 "district": "Врачар",
 "micro": "Црвени Крст",
 "features": [],
-"move_in": null,
+"move_in": "с 17 декабря",
 "move_now": false,
-"move_date": null,
+"move_date": "2026-12-17",
 "min_term": "1 год",
 "new_build": false,
 "year": null,
@@ -1158,7 +1158,7 @@
 "E4796/img/thumb/05.jpg",
 "E4796/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-13",
 "emoji": "🏡",
 "src": "data.json"
 },
