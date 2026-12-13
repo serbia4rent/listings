@@ -1005,8 +1005,48 @@
 "E4792/img/thumb/05.jpg",
 "E4792/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-13",
 "emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "E4793G",
+"url": "../E4793G/",
+"title": "🏠 Звездара (Конярник). Парковочное место. Новостройка.",
+"img": "../E4793G/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.780984,
+"lon": 20.513398,
+"area": "58,5",
+"place": "Звездара (Конярник)",
+"price": null,
+"area_n": 58.5,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "5 / 5",
+"district": "Звездара",
+"micro": "Конярник",
+"features": [
+"Парковочное место",
+"Новостройка"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "минимум 6 месяцев",
+"new_build": true,
+"year": null,
+"photos": [
+"E4793G/img/thumb/02.jpg",
+"E4793G/img/thumb/04.jpg",
+"E4793G/img/thumb/06.jpg",
+"E4793G/img/thumb/07.jpg"
+],
+"added": null,
+"emoji": "🏠",
 "src": "data.json"
 },
 {
