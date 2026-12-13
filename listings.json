@@ -1052,7 +1052,7 @@
 {
 "id": "E4794",
 "url": "../E4794/",
-"title": "🏡 Чукарица (Баново Брдо). Рядом с ТЦ.",
+"title": "🏡 Чукарица (Баново Брдо).",
 "img": "../E4794/img/05.jpg",
 "type": "E",
 "pets": false,
@@ -1069,9 +1069,7 @@
 "floor": "5 / 4",
 "district": "Чукарица",
 "micro": "Баново Брдо",
-"features": [
-"Рядом с ТЦ"
-],
+"features": [],
 "move_in": "сразу",
 "move_now": true,
 "move_date": null,
@@ -1123,7 +1121,7 @@
 "E4795/img/thumb/04.jpg",
 "E4795/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-13",
 "emoji": "🏠",
 "src": "data.json"
 },
