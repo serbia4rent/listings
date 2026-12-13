@@ -1089,6 +1089,45 @@
 "src": "data.json"
 },
 {
+"id": "E4795",
+"url": "../E4795/",
+"title": "🏠 Звездара (Вуков споменик, Джерам). Гардеробная",
+"img": "../E4795/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.802739,
+"lon": 20.484203,
+"area": "45",
+"place": "Звездара (Вуков споменик, Джерам)",
+"price": 700,
+"area_n": 45,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": null,
+"floor": "2 / 5",
+"district": "Звездара",
+"micro": "Вуков споменик, Джерам",
+"features": [
+"Гардеробная"
+],
+"move_in": "с 4 января 2027",
+"move_now": false,
+"move_date": "2027-01-04",
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4795/img/thumb/02.jpg",
+"E4795/img/thumb/03.jpg",
+"E4795/img/thumb/04.jpg",
+"E4795/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏠",
+"src": "data.json"
+},
+{
 "id": "E714",
 "url": "../E714/",
 "title": "🏰 Старый город (Дорчол). Рядом с Калемегданом",
