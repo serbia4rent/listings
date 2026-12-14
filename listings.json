@@ -1319,7 +1319,7 @@
 "E4801/img/thumb/06.jpg",
 "E4801/img/thumb/08.jpg"
 ],
-"added": null,
+"added": "2026-12-14",
 "emoji": "🏠",
 "src": "data.json"
 },
@@ -2409,6 +2409,47 @@
 ],
 "added": "2026-12-11",
 "emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "T4803P",
+"url": "../T4803P/",
+"title": "🏛️ Старый город (Центар). Pet-friendly. Рядом со Скадарлией. Две спальни",
+"img": "../T4803P/img/02.jpg",
+"type": "T",
+"pets": true,
+"lat": 44.816208,
+"lon": 20.465908,
+"area": "65",
+"place": "Старый город (Центар)",
+"price": null,
+"area_n": 65,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "7 / 8",
+"district": "Старый город",
+"micro": "Центар",
+"features": [
+"Pet-friendly",
+"Рядом со Скадарлией",
+"Две спальни"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 1970,
+"photos": [
+"T4803P/img/thumb/02.jpg",
+"T4803P/img/thumb/04.jpg",
+"T4803P/img/thumb/06.jpg",
+"T4803P/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🏛️",
 "src": "data.json"
 }
 ]
