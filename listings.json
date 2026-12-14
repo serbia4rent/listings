@@ -429,45 +429,6 @@
 "src": "data.json"
 },
 {
-"id": "E4753",
-"url": "../E4753/",
-"title": "🌳 Палилула (Хаджипоповац). Рядом с парком Ташмайдан",
-"img": "../E4753/img/02.jpg",
-"type": "E",
-"pets": false,
-"lat": 44.81113,
-"lon": 20.48237,
-"area": "42",
-"place": "Палилула (Хаджипоповац)",
-"price": 700,
-"area_n": 42,
-"rooms": "E",
-"rooms_label": "полуторная",
-"parking": false,
-"lift": true,
-"floor": "1 / 6",
-"district": "Палилула",
-"micro": "Хаджипоповац",
-"features": [
-"Рядом с парком Ташмайдан"
-],
-"move_in": null,
-"move_now": false,
-"move_date": null,
-"min_term": "1 год",
-"new_build": false,
-"year": 2019,
-"photos": [
-"E4753/img/thumb/02.jpg",
-"E4753/img/thumb/04.jpg",
-"E4753/img/thumb/06.jpg",
-"E4753/img/thumb/07.jpg"
-],
-"added": "2026-12-08",
-"emoji": "🌳",
-"src": "data.json"
-},
-{
 "id": "E4754",
 "url": "../E4754/",
 "title": "🏙️ Земун (Гардош). Новостройка. Полное оснащение",
