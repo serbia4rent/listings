@@ -115,6 +115,47 @@
 "src": "data.json"
 },
 {
+"id": "F4742G",
+"url": "../F4742G/",
+"title": "🌳 Вождовац (Шумице). Паркинг. Рядом с парком. Новостройка",
+"img": "../F4742G/img/02.jpg",
+"type": "F",
+"pets": false,
+"lat": 44.789877,
+"lon": 20.490861,
+"area": "94",
+"place": "Вождовац (Шумице)",
+"price": 1150,
+"area_n": 94,
+"rooms": "F",
+"rooms_label": "3,5+ комнаты",
+"parking": true,
+"lift": true,
+"floor": "6",
+"district": "Вождовац",
+"micro": "Шумице",
+"features": [
+"Паркинг",
+"Рядом с парком",
+"Новостройка"
+],
+"move_in": "Сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": null,
+"photos": [
+"F4742G/img/thumb/02.jpg",
+"F4742G/img/thumb/04.jpg",
+"F4742G/img/thumb/05.jpg",
+"F4742G/img/thumb/06.jpg"
+],
+"added": "2026-12-06",
+"emoji": "🌳",
+"src": "html"
+},
+{
 "id": "S2952P",
 "url": "../S2952P/",
 "title": "🐾 Вождовац (Авала, Икея). Pet-friendly",
