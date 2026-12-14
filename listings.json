@@ -274,6 +274,45 @@
 "src": "data.json"
 },
 {
+"id": "D4805",
+"url": "../D4805/",
+"title": "🏛️ Старый город (Дорчол). Рядом с Калемегданом",
+"img": "../D4805/img/02.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.820228,
+"lon": 20.455555,
+"area": "51",
+"place": "Старый город (Дорчол)",
+"price": null,
+"area_n": 51,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": true,
+"floor": "8 / 9",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Рядом с Калемегданом"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4805/img/thumb/02.jpg",
+"D4805/img/thumb/04.jpg",
+"D4805/img/thumb/07.jpg",
+"D4805/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🏛️",
+"src": "data.json"
+},
+{
 "id": "E4741",
 "url": "../E4741/",
 "title": "🏙️ Новый Белград (Блок 62)",
@@ -1919,7 +1958,7 @@
 "S4804/img/thumb/05.jpg",
 "S4804/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-14",
 "emoji": "🏛️",
 "src": "data.json"
 },
