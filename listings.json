@@ -1684,6 +1684,47 @@
 "src": "data.json"
 },
 {
+"id": "S4797P",
+"url": "../S4797P/",
+"title": "🏠 Лекино Брдо (Вождовац). Можно с питомцами. Паркинг. Новостройка",
+"img": "../S4797P/img/02.jpg",
+"type": "S",
+"pets": true,
+"lat": 44.789262,
+"lon": 20.481301,
+"area": "30",
+"place": "Лекино Брдо (Вождовац)",
+"price": null,
+"area_n": 30,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": true,
+"lift": true,
+"floor": "1 / 5",
+"district": "Вождовац",
+"micro": "Лекино Брдо",
+"features": [
+"Можно с питомцами",
+"Паркинг",
+"Новостройка"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2020,
+"photos": [
+"S4797P/img/thumb/02.jpg",
+"S4797P/img/thumb/04.jpg",
+"S4797P/img/thumb/05.jpg",
+"S4797P/img/thumb/03.jpg"
+],
+"added": null,
+"emoji": "🏠",
+"src": "data.json"
+},
+{
 "id": "T1348G",
 "url": "../T1348G/",
 "title": "🏙️ Савски Венац (Лондон). Паркинг. Рабочее место. Полное оснащение.",
