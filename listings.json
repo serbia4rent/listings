@@ -229,8 +229,48 @@
 "D4798/img/thumb/06.jpg",
 "D4798/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-14",
 "emoji": "🏛",
+"src": "data.json"
+},
+{
+"id": "D4799",
+"url": "../D4799/",
+"title": "🏛️ Старый город (Дорчол). Рядом с пл. Республики",
+"img": "../D4799/img/01.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.81785,
+"lon": 20.461107,
+"area": "56",
+"place": "Старый город (Дорчол)",
+"price": null,
+"area_n": 56,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": true,
+"floor": "6 / 7",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Рядом с пл",
+"Республики"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4799/img/thumb/01.jpg",
+"D4799/img/thumb/03.jpg",
+"D4799/img/thumb/04.jpg",
+"D4799/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏛️",
 "src": "data.json"
 },
 {
