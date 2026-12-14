@@ -1885,6 +1885,45 @@
 "src": "data.json"
 },
 {
+"id": "S4804",
+"url": "../S4804/",
+"title": "🏛️ Старый город (Дорчол). Рабочее место.",
+"img": "../S4804/img/04.jpg",
+"type": "S",
+"pets": false,
+"lat": 44.819467,
+"lon": 20.464053,
+"area": "30",
+"place": "Старый город (Дорчол)",
+"price": 680,
+"area_n": 30,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": true,
+"floor": "5 / 6",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Рабочее место"
+],
+"move_in": "с 20 декабря 2026",
+"move_now": false,
+"move_date": "2026-12-20",
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S4804/img/thumb/04.jpg",
+"S4804/img/thumb/01.jpg",
+"S4804/img/thumb/05.jpg",
+"S4804/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🏛️",
+"src": "data.json"
+},
+{
 "id": "T1348G",
 "url": "../T1348G/",
 "title": "🏙️ Савски Венац (Лондон). Паркинг. Рабочее место. Полное оснащение.",
