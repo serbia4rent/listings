@@ -269,7 +269,7 @@
 "D4799/img/thumb/04.jpg",
 "D4799/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-14",
 "emoji": "🏛️",
 "src": "data.json"
 },
@@ -1240,6 +1240,47 @@
 ],
 "added": "2026-12-13",
 "emoji": "🏡",
+"src": "data.json"
+},
+{
+"id": "E4800G",
+"url": "../E4800G/",
+"title": "🏙️ Старый город (ЖК Новый Дорчол). Парковочное место. Терраса. Новостройка",
+"img": "../E4800G/img/03.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.820426,
+"lon": 20.473306,
+"area": "55",
+"place": "Старый город (ЖК Новый Дорчол)",
+"price": null,
+"area_n": 55,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "2 / 8",
+"district": "Старый город",
+"micro": "ЖК Новый Дорчол",
+"features": [
+"Парковочное место",
+"Терраса",
+"Новостройка"
+],
+"move_in": "с 20 декабря 2026",
+"move_now": false,
+"move_date": "2026-12-20",
+"min_term": "6 месяцев",
+"new_build": true,
+"year": 2023,
+"photos": [
+"E4800G/img/thumb/03.jpg",
+"E4800G/img/thumb/04.jpg",
+"E4800G/img/thumb/06.jpg",
+"E4800G/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🏙️",
 "src": "data.json"
 },
 {
