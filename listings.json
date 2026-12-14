@@ -194,6 +194,46 @@
 "src": "data.json"
 },
 {
+"id": "D4798",
+"url": "../D4798/",
+"title": "🏛 Палилула (Ботанический сад). Рядом со Скадарлией. С ремонтом",
+"img": "../D4798/img/02.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.818649,
+"lon": 20.474627,
+"area": "56",
+"place": "Палилула (Ботанический сад)",
+"price": 850,
+"area_n": 56,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": null,
+"floor": "1 / 4",
+"district": "Палилула",
+"micro": "Ботанический сад",
+"features": [
+"Рядом со Скадарлией",
+"С ремонтом"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4798/img/thumb/02.jpg",
+"D4798/img/thumb/04.jpg",
+"D4798/img/thumb/06.jpg",
+"D4798/img/thumb/07.jpg"
+],
+"added": null,
+"emoji": "🏛",
+"src": "data.json"
+},
+{
 "id": "E4741",
 "url": "../E4741/",
 "title": "🏙️ Новый Белград (Блок 62)",
@@ -1720,7 +1760,7 @@
 "S4797PG/img/thumb/05.jpg",
 "S4797PG/img/thumb/03.jpg"
 ],
-"added": null,
+"added": "2026-12-14",
 "emoji": "🏠",
 "src": "data.json"
 },
