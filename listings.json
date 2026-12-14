@@ -1684,10 +1684,10 @@
 "src": "data.json"
 },
 {
-"id": "S4797P",
-"url": "../S4797P/",
+"id": "S4797PG",
+"url": "../S4797PG/",
 "title": "🏠 Лекино Брдо (Вождовац). Можно с питомцами. Паркинг. Новостройка",
-"img": "../S4797P/img/02.jpg",
+"img": "../S4797PG/img/02.jpg",
 "type": "S",
 "pets": true,
 "lat": 44.789262,
@@ -1715,10 +1715,10 @@
 "new_build": true,
 "year": 2020,
 "photos": [
-"S4797P/img/thumb/02.jpg",
-"S4797P/img/thumb/04.jpg",
-"S4797P/img/thumb/05.jpg",
-"S4797P/img/thumb/03.jpg"
+"S4797PG/img/thumb/02.jpg",
+"S4797PG/img/thumb/04.jpg",
+"S4797PG/img/thumb/05.jpg",
+"S4797PG/img/thumb/03.jpg"
 ],
 "added": null,
 "emoji": "🏠",
