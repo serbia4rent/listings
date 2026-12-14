@@ -1279,8 +1279,48 @@
 "E4800G/img/thumb/06.jpg",
 "E4800G/img/thumb/08.jpg"
 ],
-"added": null,
+"added": "2026-12-14",
 "emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "E4801",
+"url": "../E4801/",
+"title": "🏠 Звездара (Црвени крст, Лион). Рядом с ТЦ ABC Outlet Center. Новостройка",
+"img": "../E4801/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.795422,
+"lon": 20.493338,
+"area": "35",
+"place": "Звездара (Црвени крст, Лион)",
+"price": 600,
+"area_n": 35,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "6 / 6",
+"district": "Звездара",
+"micro": "Црвени крст, Лион",
+"features": [
+"Рядом с ТЦ ABC Outlet Center",
+"Новостройка"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2022,
+"photos": [
+"E4801/img/thumb/02.jpg",
+"E4801/img/thumb/05.jpg",
+"E4801/img/thumb/06.jpg",
+"E4801/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🏠",
 "src": "data.json"
 },
 {
