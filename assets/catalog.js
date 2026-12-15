@@ -683,20 +683,47 @@
     return leafletP;
   }
 
+  /* Подложка: OpenFreeMap (векторная, без ключа, с русскими названиями), рисует MapLibre внутри Leaflet.
+     Тайлы tile.openstreetmap.org остались запасными: они отдают картинку «Access blocked» браузерам,
+     которые не передают Referer, поэтому основными их не делать. CARTO требует ключ. */
+  var MAPLIBRE = 'https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/';
+  var MAPLIBRE_LEAFLET = 'https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js';
+  var BASE_STYLE = 'https://tiles.openfreemap.org/styles/positron';
+  var OSM_ATTR = '© участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+  function addRaster(map) {
+    window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19, className: 'tiles', referrerPolicy: 'strict-origin-when-cross-origin', attribution: OSM_ATTR
+    }).addTo(map);
+  }
+  function hasWebGL() {
+    try { var c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; }
+  }
+  function russianStyle(st) {
+    st.layers.forEach(function (l) {
+      var tf = l.layout && l.layout['text-field'];
+      if (tf && JSON.stringify(tf).indexOf('name') > -1) l.layout['text-field'] = ['coalesce', ['get', 'name:ru'], ['get', 'name']];
+      if (/^label_/.test(l.id)) { l.paint = l.paint || {}; l.paint['text-color'] = '#7d867f'; }   // города и посёлки: мягче, чтобы не спорили с ценами
+    });
+    return st;
+  }
+  function addBase(map) {
+    if (!hasWebGL()) { addRaster(map); return; }
+    Promise.all([
+      fetch(BASE_STYLE).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      loadCss(MAPLIBRE + 'maplibre-gl.min.css'),
+      loadJs(MAPLIBRE + 'maplibre-gl.js').then(function () { return loadJs(MAPLIBRE_LEAFLET); })
+    ]).then(function (r) {
+      window.L.maplibreGL({ style: russianStyle(r[0]), attribution: '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © OpenMapTiles, ' + OSM_ATTR }).addTo(map);
+    }).catch(function (e) { if (window.console) console.warn('карта: запасная подложка', e); addRaster(map); });
+  }
+
   function initMap() {
     var Lf = window.L;
     var mapEl = $('#map'); mapEl.innerHTML = '';
     var map = Lf.map(mapEl, { zoomControl: false, attributionControl: true, minZoom: 10, maxZoom: 18, tap: true, scrollWheelZoom: true });
     map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
     Lf.control.zoom({ position: 'topright', zoomInTitle: 'Приблизить', zoomOutTitle: 'Отдалить' }).addTo(map);
-    // Подложка: стандартные тайлы OpenStreetMap, приглушённые CSS-фильтром (.tiles) под бежевую гамму.
-    // Пробовали: CARTO Positron без ключа отдаёт заглушку «API KEY REQUIRED»; Esri Light Gray без подписей слишком пустая (улиц не видно).
-    // Русские подписи улиц даст только провайдер с ключом (например MapTiler, language=ru): тогда поменять TILES и убрать фильтр .tiles.
-    var TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-    Lf.tileLayer(TILES, {
-      maxZoom: 19, className: 'tiles', crossOrigin: false,
-      attribution: '© участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
-    }).addTo(map);
+    addBase(map);
     map.setView([44.805, 20.46], 12);
 
     var cluster = Lf.markerClusterGroup({
