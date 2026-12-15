@@ -345,8 +345,48 @@
 "D4808/img/thumb/07.jpg",
 "D4808/img/thumb/08.jpg"
 ],
-"added": null,
+"added": "2026-12-15",
 "emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "D4809",
+"url": "../D4809/",
+"title": "🌊 Новый Белград (Блок 9Б). Рядом с набережной. Полное оснащение",
+"img": "../D4809/img/04.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.834388,
+"lon": 20.412858,
+"area": "63",
+"place": "Новый Белград (Блок 9Б)",
+"price": 950,
+"area_n": 63,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": true,
+"floor": "2 / 8",
+"district": "Новый Белград",
+"micro": "Блок 9Б",
+"features": [
+"Рядом с набережной",
+"Полное оснащение"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4809/img/thumb/04.jpg",
+"D4809/img/thumb/05.jpg",
+"D4809/img/thumb/07.jpg",
+"D4809/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🌊",
 "src": "data.json"
 },
 {
