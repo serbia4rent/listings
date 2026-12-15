@@ -385,7 +385,7 @@
 "D4809/img/thumb/07.jpg",
 "D4809/img/thumb/08.jpg"
 ],
-"added": null,
+"added": "2026-12-15",
 "emoji": "🌊",
 "src": "data.json"
 },
@@ -1322,6 +1322,46 @@
 ],
 "added": "2026-12-14",
 "emoji": "🐾",
+"src": "data.json"
+},
+{
+"id": "E4810",
+"url": "../E4810/",
+"title": "🏙️ Новый Белград (ЖК Соул 64, Аэропорт сити). Новостройка. Большая терраса",
+"img": "../E4810/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.808316,
+"lon": 20.397632,
+"area": "55",
+"place": "Новый Белград (ЖК Соул 64, Аэропорт сити)",
+"price": 1250,
+"area_n": 55,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": null,
+"floor": "6 / 9",
+"district": "Новый Белград",
+"micro": "ЖК Соул 64, Аэропорт сити",
+"features": [
+"Новостройка",
+"Большая терраса"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2026,
+"photos": [
+"E4810/img/thumb/02.jpg",
+"E4810/img/thumb/04.jpg",
+"E4810/img/thumb/05.jpg",
+"E4810/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🏙️",
 "src": "data.json"
 },
 {
