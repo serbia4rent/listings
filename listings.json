@@ -936,45 +936,6 @@
 "src": "data.json"
 },
 {
-"id": "E4778",
-"url": "../E4778/",
-"title": "🏠 Савски Венац (Автокоманда). Новостройка",
-"img": "../E4778/img/01.jpg",
-"type": "E",
-"pets": false,
-"lat": 44.7907527,
-"lon": 20.4641102,
-"area": "35",
-"place": "Савски Венац (Автокоманда)",
-"price": 400,
-"area_n": 35,
-"rooms": "E",
-"rooms_label": "полуторная",
-"parking": false,
-"lift": null,
-"floor": "3 / 3",
-"district": "Савски Венац",
-"micro": "Автокоманда",
-"features": [
-"Новостройка"
-],
-"move_in": "сразу",
-"move_now": true,
-"move_date": null,
-"min_term": "1 год",
-"new_build": true,
-"year": null,
-"photos": [
-"E4778/img/thumb/01.jpg",
-"E4778/img/thumb/03.jpg",
-"E4778/img/thumb/04.jpg",
-"E4778/img/thumb/06.jpg"
-],
-"added": "2026-12-10",
-"emoji": "🏠",
-"src": "data.json"
-},
-{
 "id": "E4786",
 "url": "../E4786/",
 "title": "🏢 Врачар (Црвени Крст). Новостройка",
