@@ -309,6 +309,46 @@
 "src": "data.json"
 },
 {
+"id": "E4811",
+"url": "../E4811/",
+"title": "🏢 Чукарица (Баново брдо). Новостройка. Полное оснащение.",
+"img": "../E4811/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.781944,
+"lon": 20.410729,
+"area": "48",
+"place": "Чукарица (Баново брдо)",
+"price": 700,
+"area_n": 48,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": null,
+"floor": "3 / 3",
+"district": "Чукарица",
+"micro": "Баново брдо",
+"features": [
+"Новостройка",
+"Полное оснащение"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": null,
+"photos": [
+"E4811/img/thumb/02.jpg",
+"E4811/img/thumb/04.jpg",
+"E4811/img/thumb/06.jpg",
+"E4811/img/thumb/07.jpg"
+],
+"added": "2026-12-15",
+"emoji": "🏢",
+"src": "data.json"
+},
+{
 "id": "F4742G",
 "url": "../F4742G/",
 "title": "🌳 Вождовац (Шумице). Паркинг. Рядом с парком. Новостройка",
