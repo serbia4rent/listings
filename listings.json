@@ -1480,48 +1480,6 @@
 "src": "data.json"
 },
 {
-"id": "F4738",
-"url": "../F4738/",
-"title": "🏢 Белград на воде (Савски Венац). Pet-friendly. Паркинг. Рядом с набережной. Новостройка",
-"img": "../F4738/img/02.jpg",
-"type": "F",
-"pets": true,
-"lat": 44.805166,
-"lon": 20.452664,
-"area": "77",
-"place": "Белград на воде (Савски Венац)",
-"price": null,
-"area_n": 77,
-"rooms": "F",
-"rooms_label": "3,5+ комнаты",
-"parking": true,
-"lift": true,
-"floor": "7 / 9",
-"district": "Савски Венац",
-"micro": "Белград на воде",
-"features": [
-"Pet-friendly",
-"Паркинг",
-"Рядом с набережной",
-"Новостройка"
-],
-"move_in": "С 1 февраля 2027",
-"move_now": false,
-"move_date": "2027-02-01",
-"min_term": "1 год",
-"new_build": true,
-"year": 2025,
-"photos": [
-"F4738/img/thumb/02.jpg",
-"F4738/img/thumb/03.jpg",
-"F4738/img/thumb/04.jpg",
-"F4738/img/thumb/05.jpg"
-],
-"added": "2026-12-05",
-"emoji": "🏢",
-"src": "html"
-},
-{
 "id": "F4768G",
 "url": "../F4768G/",
 "title": "🏡 Чукарица (Баново брдо). Паркинг. Два балкона. 3 спальни",
