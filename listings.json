@@ -1998,7 +1998,7 @@
 "S4813P/img/thumb/04.jpg",
 "S4813P/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-16",
 "emoji": "🏙️",
 "src": "data.json"
 },
@@ -2608,6 +2608,47 @@
 ],
 "added": "2026-12-14",
 "emoji": "🏛️",
+"src": "data.json"
+},
+{
+"id": "T4814G",
+"url": "../T4814G/",
+"title": "🏙 Старый город (Дорчол). Парковочное место. Рядом с Калемегданом. Новостройка.",
+"img": "../T4814G/img/02.jpg",
+"type": "T",
+"pets": false,
+"lat": 44.826385,
+"lon": 20.456472,
+"area": "73",
+"place": "Старый город (Дорчол)",
+"price": 1700,
+"area_n": 73,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": true,
+"lift": true,
+"floor": "5 / 6",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Парковочное место",
+"Рядом с Калемегданом",
+"Новостройка"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2026,
+"photos": [
+"T4814G/img/thumb/02.jpg",
+"T4814G/img/thumb/03.jpg",
+"T4814G/img/thumb/04.jpg",
+"T4814G/img/thumb/09.jpg"
+],
+"added": null,
+"emoji": "🏙",
 "src": "data.json"
 }
 ]
