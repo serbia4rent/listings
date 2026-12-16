@@ -1963,6 +1963,46 @@
 "src": "data.json"
 },
 {
+"id": "S4813P",
+"url": "../S4813P/",
+"title": "🏙️ Палилула (Карабурма, ТЦ Big Fashion). Можно с питомцами. Рядом с парком",
+"img": "../S4813P/img/02.jpg",
+"type": "S",
+"pets": true,
+"lat": 44.814915,
+"lon": 20.511781,
+"area": "28",
+"place": "Палилула (Карабурма, ТЦ Big Fashion)",
+"price": 400,
+"area_n": 28,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": null,
+"floor": "3 / 6",
+"district": "Палилула",
+"micro": "Карабурма, ТЦ Big Fashion",
+"features": [
+"Можно с питомцами",
+"Рядом с парком"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S4813P/img/thumb/02.jpg",
+"S4813P/img/thumb/03.jpg",
+"S4813P/img/thumb/04.jpg",
+"S4813P/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
 "id": "T1348G",
 "url": "../T1348G/",
 "title": "🏙️ Савски Венац (Лондон). Паркинг. Рабочее место. Полное оснащение.",
