@@ -1438,8 +1438,49 @@
 "E4815/img/thumb/06.jpg",
 "E4815/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-16",
 "emoji": "🏛️",
+"src": "data.json"
+},
+{
+"id": "E4816G",
+"url": "../E4816G/",
+"title": "🏢 Звездара (Цветкова пияца, Учительско населье). Паркинг. Новостройка. Полное оснащение.",
+"img": "../E4816G/img/04.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.791808,
+"lon": 20.505008,
+"area": "48",
+"place": "Звездара (Цветкова пияца, Учительско населье)",
+"price": 1000,
+"area_n": 48,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "6 / 8",
+"district": "Звездара",
+"micro": "Цветкова пияца, Учительско населье",
+"features": [
+"Паркинг",
+"Новостройка",
+"Полное оснащение"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": 2024,
+"photos": [
+"E4816G/img/thumb/04.jpg",
+"E4816G/img/thumb/05.jpg",
+"E4816G/img/thumb/07.jpg",
+"E4816G/img/thumb/09.jpg"
+],
+"added": null,
+"emoji": "🏢",
 "src": "data.json"
 },
 {
