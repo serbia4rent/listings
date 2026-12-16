@@ -1479,7 +1479,7 @@
 "E4816G/img/thumb/07.jpg",
 "E4816G/img/thumb/09.jpg"
 ],
-"added": null,
+"added": "2026-12-16",
 "emoji": "🏢",
 "src": "data.json"
 },
@@ -1721,6 +1721,47 @@
 ],
 "added": "2026-12-11",
 "emoji": "🏙",
+"src": "data.json"
+},
+{
+"id": "F4817",
+"url": "../F4817/",
+"title": "🏡 Вождовац (Автокоманда). Двор. Две террасы. Три спальни.",
+"img": "../F4817/img/04.jpg",
+"type": "F",
+"pets": false,
+"lat": 44.782731,
+"lon": 20.470782,
+"area": "70",
+"place": "Вождовац (Автокоманда)",
+"price": 600,
+"area_n": 70,
+"rooms": "F",
+"rooms_label": "3,5+ комнаты",
+"parking": false,
+"lift": true,
+"floor": "3 / 7",
+"district": "Вождовац",
+"micro": "Автокоманда",
+"features": [
+"Двор",
+"Две террасы",
+"Три спальни"
+],
+"move_in": "с 25 декабря 2026",
+"move_now": false,
+"move_date": "2026-12-25",
+"min_term": "1 год",
+"new_build": false,
+"year": 1968,
+"photos": [
+"F4817/img/thumb/04.jpg",
+"F4817/img/thumb/02.jpg",
+"F4817/img/thumb/05.jpg",
+"F4817/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🏡",
 "src": "data.json"
 },
 {
