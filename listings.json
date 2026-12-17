@@ -1604,24 +1604,26 @@
 {
 "id": "E4824",
 "url": "../E4824/",
-"title": "🏙️ Палилула (Богословия)",
-"img": "../E4824/img/09.jpg",
+"title": "🧺 Палилула (Богословия). Полное оснащение",
+"img": "../E4824/img/10.jpg",
 "type": "E",
 "pets": false,
 "lat": 44.814998,
 "lon": 20.496959,
-"area": "52",
+"area": "47",
 "place": "Палилула (Богословия)",
 "price": 600,
-"area_n": 52,
+"area_n": 47,
 "rooms": "E",
 "rooms_label": "полуторная",
 "parking": false,
 "lift": null,
-"floor": "5 / 6",
+"floor": "1 / 4",
 "district": "Палилула",
 "micro": "Богословия",
-"features": [],
+"features": [
+"Полное оснащение"
+],
 "move_in": "сразу",
 "move_now": true,
 "move_date": null,
@@ -1629,13 +1631,13 @@
 "new_build": false,
 "year": null,
 "photos": [
-"E4824/img/thumb/09.jpg",
 "E4824/img/thumb/10.jpg",
+"E4824/img/thumb/13.jpg",
 "E4824/img/thumb/12.jpg",
-"E4824/img/thumb/13.jpg"
+"E4824/img/thumb/18.jpg"
 ],
 "added": "2026-12-17",
-"emoji": "🏙️",
+"emoji": "🧺",
 "src": "data.json"
 },
 {
