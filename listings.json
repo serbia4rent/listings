@@ -469,6 +469,47 @@
 "src": "data.json"
 },
 {
+"id": "D4821G",
+"url": "../D4821G/",
+"title": "🏛️ Старый город (Дорчол). Парковочное место. Рядом с набережной. Рабочее место.",
+"img": "../D4821G/img/01.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.826781,
+"lon": 20.458924,
+"area": "50",
+"place": "Старый город (Дорчол)",
+"price": null,
+"area_n": 50,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": true,
+"lift": null,
+"floor": "2 / 7",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Парковочное место",
+"Рядом с набережной",
+"Рабочее место"
+],
+"move_in": "с 1 января",
+"move_now": false,
+"move_date": "2027-01-01",
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4821G/img/thumb/01.jpg",
+"D4821G/img/thumb/03.jpg",
+"D4821G/img/thumb/04.jpg",
+"D4821G/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏛️",
+"src": "data.json"
+},
+{
 "id": "E4741",
 "url": "../E4741/",
 "title": "🏙️ Новый Белград (Блок 62)",
