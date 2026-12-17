@@ -510,6 +510,45 @@
 "src": "data.json"
 },
 {
+"id": "D4823",
+"url": "../D4823/",
+"title": "🌳 Палилула (Профессорская колония). Рядом с парком Ташмайдан",
+"img": "../D4823/img/02.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.813802,
+"lon": 20.479145,
+"area": "52",
+"place": "Палилула (Профессорская колония)",
+"price": null,
+"area_n": 52,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": false,
+"floor": "6 / 6",
+"district": "Палилула",
+"micro": "Профессорская колония",
+"features": [
+"Рядом с парком Ташмайдан"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4823/img/thumb/02.jpg",
+"D4823/img/thumb/06.jpg",
+"D4823/img/thumb/08.jpg",
+"D4823/img/thumb/03.jpg"
+],
+"added": null,
+"emoji": "🌳",
+"src": "data.json"
+},
+{
 "id": "E4741",
 "url": "../E4741/",
 "title": "🏙️ Новый Белград (Блок 62)",
@@ -2237,7 +2276,7 @@
 "S4822/img/thumb/04.jpg",
 "S4822/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-17",
 "emoji": "🏙️",
 "src": "data.json"
 },
