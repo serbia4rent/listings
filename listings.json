@@ -390,6 +390,45 @@
 "src": "data.json"
 },
 {
+"id": "D4819",
+"url": "../D4819/",
+"title": "🌳 Звездара (Звездарский парк). Рядом с парком.",
+"img": "../D4819/img/07.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.809007,
+"lon": 20.497605,
+"area": "56",
+"place": "Звездара (Звездарский парк)",
+"price": 600,
+"area_n": 56,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": null,
+"floor": "1",
+"district": "Звездара",
+"micro": "Звездарский парк",
+"features": [
+"Рядом с парком"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4819/img/thumb/07.jpg",
+"D4819/img/thumb/02.jpg",
+"D4819/img/thumb/04.jpg",
+"D4819/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🌳",
+"src": "data.json"
+},
+{
 "id": "E4741",
 "url": "../E4741/",
 "title": "🏙️ Новый Белград (Блок 62)",
