@@ -505,7 +505,7 @@
 "D4821G/img/thumb/04.jpg",
 "D4821G/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-17",
 "emoji": "🏛️",
 "src": "data.json"
 },
@@ -2201,6 +2201,43 @@
 "S4813P/img/thumb/05.jpg"
 ],
 "added": "2026-12-16",
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "S4822",
+"url": "../S4822/",
+"title": "🏙️ Вождовац (Воеводы степе).",
+"img": "../S4822/img/03.jpg",
+"type": "S",
+"pets": false,
+"lat": 44.772199,
+"lon": 20.478471,
+"area": "44",
+"place": "Вождовац (Воеводы степе)",
+"price": 570,
+"area_n": 44,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": true,
+"floor": "8 / 12",
+"district": "Вождовац",
+"micro": "Воеводы степе",
+"features": [],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 1999,
+"photos": [
+"S4822/img/thumb/03.jpg",
+"S4822/img/thumb/02.jpg",
+"S4822/img/thumb/04.jpg",
+"S4822/img/thumb/05.jpg"
+],
+"added": null,
 "emoji": "🏙️",
 "src": "data.json"
 },
