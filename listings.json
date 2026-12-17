@@ -440,7 +440,7 @@
 "area": "",
 "place": "Вождовац (Лекино брдо)",
 "price": 700,
-"area_n": null,
+"area_n": 50,
 "rooms": "D",
 "rooms_label": "двухкомнатная",
 "parking": true,
@@ -464,7 +464,7 @@
 "D4820G/img/thumb/05.jpg",
 "D4820G/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-17",
 "emoji": "🅿️",
 "src": "data.json"
 },
