@@ -424,8 +424,48 @@
 "D4819/img/thumb/04.jpg",
 "D4819/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-17",
 "emoji": "🌳",
+"src": "data.json"
+},
+{
+"id": "D4820G",
+"url": "../D4820G/",
+"title": "🅿️ Вождовац (Лекино брдо). Парковочное место. Рядом с парком Шумице",
+"img": "../D4820G/img/02.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.788936,
+"lon": 20.48467,
+"area": "",
+"place": "Вождовац (Лекино брдо)",
+"price": 700,
+"area_n": null,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": true,
+"lift": false,
+"floor": "4 / 5",
+"district": "Вождовац",
+"micro": "Лекино брдо",
+"features": [
+"Парковочное место",
+"Рядом с парком Шумице"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"D4820G/img/thumb/02.jpg",
+"D4820G/img/thumb/04.jpg",
+"D4820G/img/thumb/05.jpg",
+"D4820G/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🅿️",
 "src": "data.json"
 },
 {
