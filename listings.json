@@ -1678,7 +1678,7 @@
 "E4826P/img/thumb/06.jpg",
 "E4826P/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-17",
 "emoji": "🏡",
 "src": "data.json"
 },
@@ -2395,6 +2395,46 @@
 "S4822/img/thumb/05.jpg"
 ],
 "added": "2026-12-17",
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "S4827",
+"url": "../S4827/",
+"title": "🏙️ Старый город (Дорчол). Большая терраса. Рядом с набережной и Калемегданом.",
+"img": "../S4827/img/04.jpg",
+"type": "S",
+"pets": false,
+"lat": 44.824831,
+"lon": 20.460307,
+"area": "25",
+"place": "Старый город (Дорчол)",
+"price": 420,
+"area_n": 25,
+"rooms": "S",
+"rooms_label": "студия",
+"parking": false,
+"lift": null,
+"floor": "8 / 10",
+"district": "Старый город",
+"micro": "Дорчол",
+"features": [
+"Большая терраса",
+"Рядом с набережной и Калемегданом"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"S4827/img/thumb/04.jpg",
+"S4827/img/thumb/02.jpg",
+"S4827/img/thumb/05.jpg",
+"S4827/img/thumb/06.jpg"
+],
+"added": null,
 "emoji": "🏙️",
 "src": "data.json"
 },
