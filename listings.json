@@ -1636,7 +1636,7 @@
 "E4824/img/thumb/05.jpg",
 "E4824/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-17",
 "emoji": "🏙️",
 "src": "data.json"
 },
@@ -2001,6 +2001,45 @@
 ],
 "added": "2026-12-16",
 "emoji": "🏡",
+"src": "data.json"
+},
+{
+"id": "O4825P",
+"url": "../O4825P/",
+"title": "🐾 Звездара (Джерам, Вуков споменик). Пет-френдли",
+"img": "../O4825P/img/02.jpg",
+"type": "O",
+"pets": true,
+"lat": 44.803053,
+"lon": 20.485137,
+"area": "42",
+"place": "Звездара (Джерам, Вуков споменик)",
+"price": null,
+"area_n": 42,
+"rooms": "O",
+"rooms_label": "однокомнатная",
+"parking": false,
+"lift": null,
+"floor": "1 / 5",
+"district": "Звездара",
+"micro": "Джерам, Вуков споменик",
+"features": [
+"Пет-френдли"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"O4825P/img/thumb/02.jpg",
+"O4825P/img/thumb/04.jpg",
+"O4825P/img/thumb/05.jpg",
+"O4825P/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🐾",
 "src": "data.json"
 },
 {
