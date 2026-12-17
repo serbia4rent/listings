@@ -1642,6 +1642,47 @@
 "src": "data.json"
 },
 {
+"id": "E4826P",
+"url": "../E4826P/",
+"title": "🏡 Врачар (Лекино брдо). Можно с питомцами. Двор. Рядом с парком",
+"img": "../E4826P/img/02.jpg",
+"type": "E",
+"pets": true,
+"lat": 44.79335,
+"lon": 20.48829,
+"area": "32",
+"place": "Врачар (Лекино брдо)",
+"price": null,
+"area_n": 32,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": null,
+"floor": "1-й",
+"district": "Врачар",
+"micro": "Лекино брдо",
+"features": [
+"Можно с питомцами",
+"Двор",
+"Рядом с парком"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4826P/img/thumb/02.jpg",
+"E4826P/img/thumb/04.jpg",
+"E4826P/img/thumb/06.jpg",
+"E4826P/img/thumb/07.jpg"
+],
+"added": null,
+"emoji": "🏡",
+"src": "data.json"
+},
+{
 "id": "E714",
 "url": "../E714/",
 "title": "🏰 Старый город (Дорчол). Рядом с Калемегданом",
