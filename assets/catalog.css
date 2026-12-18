@@ -39,8 +39,10 @@ img{display:block}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);min-width:0}
 .brand img{width:40px;height:40px;border-radius:11px;flex:none}
 .brand b{display:block;font:800 16px/1.15 var(--fh);letter-spacing:.2px}
-.brand small{display:block;font-size:12.5px;color:var(--muted);line-height:1.3;white-space:nowrap}
-.top-acts{display:flex;gap:8px;align-items:center}
+.brand small{display:block;font-size:12.5px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand>span{min-width:0}
+.top-acts{display:flex;gap:8px;align-items:center;flex:none}
+.top-acts .lng{min-height:38px;display:inline-flex;align-items:center}
 .top-acts .btn-accent{border-radius:999px;min-height:38px;padding:0 16px}
 
 /* ---------- вступление ---------- */

@@ -1,0 +1,1182 @@
+{
+"C4771I": {
+"district": "Čukarica",
+"features": [
+"Dva odvojena ulaza"
+],
+"floor": "1 / 5",
+"micro": "Čukarička Padina",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Čukarica (Čukarička Padina)",
+"rooms_label": "stan",
+"title": "🏢 Čukarica (Čukarička Padina). Dva odvojena ulaza"
+},
+"D4749P": {
+"district": "Stari grad",
+"features": [
+"Pet-friendly"
+],
+"floor": "1 / 5",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "dvosoban",
+"title": "🏛️ Stari grad (Dorćol). Pet-friendly"
+},
+"D4752": {
+"district": "Stari grad",
+"floor": "1 / 4",
+"micro": "Botanička bašta",
+"min_term": "1 godina",
+"place": "Stari grad (Botanička bašta)",
+"rooms_label": "dvosoban",
+"title": "🌳 Stari grad (Botanička bašta)"
+},
+"D4755": {
+"district": "Stari grad",
+"features": [
+"Blizu keja na Dunavu",
+"Potpuna opremljenost"
+],
+"floor": "2 / 3",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "dvosoban",
+"title": "🏛️ Stari grad (Dorćol). Blizu keja na Dunavu. Potpuna opremljenost."
+},
+"D4781": {
+"district": "Zvezdara",
+"features": [
+"Blizu parka"
+],
+"floor": "2 / 4",
+"micro": "Đeram",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Zvezdara (Đeram)",
+"rooms_label": "dvosoban",
+"title": "🌳 Zvezdara (Đeram). Blizu parka"
+},
+"D4782": {
+"district": "Zemun",
+"features": [
+"Radno mesto"
+],
+"floor": "1 / 2",
+"micro": "Gardoš",
+"min_term": "1 godina",
+"move_in": "od 18. decembra",
+"place": "Zemun (Gardoš)",
+"rooms_label": "dvosoban",
+"title": "🏡 Zemun (Gardoš). Radno mesto"
+},
+"D4798": {
+"district": "Palilula",
+"features": [
+"Blizu Skadarlije",
+"Renoviran"
+],
+"floor": "1 / 4",
+"micro": "Botanička bašta",
+"min_term": "1 godina",
+"place": "Palilula (Botanička bašta)",
+"rooms_label": "dvosoban",
+"title": "🏛 Palilula (Botanička bašta). Blizu Skadarlije. Renoviran"
+},
+"D4799": {
+"district": "Stari grad",
+"features": [
+"Blizu Trg.",
+"Republike"
+],
+"floor": "6 / 7",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "dvosoban",
+"title": "🏛️ Stari grad (Dorćol). Blizu Trga Republike"
+},
+"D4805": {
+"district": "Stari grad",
+"features": [
+"Blizu Kalemegdana"
+],
+"floor": "8 / 9",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "dvosoban",
+"title": "🏛️ Stari grad (Dorćol). Blizu Kalemegdana"
+},
+"D4808": {
+"district": "Novi Beograd",
+"floor": "6 / 11",
+"micro": "Blok 2",
+"min_term": "1 godina",
+"place": "Novi Beograd (Blok 2)",
+"rooms_label": "dvosoban",
+"title": "🏙️ Novi Beograd (Blok 2)."
+},
+"D4809": {
+"district": "Novi Beograd",
+"features": [
+"Blizu keja",
+"Potpuna opremljenost"
+],
+"floor": "2 / 8",
+"micro": "Blok 9B",
+"min_term": "1 godina",
+"place": "Novi Beograd (Blok 9B)",
+"rooms_label": "dvosoban",
+"title": "🌊 Novi Beograd (Blok 9B). Blizu keja. Potpuno opremljeno"
+},
+"D4819": {
+"district": "Zvezdara",
+"features": [
+"Blizu parka"
+],
+"floor": "1",
+"micro": "Zvezdarska šuma",
+"min_term": "1 godina",
+"place": "Zvezdara (Zvezdarska šuma)",
+"rooms_label": "dvosoban",
+"title": "🌳 Zvezdara (Zvezdarska šuma). U blizini parka."
+},
+"D4820G": {
+"district": "Voždovac",
+"features": [
+"Parking mesto",
+"Blizu parka Šumice"
+],
+"floor": "4 / 5",
+"micro": "Lekino brdo",
+"min_term": "1 godina",
+"place": "Voždovac (Lekino brdo)",
+"rooms_label": "dvosoban",
+"title": "🅿️ Voždovac (Lekino brdo). Parking mesto. Blizu parka Šumice"
+},
+"D4821G": {
+"district": "Stari grad",
+"features": [
+"Parking mesto",
+"Blizu keja",
+"Radno mesto"
+],
+"floor": "2 / 7",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "od 1. januara",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "dvosoban",
+"title": "🏛️ Stari grad (Dorćol). Parking mesto. Blizu keja. Radni prostor."
+},
+"D4823": {
+"district": "Palilula",
+"floor": "6 / 6",
+"micro": "Profesorska kolonija, Botanička bašta",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Palilula (Profesorska kolonija, Botanička bašta)",
+"rooms_label": "dvosoban",
+"title": "🌳 Palilula (Profesorska kolonija, Botanička bašta)"
+},
+"E4741": {
+"district": "Novi Beograd",
+"floor": "15 / 18",
+"micro": "Blok 62",
+"min_term": "1 godina",
+"place": "Novi Beograd (Blok 62)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙️ Novi Beograd (Blok 62)"
+},
+"E4744": {
+"district": "Voždovac",
+"floor": "6",
+"micro": "Vojvode Stepe",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Voždovac (Vojvode Stepe)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏠 Voždovac (Vojvode Stepe)"
+},
+"E4746G": {
+"district": "Palilula",
+"features": [
+"Parking",
+"Novogradnja"
+],
+"floor": "7 / 7",
+"micro": "Višnjička banja, stambeni kompleks Sunny Ville",
+"min_term": "1 godina",
+"move_in": "dostupan",
+"place": "Palilula (Višnjička banja, stambeni kompleks Sunny Ville)",
+"rooms_label": "jednoiposoban stan",
+"title": "🌇 Palilula (Višnjička banja, stambeni kompleks Sunny Ville). Parking. Novogradnja"
+},
+"E4747": {
+"district": "Voždovac",
+"features": [
+"Blizu Voždovačke crkve"
+],
+"floor": "3 / 3",
+"micro": "Vojvode Stepe",
+"min_term": "1 godina",
+"move_in": "5. januar",
+"place": "Voždovac (Vojvode Stepe)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏠 Voždovac (Vojvode Stepe). Blizu Voždovačke crkve"
+},
+"E4749G": {
+"district": "Zvezdara",
+"features": [
+"Parking"
+],
+"floor": "4 / 6",
+"micro": "Crveni krst",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Zvezdara (Crveni krst)",
+"rooms_label": "jednoiposoban stan",
+"title": "🌆 Zvezdara (Crveni krst). Parking"
+},
+"E4753": {
+"district": "Palilula",
+"features": [
+"Blizu parka Tašmajdan"
+],
+"floor": "1 / 6",
+"micro": "Hadžipopovac",
+"min_term": "1 godina",
+"place": "Palilula (Hadžipopovac)",
+"rooms_label": "jednoiposoban stan",
+"title": "🌳 Palilula (Hadžipopovac). Blizu parka Tašmajdan"
+},
+"E4754": {
+"district": "Zemun",
+"features": [
+"Novogradnja",
+"Potpuna opremljenost"
+],
+"floor": "3 / 4",
+"micro": "Gardoš",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Zemun (Gardoš)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙️ Zemun (Gardoš). Novogradnja. Potpuno opremljeno"
+},
+"E4757": {
+"district": "Vračar",
+"floor": "2 / 3",
+"micro": "Tašmajdan, Slavija",
+"min_term": "1 godina",
+"place": "Vračar (Tašmajdan, Slavija)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏛️ Vračar (Tašmajdan, Slavija)"
+},
+"E4758": {
+"district": "Stari grad",
+"floor": "3 / 6",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "od 01.01.2027.",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏛️ Stari grad (Dorćol)"
+},
+"E4759": {
+"district": "Zemun",
+"floor": "5 / 8",
+"micro": "Naselje Zemunske kapije",
+"min_term": "1 godina",
+"place": "Zemun (naselje Zemunske kapije)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏠 Zemun (naselje Zemunske kapije)"
+},
+"E4760G": {
+"district": "Novi Beograd",
+"features": [
+"Parking",
+"Blizu TC Delta City"
+],
+"floor": "9 / 11",
+"micro": "Stambeni kompleks Belville",
+"min_term": "1 godina",
+"place": "Novi Beograd (stambeni kompleks Belville)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙️ Novi Beograd (stambeni kompleks Belville). Parking. Blizu TC Delta City"
+},
+"E4762G": {
+"district": "Voždovac",
+"features": [
+"Parking",
+"Blizu parka Šumice",
+"Novogradnja"
+],
+"floor": "4 / 4",
+"micro": "Dušanovac",
+"min_term": "1 godina",
+"place": "Voždovac (Dušanovac)",
+"rooms_label": "jednoiposoban stan",
+"title": "🌳 Voždovac (Dušanovac). Parking. Blizu parka Šumice. Novogradnja"
+},
+"E4764": {
+"district": "Stari grad",
+"features": [
+"Blizu Kalemegdana",
+"Novogradnja",
+"Potpuna opremljenost"
+],
+"floor": "3 / 7",
+"micro": "Dorćol, K-Distrikt",
+"min_term": "1 godina",
+"move_in": "15. januar 2027.",
+"place": "Stari grad (Dorćol, K-Distrikt)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏰 Stari grad (Dorćol, K-Distrikt). Blizu Kalemegdana. Novogradnja. Potpuno opremljen"
+},
+"E4766G": {
+"district": "Stari grad",
+"features": [
+"Parking"
+],
+"floor": "2 / 6",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "od 15. januara 2027.",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏛️ Stari grad (Dorćol). Parking"
+},
+"E4767": {
+"district": "Stari grad",
+"floor": "2 / 6",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "od 1. januara 2027.",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏛️ Stari grad (Dorćol)"
+},
+"E4769G": {
+"district": "Vračar",
+"features": [
+"Parking"
+],
+"floor": "6 / 6",
+"micro": "Crveni krst",
+"min_term": "1 godina",
+"move_in": "od 1. januara 2027.",
+"place": "Vračar (Crveni krst)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙️ Vračar (Crveni krst). Parking."
+},
+"E4770P": {
+"district": "Zvezdara",
+"features": [
+"Pet-friendly",
+"Potpuna opremljenost"
+],
+"floor": "1 / 4",
+"micro": "Crveni Krst, Lion",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Zvezdara (Crveni Krst, Lion)",
+"rooms_label": "jednoiposoban stan",
+"title": "🐾 Zvezdara (Crveni Krst, Lion). Pet-friendly. Potpuno opremljen"
+},
+"E4773": {
+"district": "Zvezdara",
+"features": [
+"Novogradnja"
+],
+"floor": "3 / 6",
+"micro": "Aviv park, stambeni kompleks „Alfa siti”",
+"min_term": "1 godina",
+"place": "Zvezdara (Aviv park, stambeni kompleks „Alfa siti”)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏢 Zvezdara (Aviv park, stambeni kompleks „Alfa siti”). Novogradnja"
+},
+"E4776PG": {
+"district": "Zemun",
+"features": [
+"Pet-friendly",
+"Parking mesto"
+],
+"micro": "Gornji grad",
+"min_term": "1 godina",
+"move_in": "01.01.2027",
+"place": "Zemun (Gornji grad)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏡 Zemun (Gornji grad). Pet-friendly. Parking mesto"
+},
+"E4778": {
+"district": "Savski venac",
+"features": [
+"Novogradnja"
+],
+"floor": "3 / 3",
+"micro": "Autokomanda",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Savski venac (Autokomanda)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏠 Savski venac (Autokomanda). Novogradnja"
+},
+"E4786": {
+"district": "Vračar",
+"features": [
+"Novogradnja"
+],
+"floor": "3 / 5",
+"micro": "Crveni krst",
+"min_term": "1 godina",
+"move_in": "od 1. januara 2027.",
+"place": "Vračar (Crveni krst)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏢 Vračar (Crveni krst). Novogradnja"
+},
+"E4789G": {
+"district": "Zvezdara",
+"features": [
+"Parking mesto"
+],
+"floor": "2 / 6",
+"micro": "Zeleno brdo",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Zvezdara (Zeleno brdo)",
+"rooms_label": "jednoiposoban stan",
+"title": "🌿 Zvezdara (Zeleno brdo). Parking mesto"
+},
+"E4792": {
+"district": "Voždovac",
+"floor": "5 / 9",
+"micro": "Stambeni kompleks Vođove kapije",
+"min_term": "1 godina",
+"place": "Voždovac (SC Voždove kapije)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙️ Voždovac (kompleks Voždove kapije)."
+},
+"E4793G": {
+"district": "Zvezdara",
+"features": [
+"Parking mesto",
+"Novogradnja"
+],
+"floor": "5 / 5",
+"micro": "Konjarnik",
+"min_term": "minimum 6 meseci",
+"move_in": "odmah",
+"place": "Zvezdara (Konjarnik)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏠 Zvezdara (Konjarnik). Parking mesto. Novogradnja."
+},
+"E4794": {
+"district": "Čukarica",
+"floor": "5 / 4",
+"micro": "Banovo Brdo",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Čukarica (Banovo Brdo)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏡 Čukarica (Banovo Brdo)."
+},
+"E4795": {
+"district": "Zvezdara",
+"features": [
+"Garderoba"
+],
+"floor": "2 / 5",
+"micro": "Vukov spomenik, Đeram",
+"min_term": "1 godina",
+"move_in": "od 4. januara 2027.",
+"place": "Zvezdara (Vukov spomenik, Đeram)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏠 Zvezdara (Vukov spomenik, Đeram). Garderoba"
+},
+"E4796": {
+"district": "Vračar",
+"floor": "3",
+"micro": "Crveni krst",
+"min_term": "1 godina",
+"move_in": "od 17. decembra",
+"place": "Vračar (Crveni krst)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏡 Vračar (Crveni Krst)"
+},
+"E4800G": {
+"district": "Stari grad",
+"features": [
+"Parking",
+"Terasa",
+"Novogradnja"
+],
+"floor": "2 / 8",
+"micro": "Novi Dorćol",
+"min_term": "6 meseci",
+"move_in": "od 20. decembra 2026.",
+"place": "Stari grad (Novi Dorćol)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙️ Stari grad (Novi Dorćol). Parking. Terasa. Novogradnja"
+},
+"E4801": {
+"district": "Zvezdara",
+"features": [
+"Novogradnja"
+],
+"floor": "6 / 6",
+"micro": "Crveni krst, Lion",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Zvezdara (Crveni krst, Lion)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏠 Zvezdara (Crveni krst, Lion). Novogradnja"
+},
+"E4806PG": {
+"district": "Savski venac",
+"features": [
+"Pet-friendly",
+"Parking",
+"Novogradnja"
+],
+"floor": "1 / 5",
+"micro": "Dedinje",
+"min_term": "1 godina",
+"move_in": "od 1. januara 2027.",
+"place": "Savski venac (Dedinje)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏢 Savski venac (Dedinje). Pet-friendly. Parking. Novogradnja."
+},
+"E4807P": {
+"district": "Vračar",
+"features": [
+"Pet-friendly"
+],
+"floor": "2 / 7",
+"micro": "Crveni krst",
+"min_term": "1 godina",
+"move_in": "od 15. decembra 2026.",
+"place": "Vračar (Crveni krst)",
+"rooms_label": "jednoiposoban stan",
+"title": "🐾 Vračar (Crveni krst). Pet-friendly"
+},
+"E4810": {
+"district": "Novi Beograd",
+"features": [
+"Novogradnja",
+"Velika terasa"
+],
+"floor": "6 / 9",
+"micro": "Kompleks Soul 64, Airport City",
+"min_term": "1 godina",
+"place": "Novi Beograd (kompleks Soul 64, Airport City)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙️ Novi Beograd (kompleks Soul 64, Airport City). Novogradnja. Velika terasa"
+},
+"E4811": {
+"district": "Čukarica",
+"features": [
+"Novogradnja",
+"Potpuna opremljenost"
+],
+"floor": "3 / 3",
+"micro": "Banovo brdo",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Čukarica (Banovo brdo)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏢 Čukarica (Banovo brdo). Novogradnja. Kompletna oprema."
+},
+"E4812P": {
+"district": "Čukarica",
+"features": [
+"Dozvoljeno je sa psom"
+],
+"floor": "4 / 6",
+"micro": "Filmski Grad",
+"min_term": "1 godina",
+"move_in": "od 1. januara 2027.",
+"place": "Čukarica (Filmski Grad)",
+"rooms_label": "jednoiposoban stan",
+"title": "🐾 Čukarica (Filmski Grad). Dozvoljeno je sa psom."
+},
+"E4815": {
+"district": "Stari grad",
+"features": [
+"Republike)"
+],
+"floor": "3 / 4",
+"micro": "Dorćol, Trg Republike",
+"min_term": "1 godina",
+"place": "Stari grad (Dorćol, Trg Republike)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏛️ Stari grad (Dorćol, Trg Republike)"
+},
+"E4816G": {
+"district": "Zvezdara",
+"features": [
+"Parking",
+"Novogradnja",
+"Potpuna opremljenost"
+],
+"floor": "6 / 8",
+"micro": "Cvetkova pijaca, Učiteljsko naselje",
+"min_term": "1 godina",
+"place": "Zvezdara (Cvetkova pijaca, Učiteljsko naselje)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏢 Zvezdara (Cvetkova pijaca, Učiteljsko naselje). Parking. Novogradnja. Kompletno opremljen."
+},
+"E4824": {
+"district": "Palilula",
+"features": [
+"Radno mesto",
+"Potpuna opremljenost"
+],
+"floor": "1 / 4",
+"micro": "Bogoslovija",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Palilula (Bogoslovija)",
+"rooms_label": "jednoiposoban stan",
+"title": "🧺 Palilula (Bogoslovija). Radno mesto. Potpuno opremljen"
+},
+"E4826P": {
+"district": "Vračar",
+"features": [
+"Pet friendly",
+"Dvorište",
+"Blizu parka"
+],
+"floor": "1.",
+"micro": "Lekino brdo",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Vračar (Lekino brdo)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏡 Vračar (Lekino brdo). Pet friendly. Dvorište. Blizu parka"
+},
+"E714": {
+"district": "Stari grad",
+"features": [
+"Blizu Kalemegdana"
+],
+"floor": "2 / 5",
+"micro": "Dorćol",
+"min_term": "6 meseci",
+"move_in": "od 20. decembra",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏰 Stari grad (Dorćol). Blizu Kalemegdana"
+},
+"E744": {
+"district": "Zvezdara",
+"floor": "3 / 7",
+"micro": "Bulbulder, Vukov spomenik",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Zvezdara (Bulbulder, Vukov spomenik)",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙️ Zvezdara (Bulbulder, Vukov spomenik)"
+},
+"F4768G": {
+"district": "Čukarica",
+"features": [
+"Parking",
+"Dva balkona",
+"3 spavaće sobe"
+],
+"floor": "2",
+"micro": "Banovo brdo",
+"min_term": "1 godina",
+"place": "Čukarica (Banovo brdo)",
+"rooms_label": "3,5+ sobe",
+"title": "🏡 Čukarica (Banovo brdo). Parking. Dva balkona. 3 spavaće sobe"
+},
+"F4774P": {
+"district": "Čukarica",
+"features": [
+"Pet-friendly",
+"Potpuna opremljenost",
+"3 spavaće sobe"
+],
+"floor": "4 / 8",
+"micro": "Čukarička padina",
+"min_term": "6 meseci",
+"move_in": "odmah",
+"place": "Čukarica (Čukarička padina)",
+"rooms_label": "3,5+ sobe",
+"title": "🏡 Čukarica (Čukarička padina). Pet-friendly. Potpuno opremljen. 3 spavaće sobe"
+},
+"F4779PG": {
+"district": "Palilula",
+"features": [
+"Pet-friendly",
+"Parking mesto",
+"Blizu Botaničke bašte"
+],
+"floor": "4 / 4",
+"micro": "Profesorska kolonija",
+"min_term": "6 meseci",
+"place": "Palilula (Profesorska kolonija)",
+"rooms_label": "3,5+ sobe",
+"title": "🌳 Palilula (Profesorska kolonija). Pet-friendly. Parking mesto. Blizu Botaničke bašte"
+},
+"F4788": {
+"district": "Savski venac",
+"features": [
+"Renoviran",
+"Kabinet",
+"Dve spavaće sobe"
+],
+"floor": "poslednji",
+"micro": "Zeleni venac",
+"min_term": "1 godina",
+"move_in": "od 15. decembra",
+"place": "Savski venac (Zeleni venac)",
+"rooms_label": "3,5+ sobe",
+"title": "🏙 Savski venac (Zeleni venac). Renoviran. Kabinet. Dve spavaće sobe."
+},
+"F4817": {
+"district": "Voždovac",
+"features": [
+"Dvorište",
+"Dve terase",
+"Tri spavaće sobe"
+],
+"floor": "3 / 7",
+"micro": "Autokomanda",
+"min_term": "1 godina",
+"move_in": "od 25. decembra 2026.",
+"place": "Voždovac (Autokomanda)",
+"rooms_label": "3,5+ sobe",
+"title": "🏡 Voždovac (Autokomanda). Dvorište. Dve terase. Tri spavaće sobe."
+},
+"H4791G": {
+"district": "Voždovac",
+"features": [
+"Parking mesto",
+"Veliko dvorište",
+"Tri spavaće sobe"
+],
+"micro": "Banjica",
+"min_term": "1 godina",
+"place": "Voždovac (Banjica)",
+"rooms_label": "kuća",
+"title": "🏡 Voždovac (Banjica). Parking mesto. Veliko dvorište. Tri spavaće sobe."
+},
+"H4818PG": {
+"district": "Novi Beograd",
+"features": [
+"Pet friendly",
+"Parking",
+"Dvorište"
+],
+"floor": "3 nivoa",
+"micro": "Blok 49",
+"min_term": "1 godina",
+"move_in": "od 1. januara 2027.",
+"place": "Novi Beograd (Blok 49)",
+"rooms_label": "kuća",
+"title": "🏡 Novi Beograd (Blok 49). Pet-friendly. Parking. Dvorište."
+},
+"O4825P": {
+"district": "Zvezdara",
+"features": [
+"Pet-friendly"
+],
+"floor": "1 / 5",
+"micro": "Đeram, Vukov spomenik",
+"min_term": "1 godina",
+"place": "Zvezdara (Đeram, Vukov spomenik)",
+"rooms_label": "jednosoban",
+"title": "🐾 Zvezdara (Đeram, Vukov spomenik). Pet-friendly"
+},
+"S4745P": {
+"district": "Zvezdara",
+"features": [
+"Pet-friendly",
+"Blizu TC „Aviv Park”"
+],
+"floor": "1",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Zvezdara",
+"rooms_label": "garsonjera",
+"title": "🐾 Zvezdara. Pet-friendly. Blizu TC „Aviv Park”"
+},
+"S4751": {
+"district": "Savski venac",
+"features": [
+"Blizu parka Manjež"
+],
+"floor": "1 / 8",
+"micro": "Slavija",
+"min_term": "6 meseci",
+"place": "Savski venac (Slavija)",
+"rooms_label": "garsonjera",
+"title": "🌳 Savski venac (Slavija). Blizu parka Manjež"
+},
+"S4756P": {
+"district": "Savski venac",
+"features": [
+"Pet-friendly",
+"Blizu keja"
+],
+"floor": "1 / 8",
+"micro": "Savamala",
+"min_term": "1 godina",
+"place": "Savski venac (Savamala)",
+"rooms_label": "garsonjera",
+"title": "🏙️ Savski venac (Savamala). Pet-friendly. Blizu keja"
+},
+"S4772P": {
+"district": "Savski venac",
+"features": [
+"Pet-friendly"
+],
+"floor": "4 / 5",
+"micro": "Savamala",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Savski venac (Savamala)",
+"rooms_label": "garsonjera",
+"title": "🏙️ Savski venac (Savamala). Pet-friendly"
+},
+"S4777P": {
+"district": "Vračar",
+"features": [
+"Pet-friendly"
+],
+"floor": "5 / 6",
+"micro": "Kalenić",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Vračar (Kalenić)",
+"rooms_label": "garsonjera",
+"title": "🐾 Vračar (Kalenić). Pet-friendly"
+},
+"S4785P": {
+"district": "Stari grad",
+"features": [
+"Republike)",
+"Pet-friendly",
+"U blizini Terazija"
+],
+"floor": "7 / 9",
+"micro": "Trg Republike",
+"min_term": "1 godina",
+"place": "Stari grad (Trg Republike)",
+"rooms_label": "garsonjera",
+"title": "🏙️ Stari grad (Trg Republike). Pet-friendly. U blizini Terazija"
+},
+"S4797PG": {
+"district": "Voždovac",
+"features": [
+"Pet friendly",
+"Parking",
+"Novogradnja"
+],
+"floor": "1 / 5",
+"micro": "Lekino brdo",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Voždovac (Lekino brdo)",
+"rooms_label": "garsonjera",
+"title": "🏠 Voždovac (Lekino brdo). Pet-friendly. Parking. Novogradnja"
+},
+"S4804": {
+"district": "Stari grad",
+"features": [
+"Radno mesto"
+],
+"floor": "5 / 6",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "od 20. decembra 2026.",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "garsonjera",
+"title": "🏛️ Stari grad (Dorćol). Radno mesto."
+},
+"S4813P": {
+"district": "Palilula",
+"features": [
+"Pet friendly",
+"Blizu parka"
+],
+"floor": "3 / 6",
+"micro": "Karaburma, TC Big Fashion",
+"min_term": "1 godina",
+"place": "Palilula (Karaburma, TC Big Fashion)",
+"rooms_label": "garsonjera",
+"title": "🏙️ Palilula (Karaburma, TC Big Fashion). Pet-friendly. U blizini parka"
+},
+"S4822": {
+"district": "Voždovac",
+"floor": "8 / 12",
+"micro": "Vojvode Stepe",
+"min_term": "1 godina",
+"place": "Voždovac (Vojvode Stepe)",
+"rooms_label": "garsonjera",
+"title": "🏙️ Voždovac (Vojvode Stepe)."
+},
+"S4827": {
+"district": "Stari grad",
+"features": [
+"Velika terasa",
+"Blizu keja i Kalemegdana"
+],
+"floor": "8 / 10",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "garsonjera",
+"title": "🏙️ Stari grad (Dorćol). Velika terasa. Blizu keja i Kalemegdana."
+},
+"T1348G": {
+"district": "Savski venac",
+"features": [
+"Parking",
+"Radno mesto",
+"Potpuna opremljenost"
+],
+"floor": "2 / 10",
+"micro": "London",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Savski venac (London)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏙️ Savski venac (London). Parking. Radni prostor. Potpuno opremljeno."
+},
+"T4570P": {
+"district": "Palilula",
+"features": [
+"Pet-friendly",
+"Radno mesto"
+],
+"floor": "2",
+"micro": "Višnjička banja",
+"min_term": "1 godina",
+"move_in": "od 15. decembra",
+"place": "Palilula (Višnjička banja)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏡 Palilula (Višnjička banja). Pet-friendly. Radno mesto"
+},
+"T4743P": {
+"district": "Stari grad",
+"features": [
+"Pet-friendly",
+"Blizu keja na Dunavu",
+"Dve spavaće sobe"
+],
+"floor": "6 / 7",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "2,5–3 sobe",
+"title": "🌊 Stari grad (Dorćol). Pet-friendly. Blizu obale Dunava. Dve spavaće sobe"
+},
+"T4748": {
+"district": "Novi Beograd",
+"features": [
+"Dve spavaće sobe"
+],
+"floor": "6 / 7",
+"micro": "Blok 22",
+"min_term": "1 godina",
+"move_in": "20.12.2026",
+"place": "Novi Beograd (Blok 22)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏙️ Novi Beograd (Blok 22). Dve spavaće sobe"
+},
+"T4750PG": {
+"district": "Stari grad",
+"features": [
+"Pet-friendly",
+"Parking",
+"Blizu keja na Dunavu"
+],
+"floor": "6 / 7",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏛️ Stari grad (Dorćol). Pet-friendly. Parking. Blizu dunavskog keja"
+},
+"T4761": {
+"district": "Stari grad",
+"features": [
+"Blizu keja na Dunavu",
+"Dve spavaće sobe"
+],
+"floor": "7 / 10",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "2,5–3 sobe",
+"title": "🌊 Stari grad (Dorćol). Blizu keja na Dunavu. Dve spavaće sobe"
+},
+"T4763P": {
+"district": "Stari grad",
+"features": [
+"Pet-friendly",
+"Blizu Kalemegdana",
+"Kabinet"
+],
+"floor": "6 / 6",
+"micro": "Dorćol",
+"min_term": "6 meseci",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏰 Stari grad (Dorćol). Pet-friendly. Blizu Kalemegdana. Kabinet"
+},
+"T4765": {
+"district": "Vračar",
+"features": [
+"Save)",
+"Novogradnja",
+"Dva radna mesta"
+],
+"floor": "5 / 5",
+"micro": "Hram Svetog Save",
+"min_term": "1 godina",
+"place": "Vračar (Hram Svetog Save)",
+"rooms_label": "2,5–3 sobe",
+"title": "⛪ Vračar (Hram Svetog Save). Novogradnja. Dva radna mesta"
+},
+"T4775G": {
+"district": "Savski venac",
+"features": [
+"Parking mesto",
+"Dve spavaće sobe"
+],
+"floor": "2",
+"micro": "Senjak",
+"min_term": "1 godina",
+"place": "Savski venac (Senjak)",
+"rooms_label": "2,5–3 sobe",
+"title": "🌳 Savski venac (Senjak). Parking mesto. Dve spavaće sobe"
+},
+"T4780": {
+"district": "Vračar",
+"features": [
+"Novogradnja",
+"Kabinet"
+],
+"floor": "6 / 6",
+"micro": "Južni bulevar",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Vračar (Južni bulevar)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏙️ Vračar (Južni bulevar). Novogradnja. Radna soba"
+},
+"T4783PG": {
+"district": "Novi Beograd",
+"features": [
+"Pet-friendly",
+"Parking",
+"Novogradnja"
+],
+"floor": "9 / 10",
+"micro": "Blok 64, kompleks Airport Garden",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Novi Beograd (Blok 64, kompleks Airport Garden)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏙️ Novi Beograd (Blok 64, kompleks Airport Garden). Pet-friendly. Parking. Novogradnja"
+},
+"T4784P": {
+"district": "Vračar",
+"features": [
+"Pet-friendly",
+"Kabinet",
+"Dve spavaće sobe"
+],
+"floor": "5 / 16",
+"micro": "Crveni krst",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Vračar (Crveni krst)",
+"rooms_label": "2,5–3 sobe",
+"title": "🐾 Vračar (Crveni krst). Pet-friendly. Radna soba. Dve spavaće sobe"
+},
+"T4787P": {
+"district": "Vračar",
+"features": [
+"Pet-friendly",
+"Blizu parka Tašmajdan",
+"Dve spavaće sobe"
+],
+"floor": "2",
+"micro": "Tašmajdan",
+"min_term": "1 godina",
+"place": "Vračar (Tašmajdan)",
+"rooms_label": "2,5–3 sobe",
+"title": "🌳 Vračar (Tašmajdan). Pet-friendly. Blizu parka Tašmajdan. Dve spavaće sobe"
+},
+"T4790P": {
+"district": "Vračar",
+"features": [
+"Pet friendly",
+"Radno mesto"
+],
+"floor": "8 / 8",
+"micro": "Vukov spomenik, Kalenić",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Vračar (Vukov spomenik, Kalenić)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏙️ Vračar (Vukov spomenik, Kalenić). Pet-friendly. Radno mesto"
+},
+"T4802P": {
+"district": "Stari grad",
+"features": [
+"Kabinet",
+"Dozvoljeno je sa psom"
+],
+"floor": "4 / 6",
+"micro": "London",
+"min_term": "6 meseci",
+"move_in": "odmah",
+"place": "Stari grad (London)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏛️ Stari grad (London). Radna soba. Može sa psom."
+},
+"T4803P": {
+"district": "Stari grad",
+"features": [
+"Republike, Botanička bašta)",
+"Pet-friendly",
+"Blizu Skadarlije",
+"Dve spavaće sobe"
+],
+"floor": "7 / 8",
+"micro": "Trg Republike, Botanička bašta",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Stari grad (Trg Republike, Botanička bašta)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏛️ Stari grad (Trg Republike, Botanička bašta). Pet-friendly. Blizu Skadarlije. Dve spavaće sobe"
+},
+"T4814G": {
+"district": "Stari grad",
+"features": [
+"Parking mesto",
+"Blizu Kalemegdana",
+"Novogradnja"
+],
+"floor": "5 / 6",
+"micro": "Dorćol",
+"min_term": "1 godina",
+"place": "Stari grad (Dorćol)",
+"rooms_label": "2,5–3 sobe",
+"title": "🏙 Stari grad (Dorćol). Parking mesto. Blizu Kalemegdana. Novogradnja."
+}
+}
