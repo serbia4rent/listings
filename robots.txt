@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://serbia4rent.com/sitemap.xml
