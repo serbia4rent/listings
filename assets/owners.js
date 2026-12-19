@@ -28,7 +28,7 @@ var CONTACTS = {
     vbManual: '. Kopirajte tekst prijave ispod i nalepite ga u čet.'
   };
 
-  function track(ev){ try{ window.goatcounter && goatcounter.count && goatcounter.count({path:'owners/'+ev, title:'owners: '+ev, event:true}); }catch(e){} }
+  function track(ev){ try{ window.s4rDL && window.s4rDL(ev); }catch(e){} try{ window.goatcounter && goatcounter.count && goatcounter.count({path:'owners/'+ev, title:'owners: '+ev, event:true}); }catch(e){} }
   function $(id){ return document.getElementById(id); }
   function digits(s){ return String(s||'').replace(/\D/g,''); }
 
