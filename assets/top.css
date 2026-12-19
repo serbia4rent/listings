@@ -1,0 +1,53 @@
+/* Новый верх каталога (19.12): шапка с меню, первый экран, менеджер, преимущества */
+.s4h{background:transparent}
+.s4h-in{max-width:1320px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:22px;height:72px}
+.s4h-brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#1f2a24;min-width:0}
+.s4h-brand img{width:40px;height:40px;border-radius:11px;display:block;flex:none}
+.s4h-brand b{display:block;font:800 16px/1.15 "Manrope",Arial,sans-serif}
+.s4h-brand small{display:block;font-size:12.5px;color:#6b756f;white-space:nowrap}
+.s4h-nav{display:flex;gap:4px;margin-left:10px}
+.s4h-nav a{padding:8px 12px;border-radius:10px;text-decoration:none;color:#4a544e;font:600 14.5px "Golos Text",Arial,sans-serif;white-space:nowrap}
+.s4h-nav a:hover{background:#efece5;color:#1f2a24}
+.s4h-sp{flex:1}
+.s4h-lang{display:flex;background:#efece5;border-radius:999px;padding:3px;font:700 13px "Manrope",Arial,sans-serif;flex:none}
+.s4h-lang a{padding:5px 11px;border-radius:999px;text-decoration:none;color:#6b756f}
+.s4h-lang a.on{background:#1f2a24;color:#fff}
+.s4h-wr{display:inline-flex;align-items:center;gap:8px;background:#2f6b4f;color:#fff;text-decoration:none;border-radius:12px;padding:11px 16px;font:600 14.5px "Golos Text",Arial,sans-serif;white-space:nowrap;flex:none}
+.s4h-wr:hover{background:#265a42}
+@media(max-width:900px){.s4h-nav,.s4h-brand small{display:none}.s4h-in{max-width:1320px;margin:0 auto;padding:0 24px;height:60px;gap:10px}.s4h-wr{padding:9px 12px;font-size:14px}}
+@media(max-width:520px){.s4h-brand span{display:none}}
+@media(max-width:900px){.s4h-in{padding:0 16px}}
+.hero2{max-width:1320px;margin:0 auto;padding:22px 24px 30px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero2 .k{margin:0 0 10px;font:700 13px "Manrope",Arial,sans-serif;color:#2f6b4f;letter-spacing:.02em}
+.hero2 h1{font:800 46px/1.08 "Manrope",Arial,sans-serif;letter-spacing:-.8px;margin:0 0 14px}
+.hero2 h1 span{color:#2f6b4f}
+.hero2 p.l{font-size:17.5px;line-height:1.55;color:#3d4842;margin:0 0 22px;max-width:600px}
+.hero2 .acts{display:flex;gap:10px;flex-wrap:wrap}
+.hero2 .b1{display:inline-flex;align-items:center;gap:8px;background:#2f6b4f;color:#fff;text-decoration:none;border-radius:12px;padding:13px 18px;font:600 15.5px "Golos Text",Arial,sans-serif}
+.hero2 .b1:hover{background:#265a42}
+.hero2 .b2{display:inline-flex;align-items:center;background:#fff;color:#1f2a24;text-decoration:none;border:1.5px solid #1f2a24;border-radius:12px;padding:12px 18px;font:600 15.5px "Golos Text",Arial,sans-serif}
+.hero2 .b2 b{font-weight:600}
+.mgr2{background:#fff;border:1px solid #e6e2da;border-radius:16px;padding:22px}
+.mgr2 .r{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.mgr2 .av{position:relative;width:60px;height:60px;flex:none}
+.mgr2 .av img{width:60px;height:60px;border-radius:16px;display:block}
+.mgr2 .tgb{position:absolute;right:-6px;bottom:-6px;width:26px;height:26px;border-radius:50%;background:#229ED9;color:#fff;display:grid;place-items:center;border:2.5px solid #fff}
+.mgr2 .tgb svg{width:14px;height:14px;margin-left:-1px}
+.mgr2 h2{margin:0;font:800 17px "Manrope",Arial,sans-serif}
+.mgr2 small{color:#6b756f;font-size:13.5px}
+.mgr2 .q{font-size:15.5px;line-height:1.5;color:#3d4842;margin:0 0 14px}
+.mgr2 .wr2{display:flex;justify-content:center;align-items:center;gap:8px;background:#2f6b4f;color:#fff;text-decoration:none;border-radius:12px;padding:12px;font:600 15px "Golos Text",Arial,sans-serif}
+.mgr2 .wr2:hover{background:#265a42}
+.mgr2 .f{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px;padding-top:14px;border-top:1px dashed #e6e2da}
+.mgr2 .f b{display:block;font:800 21px "Manrope",Arial,sans-serif}
+.mgr2 .f span{font-size:12.5px;color:#6b756f}
+.why{max-width:1320px;margin:0 auto;padding:0 24px 22px}
+.why ul{list-style:none;margin:0;padding:16px 0 0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #e6e2da}
+.why li{padding:0 18px;border-left:1px solid #e6e2da}
+.why li:first-child{padding-left:0;border-left:0}
+.why b{display:block;font:700 14.5px/1.3 "Manrope",Arial,sans-serif;color:#1f2a24}
+.why span{display:block;font-size:13px;line-height:1.4;color:#6b756f;margin-top:3px}
+@media(max-width:900px){
+ .why{padding:0 16px 18px}.why ul{grid-template-columns:1fr 1fr;gap:12px 14px}.why li{padding:0;border:0}
+ .hero2{grid-template-columns:1fr;padding:12px 16px 22px;gap:18px}.hero2 h1{font-size:32px}.hero2 p.l{font-size:16px}
+}

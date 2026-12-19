@@ -95,17 +95,34 @@
 <div class="wrap">
 <!-- TOPBAR -->
 <style>
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 14px}
-.topbar .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1f2a24;min-width:0}
-.topbar .brand img{width:40px;height:40px;border-radius:10px;display:block;flex:none}
-.topbar .brand b{display:block;font-size:15px;letter-spacing:.3px}
-.topbar .brand span{display:block;font-size:13px;font-weight:600;color:#2f6b4f;white-space:nowrap}
-.topbar .ch{background:#1b2a5c;color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;white-space:nowrap}
+.s4h{background:transparent}
+.s4h{margin:-10px 0 14px}
+.s4h-in{display:flex;align-items:center;gap:22px;height:72px}
+.s4h-brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#1f2a24;min-width:0}
+.s4h-brand img{width:40px;height:40px;border-radius:11px;display:block;flex:none}
+.s4h-brand b{display:block;font:800 16px/1.15 "Manrope",Arial,sans-serif}
+.s4h-brand small{display:block;font-size:12.5px;color:#6b756f;white-space:nowrap}
+.s4h-nav{display:flex;gap:4px;margin-left:10px}
+.s4h-nav a{padding:8px 12px;border-radius:10px;text-decoration:none;color:#4a544e;font:600 14.5px "Golos Text",Arial,sans-serif;white-space:nowrap}
+.s4h-nav a:hover{background:#efece5;color:#1f2a24}
+.s4h-sp{flex:1}
+.s4h-lang{display:flex;background:#efece5;border-radius:999px;padding:3px;font:700 13px "Manrope",Arial,sans-serif;flex:none}
+.s4h-lang a{padding:5px 11px;border-radius:999px;text-decoration:none;color:#6b756f}
+.s4h-lang a.on{background:#1f2a24;color:#fff}
+.s4h-wr{display:inline-flex;align-items:center;gap:8px;background:#2f6b4f;color:#fff;text-decoration:none;border-radius:12px;padding:11px 16px;font:600 14.5px "Golos Text",Arial,sans-serif;white-space:nowrap;flex:none}
+.s4h-wr:hover{background:#265a42}
+@media(max-width:900px){.s4h-nav,.s4h-brand small{display:none}.s4h{margin:-10px 0 14px}
+.s4h-in{height:60px;gap:10px}.s4h-wr{padding:9px 12px;font-size:14px}}
+@media(max-width:520px){.s4h-brand span{display:none}}
+.s4h-brand{flex:none}.s4h-brand small{display:none}.s4h-in{gap:14px}.s4h-nav{margin-left:2px}.s4h-nav a{padding:8px 9px}
 </style>
-<div class="topbar">
-  <a class="brand" href="../" onclick="window.s4rTrack&&s4rTrack('to_catalog_top')"><img src="../assets/logo.png" alt="Serbia4Rent"><div><b>Serbia4Rent</b><span>← Все квартиры</span></div></a>
-  <span style="display:flex;gap:8px;align-items:center"><a class="lng" href="../sr/E4811/" hreflang="sr" title="Srpska verzija" style="background:#fff;color:#1f2a24;border:1.5px solid #dcd8d0;text-decoration:none;border-radius:999px;padding:6px 11px;font-size:13px;font-weight:700;white-space:nowrap">SR</a><a class="ch" href="https://t.me/serbia4rent">📢 Наш канал</a></span>
-</div>
+<header class="s4h"><div class="s4h-in">
+  <a class="s4h-brand" href="../" onclick="window.s4rTrack&&s4rTrack('to_catalog_top')"><img src="../assets/logo.png" alt="Serbia4Rent"><span><b>Serbia4Rent</b><small>← Все квартиры</small></span></a>
+  <nav class="s4h-nav" aria-label="Меню"><a href="../#list">Квартиры</a><a href="../#fbar">Районы</a><a href="../#howH">Как снять</a><a href="../vlasnici/ru/">Владельцам</a></nav>
+  <span class="s4h-sp"></span>
+  <div class="s4h-lang"><a class="on" aria-current="true">RU</a><a class="lng" href="../sr/E4811/" hreflang="sr" title="Srpska verzija">SR</a></div>
+  <a class="s4h-wr" href="https://t.me/Manager_Serbia4Rent" onclick="window.s4rTrack&&s4rTrack('cta_header')"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21.4 4.2 2.9 11.3c-1.3.5-1.3 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5zM8.6 14.1l9.6-6c.5-.3.9-.1.5.2l-8.2 7.4-.3 3.4-1.6-5z"/></svg><span>Написать нам</span></a>
+</div></header>
 <!-- /TOPBAR -->
 
   <div class="hero">
