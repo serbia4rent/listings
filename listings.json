@@ -73,7 +73,7 @@
 "D3034/img/thumb/06.jpg",
 "D3034/img/thumb/04.jpg"
 ],
-"added": null,
+"added": "2026-12-20",
 "emoji": "🏙️",
 "src": "data.json"
 },
@@ -1719,6 +1719,43 @@
 ],
 "added": "2026-12-17",
 "emoji": "🏡",
+"src": "data.json"
+},
+{
+"id": "E4830",
+"url": "../E4830/",
+"title": "🏢 Палилула (ТЦ БИГ)",
+"img": "../E4830/img/09.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.816372,
+"lon": 20.504447,
+"area": "54",
+"place": "Палилула (ТЦ БИГ)",
+"price": null,
+"area_n": 54,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": null,
+"floor": "4 / 7",
+"district": "Палилула",
+"micro": "ТЦ БИГ",
+"features": [],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4830/img/thumb/09.jpg",
+"E4830/img/thumb/05.jpg",
+"E4830/img/thumb/07.jpg",
+"E4830/img/thumb/01.jpg"
+],
+"added": null,
+"emoji": "🏢",
 "src": "data.json"
 },
 {
