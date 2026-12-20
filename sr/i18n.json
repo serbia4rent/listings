@@ -825,7 +825,17 @@
 "rooms_label": "jednosoban",
 "title": "🐾 Vukov Spomenik. Pet-friendly. Parking mesto. Potpuno opremljeno"
 },
-"O4832": {},
+"O4832": {
+"district": "Voždovac",
+"features": [
+"Parking mesto"
+],
+"micro": "Dušanovac",
+"min_term": "1 godina",
+"place": "Dušanovac (Voždovac)",
+"rooms_label": "jednosoban",
+"title": "🏡 Dušanovac (Voždovac). Parking mesto"
+},
 "S4745P": {
 "district": "Zvezdara",
 "features": [
