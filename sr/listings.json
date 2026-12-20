@@ -1754,7 +1754,7 @@
 "../E4830/img/thumb/07.jpg",
 "../E4830/img/thumb/01.jpg"
 ],
-"added": null,
+"added": "2026-12-20",
 "emoji": "🏢",
 "src": "data.json"
 },
@@ -2163,30 +2163,30 @@
 {
 "id": "O4828",
 "url": "../O4828/",
-"title": "🏠 Медакович 2 (Воздовац). Рядом с ТЦ «Стадион»",
+"title": "🏠 Medaković 2 (Voždovac). Blizu TC „Stadion”",
 "img": "../../O4828/img/02.jpg",
 "type": "O",
 "pets": false,
 "lat": 44.773816492282,
 "lon": 20.498934196405,
 "area": "35",
-"place": "Медакович 2 (Воздовац)",
+"place": "Medaković 2 (Voždovac)",
 "price": null,
 "area_n": 35,
 "rooms": "O",
-"rooms_label": "однокомнатная",
+"rooms_label": "jednosoban",
 "parking": false,
 "lift": true,
 "floor": "11 / 14",
-"district": "Медакович 2",
-"micro": "Воздовац",
+"district": "Medaković 2",
+"micro": "Voždovac",
 "features": [
-"Рядом с ТЦ «Стадион»"
+"Blizu TC „Stadion”"
 ],
-"move_in": "сразу",
+"move_in": "odmah",
 "move_now": true,
 "move_date": null,
-"min_term": "1 год",
+"min_term": "1 godina",
 "new_build": false,
 "year": null,
 "photos": [

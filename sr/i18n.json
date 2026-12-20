@@ -798,7 +798,19 @@
 "rooms_label": "jednosoban",
 "title": "🐾 Zvezdara (Đeram, Vukov spomenik). Pet-friendly"
 },
-"O4828": {},
+"O4828": {
+"district": "Medaković 2",
+"features": [
+"Blizu TC „Stadion”"
+],
+"floor": "11 / 14",
+"micro": "Voždovac",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Medaković 2 (Voždovac)",
+"rooms_label": "jednosoban",
+"title": "🏠 Medaković 2 (Voždovac). Blizu TC „Stadion”"
+},
 "S4745P": {
 "district": "Zvezdara",
 "features": [
