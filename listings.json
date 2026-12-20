@@ -2200,6 +2200,47 @@
 "src": "data.json"
 },
 {
+"id": "O4831PG",
+"url": "../O4831PG/",
+"title": "🐾 Вуков Споменик. Pet-friendly. Парковочное место. Полное оснащение",
+"img": "../O4831PG/img/02.jpg",
+"type": "O",
+"pets": true,
+"lat": 44.803321535631,
+"lon": 20.490461319706,
+"area": "30",
+"place": "Вуков Споменик",
+"price": null,
+"area_n": 30,
+"rooms": "O",
+"rooms_label": "однокомнатная",
+"parking": true,
+"lift": true,
+"floor": "4 / 7",
+"district": "Вуков Споменик",
+"micro": null,
+"features": [
+"Pet-friendly",
+"Парковочное место",
+"Полное оснащение"
+],
+"move_in": "с 1 января",
+"move_now": false,
+"move_date": "2027-01-01",
+"min_term": "1 год",
+"new_build": false,
+"year": 2015,
+"photos": [
+"O4831PG/img/thumb/02.jpg",
+"O4831PG/img/thumb/04.jpg",
+"O4831PG/img/thumb/06.jpg",
+"O4831PG/img/thumb/03.jpg"
+],
+"added": null,
+"emoji": "🐾",
+"src": "data.json"
+},
+{
 "id": "S4751",
 "url": "../S4751/",
 "title": "🌳 Савски Венац (Славия). Рядом с парком Манеж",
