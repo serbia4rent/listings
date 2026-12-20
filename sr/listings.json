@@ -2163,7 +2163,7 @@
 {
 "id": "O4828",
 "url": "../O4828/",
-"title": "🏠 Medaković 2 (Voždovac). Blizu TC „Stadion”",
+"title": "🏠 Medaković 2 (Voždovac). Blizu TC \"Stadion\"",
 "img": "../../O4828/img/02.jpg",
 "type": "O",
 "pets": false,
@@ -2178,8 +2178,8 @@
 "parking": false,
 "lift": true,
 "floor": "11 / 14",
-"district": "Medaković 2",
-"micro": "Voždovac",
+"district": "Voždovac",
+"micro": "Medaković 2",
 "features": [
 "Blizu TC „Stadion”"
 ],
