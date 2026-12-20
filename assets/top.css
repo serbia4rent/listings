@@ -16,6 +16,7 @@
 .s4h-wr:hover{background:#265a42}
 @media(max-width:900px){.s4h-nav,.s4h-brand small{display:none}.s4h-in{max-width:1320px;margin:0 auto;padding:0 24px;height:60px;gap:10px}.s4h-wr{padding:9px 12px;font-size:14px}}
 @media(max-width:520px){.s4h-brand span{display:none}}
+@media(max-width:400px){.s4h-brand{flex:none}.s4h-wr svg{display:none}.s4h-wr{padding:9px 11px;font-size:13.5px}.s4h-in{gap:8px}}
 @media(max-width:900px){.s4h-in{padding:0 16px}}
 .hero2{max-width:1320px;margin:0 auto;padding:22px 24px 30px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
 .hero2 .k{margin:0 0 10px;font:700 13px "Manrope",Arial,sans-serif;color:#2f6b4f;letter-spacing:.02em}
