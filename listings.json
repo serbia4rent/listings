@@ -2085,6 +2085,45 @@
 "src": "data.json"
 },
 {
+"id": "O4828",
+"url": "../O4828/",
+"title": "🏠 Медакович 2 (Воздовац). Рядом с ТЦ «Стадион»",
+"img": "../O4828/img/02.jpg",
+"type": "O",
+"pets": false,
+"lat": 44.773816492282,
+"lon": 20.498934196405,
+"area": "35",
+"place": "Медакович 2 (Воздовац)",
+"price": null,
+"area_n": 35,
+"rooms": "O",
+"rooms_label": "однокомнатная",
+"parking": false,
+"lift": true,
+"floor": "11 / 14",
+"district": "Медакович 2",
+"micro": "Воздовац",
+"features": [
+"Рядом с ТЦ «Стадион»"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"O4828/img/thumb/02.jpg",
+"O4828/img/thumb/03.jpg",
+"O4828/img/thumb/04.jpg",
+"O4828/img/thumb/05.jpg"
+],
+"added": null,
+"emoji": "🏠",
+"src": "data.json"
+},
+{
 "id": "S4751",
 "url": "../S4751/",
 "title": "🌳 Савски Венац (Славия). Рядом с парком Манеж",
