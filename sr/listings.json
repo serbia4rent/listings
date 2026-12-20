@@ -2241,6 +2241,45 @@
 "src": "data.json"
 },
 {
+"id": "O4832",
+"url": "../O4832/",
+"title": "🏡 Дусановац (Вождовац). Парковочное место",
+"img": "../../O4832/img/02.jpg",
+"type": "O",
+"pets": false,
+"lat": 44.782836649076,
+"lon": 20.48356857682,
+"area": "40",
+"place": "Дусановац (Вождовац)",
+"price": null,
+"area_n": 40,
+"rooms": "O",
+"rooms_label": "однокомнатная",
+"parking": false,
+"lift": null,
+"floor": null,
+"district": "Вождовац",
+"micro": "Дусановац",
+"features": [
+"Парковочное место"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"../O4832/img/thumb/02.jpg",
+"../O4832/img/thumb/04.jpg",
+"../O4832/img/thumb/06.jpg",
+"../O4832/img/thumb/03.jpg"
+],
+"added": null,
+"emoji": "🏡",
+"src": "data.json"
+},
+{
 "id": "S4751",
 "url": "../S4751/",
 "title": "🌳 Savski venac (Slavija). Blizu parka Manjež",
