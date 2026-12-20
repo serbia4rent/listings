@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="/assets/s4r-analytics.js?v=1"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Страница не найдена · Serbia4Rent</title>
+<link rel="icon" href="/assets/logo.png">
+<style>
+body{margin:0;background:#f6f4ef;color:#22262a;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:960px;margin:0 auto;padding:22px 18px 60px}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:26px}
+.top img{width:40px;height:40px;border-radius:10px}
+.top a{color:#22262a;text-decoration:none;font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px}
+p.lead{font-size:18px;color:#4a5149;margin:0 0 22px;max-width:620px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.btns a{display:inline-block;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none}
+.b1{background:#2f6b4f;color:#fff}.b2{background:#e9f1ec;color:#2f6b4f}
+h2{font-size:20px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.07)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#e6e2d9}
+.card div{padding:10px 12px 12px}
+.card b{font-size:17px}.card span{display:block;color:#5c635b;font-size:14px;margin-top:2px}
+</style>
+</head>
+<body><main>
+<div class="top"><a href="/" id="home"><img src="/assets/logo.png" alt=""></a><a href="/" id="home2">Serbia4Rent</a></div>
+<h1 id="h">Такой страницы нет</h1>
+<p class="lead" id="lead">Возможно, ссылка устарела или квартиру уже сдали. Посмотрите свободные варианты или напишите нам: подберём похожую.</p>
+<div class="btns">
+  <a class="b1" id="all" href="/">Все свободные квартиры</a>
+  <a class="b2" id="ask" href="https://t.me/Manager_Serbia4Rent">Написать менеджеру</a>
+</div>
+<h2 id="h2">Новые квартиры</h2>
+<div class="grid" id="grid"></div>
+</main>
+<script>
+(function(){
+  var path=location.pathname, sr=/^\/sr(\/|$)/.test(path);
+  var m=path.match(/^\/(?:sr\/)?([A-Za-z0-9]{3,12})\/?/), id=m?m[1].toUpperCase():'';
+  var T=sr?{
+    title:'Stranica nije pronađena · Serbia4Rent', h:'Ova stranica ne postoji',
+    lead:'Možda je link zastareo ili je stan već izdat. Pogledajte slobodne stanove ili nam pišite, pronaći ćemo sličan.',
+    rented:'Stan #ID je već izdat. Pogledajte slobodne stanove ili nam pišite, pronaći ćemo sličan.',
+    all:'Svi slobodni stanovi', ask:'Pišite menadžeru', h2:'Novi stanovi', m2:'m²', home:'/sr/', pre:'/sr/'
+  }:{
+    title:'Страница не найдена · Serbia4Rent', h:'Такой страницы нет',
+    lead:'Возможно, ссылка устарела или квартиру уже сдали. Посмотрите свободные варианты или напишите нам: подберём похожую.',
+    rented:'Квартира #ID уже сдана. Посмотрите свободные варианты или напишите нам: подберём похожую.',
+    all:'Все свободные квартиры', ask:'Написать менеджеру', h2:'Новые квартиры', m2:'м²', home:'/', pre:'/'
+  };
+  function $(i){return document.getElementById(i)}
+  document.title=T.title; document.documentElement.lang=sr?'sr':'ru';
+  $('h').textContent=T.h; $('lead').textContent=T.lead; $('all').textContent=T.all; $('ask').textContent=T.ask; $('h2').textContent=T.h2;
+  $('all').href=$('home').href=$('home2').href=T.home;
+  if(id){ $('ask').href='https://t.me/Manager_Serbia4Rent?text='+encodeURIComponent((sr?'Zdravo! Tražim stan sličan #':'Здравствуйте! Ищу квартиру, похожую на #')+id); }
+  function track(ev){ try{ window.s4rTrack&&window.s4rTrack(ev) }catch(e){} }
+  $('all').addEventListener('click',function(){track('404_all')});
+  $('ask').addEventListener('click',function(){track('cta_manager')});
+  if(id){ fetch('/rented.json').then(function(r){return r.json()}).then(function(list){
+    if(list.some(function(x){return String(x.id).toUpperCase()===id})) $('lead').textContent=T.rented.replace('ID',id);
+  }).catch(function(){}); }
+  fetch('/listings.json').then(function(r){return r.json()}).then(function(list){
+    list.sort(function(a,b){return String(b.added||'').localeCompare(String(a.added||''))});
+    $('grid').innerHTML=list.slice(0,8).map(function(x){
+      var img='/'+(x.photos&&x.photos[0]||String(x.img||'').replace(/^\.\.\//,''));
+      var place=sr?'':' · '+String(x.district||x.place||'').replace(/[<>&"]/g,'');
+      return '<a class="card" href="'+T.pre+x.id+'/"><img loading="lazy" src="'+img+'" alt=""><div><b>'+(x.price?x.price+' €':'')+'</b><span>'+(x.area_n?x.area_n+' '+T.m2:'')+place+'</span></div></a>';
+    }).join('');
+  }).catch(function(){ $('h2').style.display='none'; });
+})();
+</script>
+</body></html>
