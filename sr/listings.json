@@ -39,6 +39,45 @@
 "src": "data.json"
 },
 {
+"id": "D3034",
+"url": "../D3034/",
+"title": "🏙️ Врачар (Црвени крст). Рядом с парком.",
+"img": "../../D3034/img/02.jpg",
+"type": "D",
+"pets": false,
+"lat": 44.7949566,
+"lon": 20.4852355,
+"area": "55",
+"place": "Врачар (Црвени крст)",
+"price": 850,
+"area_n": 55,
+"rooms": "D",
+"rooms_label": "двухкомнатная",
+"parking": false,
+"lift": true,
+"floor": "4 / 7",
+"district": "Врачар",
+"micro": "Црвени крст",
+"features": [
+"Рядом с парком"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"../D3034/img/thumb/02.jpg",
+"../D3034/img/thumb/05.jpg",
+"../D3034/img/thumb/06.jpg",
+"../D3034/img/thumb/04.jpg"
+],
+"added": null,
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
 "id": "D4749P",
 "url": "../D4749P/",
 "title": "🏛️ Stari grad (Dorćol). Pet-friendly",
@@ -2119,7 +2158,7 @@
 "../O4828/img/thumb/04.jpg",
 "../O4828/img/thumb/05.jpg"
 ],
-"added": null,
+"added": "2026-12-20",
 "emoji": "🏠",
 "src": "data.json"
 },
