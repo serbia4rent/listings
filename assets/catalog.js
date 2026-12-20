@@ -281,7 +281,9 @@
     var items = ids.map(function (id) { var x = BY[id]; return '#' + id + ' (' + [x.district || x.place, areaTxt(x)].filter(Boolean).join(', ') + ')'; });
     return 'Здравствуйте! ' + (items.length === 1 ? 'Меня интересует квартира: ' : 'Меня интересуют квартиры: ') + items.join(', ') + '. Хочу записаться на просмотр.';
   }
-  function shareUrl(ids) { return location.origin + location.pathname + '#fav=' + ids.join(','); }
+  function shareUrl(ids) {   // 20.12: метки, чтобы видеть, сколько людей приходит по пересланным подборкам
+    return location.origin + location.pathname + '?utm_source=share&utm_medium=user&utm_campaign=share_selection&utm_content=' + ids.length + '_kv#fav=' + ids.join(',');
+  }
   function renderFavbar() {
     var ids = favListed();
     var bar = $('#favbar');

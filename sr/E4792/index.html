@@ -264,7 +264,7 @@ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEven
   var ask='https://t.me/Manager_Serbia4Rent?text='+encodeURIComponent('Zdravo! Pitanje o stanu #'+id+': ');
   a.innerHTML='<button type="button" id="shareBtn">📤 Podeli</button><a id="askBtn" href="'+ask+'">💬 Postavite pitanje</a>';
   anchor.insertAdjacentElement('afterend',a);
-  document.getElementById('shareBtn').onclick=function(){var u=location.href.split('?')[0],t=document.title;
+  document.getElementById('shareBtn').onclick=function(){var u=location.href.split(/[?#]/)[0]+'?utm_source=share&utm_medium=user&utm_campaign=share_listing&utm_content='+((document.title.match(/#(\w+)/)||[])[1]||'page'),t=document.title;
    if(navigator.share){navigator.share({title:t,url:u}).catch(function(){});}
    else{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){var x=document.getElementById('toast');x.classList.add('on');setTimeout(function(){x.classList.remove('on')},1800)}).catch(function(){window.open('https://t.me/share/url?url='+encodeURIComponent(u)+'&text='+encodeURIComponent(t))});}
    window.s4rTrack&&s4rTrack('share');};

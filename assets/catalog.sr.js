@@ -281,7 +281,9 @@
     var items = ids.map(function (id) { var x = BY[id]; return '#' + id + ' (' + [x.district || x.place, areaTxt(x)].filter(Boolean).join(', ') + ')'; });
     return 'Zdravo! ' + (items.length === 1 ? 'Zanima me stan: ' : 'Zanimaju me stanovi: ') + items.join(', ') + '. Želim da zakažem razgledanje.';
   }
-  function shareUrl(ids) { return location.origin + location.pathname + '#fav=' + ids.join(','); }
+  function shareUrl(ids) {   // 20.12: метки, чтобы видеть, сколько людей приходит по пересланным подборкам
+    return location.origin + location.pathname + '?utm_source=share&utm_medium=user&utm_campaign=share_selection&utm_content=' + ids.length + '_kv#fav=' + ids.join(',');
+  }
   function renderFavbar() {
     var ids = favListed();
     var bar = $('#favbar');
