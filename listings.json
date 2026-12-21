@@ -3203,5 +3203,47 @@
 "added": "2026-12-16",
 "emoji": "🏙",
 "src": "data.json"
+},
+{
+"id": "T4832G",
+"url": "../T4832G/",
+"title": "🏙️ Врачар (Южный бульвар). Паркинг. Большая терраса. Новостройка. Кабинет",
+"img": "../T4832G/img/02.jpg",
+"type": "T",
+"pets": false,
+"lat": 44.7929722,
+"lon": 20.4796526,
+"area": "70",
+"place": "Врачар (Южный бульвар)",
+"price": null,
+"area_n": 70,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": true,
+"lift": true,
+"floor": "6 / 7",
+"district": "Врачар",
+"micro": "Южный бульвар",
+"features": [
+"Паркинг",
+"Большая терраса",
+"Новостройка",
+"Кабинет"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": true,
+"year": null,
+"photos": [
+"T4832G/img/thumb/02.jpg",
+"T4832G/img/thumb/04.jpg",
+"T4832G/img/thumb/05.jpg",
+"T4832G/img/thumb/06.jpg"
+],
+"added": null,
+"emoji": "🏙️",
+"src": "data.json"
 }
 ]
