@@ -388,6 +388,45 @@
 "src": "data.json"
 },
 {
+"id": "E4815",
+"url": "../E4815/",
+"title": "🏛️ Старый город (Дорчол, пл. Республики)",
+"img": "../E4815/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.815893,
+"lon": 20.466694,
+"area": "50",
+"place": "Старый город (Дорчол, пл. Республики)",
+"price": 750,
+"area_n": 50,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": false,
+"floor": "3 / 4",
+"district": "Старый город",
+"micro": "Дорчол, пл. Республики",
+"features": [
+"Республики)"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4815/img/thumb/02.jpg",
+"E4815/img/thumb/04.jpg",
+"E4815/img/thumb/06.jpg",
+"E4815/img/thumb/08.jpg"
+],
+"added": "2026-12-16",
+"emoji": "🏛️",
+"src": "data.json"
+},
+{
 "id": "F4742G",
 "url": "../F4742G/",
 "title": "🌳 Вождовац (Шумице). Паркинг. Рядом с парком. Новостройка",
