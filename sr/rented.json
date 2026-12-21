@@ -388,6 +388,45 @@
 "src": "data.json"
 },
 {
+"id": "O4832",
+"url": "../O4832/",
+"title": "🏡 Dušanovac (Voždovac). Parking mesto",
+"img": "../../O4832/img/02.jpg",
+"type": "O",
+"pets": false,
+"lat": 44.782836649076,
+"lon": 20.48356857682,
+"area": "40",
+"place": "Dušanovac (Voždovac)",
+"price": 500,
+"area_n": 40,
+"rooms": "O",
+"rooms_label": "jednosoban",
+"parking": false,
+"lift": null,
+"floor": null,
+"district": "Voždovac",
+"micro": "Dušanovac",
+"features": [
+"Parking mesto"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 godina",
+"new_build": false,
+"year": null,
+"photos": [
+"../O4832/img/thumb/02.jpg",
+"../O4832/img/thumb/04.jpg",
+"../O4832/img/thumb/06.jpg",
+"../O4832/img/thumb/03.jpg"
+],
+"added": "2026-12-20",
+"emoji": "🏡",
+"src": "data.json"
+},
+{
 "id": "S4745P",
 "url": "../S4745P/",
 "title": "🐾 Zvezdara. Pet-friendly. Blizu TC „Aviv Park”",

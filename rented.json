@@ -429,6 +429,45 @@
 "src": "html"
 },
 {
+"id": "O4832",
+"url": "../O4832/",
+"title": "🏡 Вождовац (Душановац). Парковочное место",
+"img": "../O4832/img/02.jpg",
+"type": "O",
+"pets": false,
+"lat": 44.782836649076,
+"lon": 20.48356857682,
+"area": "40",
+"place": "Вождовац (Душановац)",
+"price": 500,
+"area_n": 40,
+"rooms": "O",
+"rooms_label": "однокомнатная",
+"parking": false,
+"lift": null,
+"floor": null,
+"district": "Вождовац",
+"micro": "Душановац",
+"features": [
+"Парковочное место"
+],
+"move_in": null,
+"move_now": false,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"O4832/img/thumb/02.jpg",
+"O4832/img/thumb/04.jpg",
+"O4832/img/thumb/06.jpg",
+"O4832/img/thumb/03.jpg"
+],
+"added": "2026-12-20",
+"emoji": "🏡",
+"src": "data.json"
+},
+{
 "id": "S2952P",
 "url": "../S2952P/",
 "title": "🐾 Вождовац (Авала, Икея). Pet-friendly",
