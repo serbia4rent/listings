@@ -1760,6 +1760,46 @@
 "src": "data.json"
 },
 {
+"id": "E4836P",
+"url": "../E4836P/",
+"title": "🌊 Земун (Центр). Можно с питомцами. Рядом с набережной Дуная",
+"img": "../E4836P/img/02.jpg",
+"type": "E",
+"pets": true,
+"lat": 44.839216798327,
+"lon": 20.413936957055,
+"area": "55",
+"place": "Земун (Центр)",
+"price": null,
+"area_n": 55,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": null,
+"floor": "3 / 3",
+"district": "Земун",
+"micro": "Центр",
+"features": [
+"Можно с питомцами",
+"Рядом с набережной Дуная"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"E4836P/img/thumb/02.jpg",
+"E4836P/img/thumb/04.jpg",
+"E4836P/img/thumb/06.jpg",
+"E4836P/img/thumb/08.jpg"
+],
+"added": null,
+"emoji": "🌊",
+"src": "data.json"
+},
+{
 "id": "E714",
 "url": "../E714/",
 "title": "🏰 Старый город (Дорчол). Рядом с Калемегданом",
@@ -3322,7 +3362,7 @@
 "T4835/img/thumb/06.jpg",
 "T4835/img/thumb/08.jpg"
 ],
-"added": null,
+"added": "2026-12-22",
 "emoji": "🏙️",
 "src": "data.json"
 }
