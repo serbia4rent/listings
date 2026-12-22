@@ -1720,6 +1720,46 @@
 "src": "data.json"
 },
 {
+"id": "E4834G",
+"url": "../E4834G/",
+"title": "🅿️ Чукарица (Баново брдо). Парковочное место. Рядом с Адой Циганлией.",
+"img": "../../E4834G/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.785237,
+"lon": 20.418472,
+"area": "51",
+"place": "Чукарица (Баново брдо)",
+"price": null,
+"area_n": 51,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": true,
+"lift": true,
+"floor": "4 / 6",
+"district": "Чукарица",
+"micro": "Баново брдо",
+"features": [
+"Парковочное место",
+"Рядом с Адой Циганлией"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": 2008,
+"photos": [
+"../E4834G/img/thumb/02.jpg",
+"../E4834G/img/thumb/04.jpg",
+"../E4834G/img/thumb/06.jpg",
+"../E4834G/img/thumb/07.jpg"
+],
+"added": null,
+"emoji": "🅿️",
+"src": "data.json"
+},
+{
 "id": "E714",
 "url": "../E714/",
 "title": "🏰 Stari grad (Dorćol). Blizu Kalemegdana",
@@ -3242,7 +3282,7 @@
 "../T4832G/img/thumb/05.jpg",
 "../T4832G/img/thumb/06.jpg"
 ],
-"added": null,
+"added": "2026-12-21",
 "emoji": "🏙️",
 "src": "data.json"
 }
