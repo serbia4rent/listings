@@ -1755,7 +1755,7 @@
 "../E4834G/img/thumb/06.jpg",
 "../E4834G/img/thumb/07.jpg"
 ],
-"added": null,
+"added": "2026-12-22",
 "emoji": "🅿️",
 "src": "data.json"
 },
@@ -3283,6 +3283,46 @@
 "../T4832G/img/thumb/06.jpg"
 ],
 "added": "2026-12-21",
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
+"id": "T4835",
+"url": "../T4835/",
+"title": "🏙️ Новый Белград (Блок 3). Рядом с ТЦ Mercator. Кабинет",
+"img": "../../T4835/img/02.jpg",
+"type": "T",
+"pets": false,
+"lat": 44.8178607,
+"lon": 20.4193998,
+"area": "60",
+"place": "Новый Белград (Блок 3)",
+"price": null,
+"area_n": 60,
+"rooms": "T",
+"rooms_label": "2,5–3 комнаты",
+"parking": false,
+"lift": true,
+"floor": "6 / 9",
+"district": "Новый Белград",
+"micro": "Блок 3",
+"features": [
+"Рядом с ТЦ Mercator",
+"Кабинет"
+],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"../T4835/img/thumb/02.jpg",
+"../T4835/img/thumb/04.jpg",
+"../T4835/img/thumb/06.jpg",
+"../T4835/img/thumb/08.jpg"
+],
+"added": null,
 "emoji": "🏙️",
 "src": "data.json"
 }
