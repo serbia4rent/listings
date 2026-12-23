@@ -2359,6 +2359,45 @@
 "src": "data.json"
 },
 {
+"id": "O4839",
+"url": "../O4839/",
+"title": "🏙️ Новый Белград (Блок 44, Пирамида). Рядом с набережной.",
+"img": "../O4839/img/03.jpg",
+"type": "O",
+"pets": false,
+"lat": 44.8004,
+"lon": 20.38728,
+"area": "47",
+"place": "Новый Белград (Блок 44, Пирамида)",
+"price": null,
+"area_n": 47,
+"rooms": "O",
+"rooms_label": "однокомнатная",
+"parking": false,
+"lift": true,
+"floor": "4 / 8",
+"district": "Новый Белград",
+"micro": "Блок 44, Пирамида",
+"features": [
+"Рядом с набережной"
+],
+"move_in": "с 1 января 2027",
+"move_now": false,
+"move_date": "2027-01-01",
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"O4839/img/thumb/03.jpg",
+"O4839/img/thumb/07.jpg",
+"O4839/img/thumb/06.jpg",
+"O4839/img/thumb/10.jpg"
+],
+"added": null,
+"emoji": "🏙️",
+"src": "data.json"
+},
+{
 "id": "S4751",
 "url": "../S4751/",
 "title": "🌳 Савски Венац (Славия). Рядом с парком Манеж",
