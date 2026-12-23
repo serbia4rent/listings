@@ -185,6 +185,7 @@
 "rooms_label": "dvosoban",
 "title": "🌳 Palilula (Profesorska kolonija, Botanička bašta)"
 },
+"E4636P": {},
 "E4741": {
 "district": "Novi Beograd",
 "floor": "15 / 18",
@@ -664,7 +665,15 @@
 "E4830": {},
 "E4834G": {},
 "E4836P": {},
-"E4838": {},
+"E4838": {
+"district": "Dorćol",
+"floor": "3 / 5",
+"min_term": "1 godina",
+"move_in": "odmah",
+"place": "Dorćol",
+"rooms_label": "jednoiposoban stan",
+"title": "🏙 Dorćol"
+},
 "E714": {
 "district": "Stari grad",
 "features": [
