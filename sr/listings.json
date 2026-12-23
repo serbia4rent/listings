@@ -1800,6 +1800,43 @@
 "src": "data.json"
 },
 {
+"id": "E4838",
+"url": "../E4838/",
+"title": "🏙 Дорчол",
+"img": "../../E4838/img/02.jpg",
+"type": "E",
+"pets": false,
+"lat": 44.824535570669,
+"lon": 20.459776537245,
+"area": "53",
+"place": "Дорчол",
+"price": null,
+"area_n": 53,
+"rooms": "E",
+"rooms_label": "полуторная",
+"parking": false,
+"lift": true,
+"floor": "3 / 5",
+"district": "Дорчол",
+"micro": null,
+"features": [],
+"move_in": "сразу",
+"move_now": true,
+"move_date": null,
+"min_term": "1 год",
+"new_build": false,
+"year": null,
+"photos": [
+"../E4838/img/thumb/02.jpg",
+"../E4838/img/thumb/04.jpg",
+"../E4838/img/thumb/06.jpg",
+"../E4838/img/thumb/03.jpg"
+],
+"added": null,
+"emoji": "🏙",
+"src": "data.json"
+},
+{
 "id": "E714",
 "url": "../E714/",
 "title": "🏰 Stari grad (Dorćol). Blizu Kalemegdana",
@@ -2116,7 +2153,7 @@
 "../F4837/img/thumb/06.jpg",
 "../F4837/img/thumb/09.jpg"
 ],
-"added": null,
+"added": "2026-12-22",
 "emoji": "🏙️",
 "src": "data.json"
 },
