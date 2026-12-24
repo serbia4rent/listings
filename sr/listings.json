@@ -3317,46 +3317,6 @@
 "src": "data.json"
 },
 {
-"id": "T4802P",
-"url": "../T4802P/",
-"title": "🏛️ Stari grad (London). Radna soba. Može sa psom.",
-"img": "../../T4802P/img/02.jpg",
-"type": "T",
-"pets": true,
-"lat": 44.809781,
-"lon": 20.462724,
-"area": "80",
-"place": "Stari grad (London)",
-"price": 1100,
-"area_n": 80,
-"rooms": "T",
-"rooms_label": "2,5–3 sobe",
-"parking": false,
-"lift": true,
-"floor": "4 / 6",
-"district": "Stari grad",
-"micro": "London",
-"features": [
-"Kabinet",
-"Dozvoljeno je sa psom"
-],
-"move_in": "odmah",
-"move_now": true,
-"move_date": null,
-"min_term": "6 meseci",
-"new_build": false,
-"year": null,
-"photos": [
-"../T4802P/img/thumb/02.jpg",
-"../T4802P/img/thumb/04.jpg",
-"../T4802P/img/thumb/05.jpg",
-"../T4802P/img/thumb/06.jpg"
-],
-"added": "2026-12-14",
-"emoji": "🏛️",
-"src": "data.json"
-},
-{
 "id": "T4803P",
 "url": "../T4803P/",
 "title": "🏛️ Stari grad (Trg Republike, Botanička bašta). Pet-friendly. Blizu Skadarlije. Dve spavaće sobe",
